@@ -1,0 +1,33 @@
+{
+    "id": "reseaux-fiabilite-4",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Optimisation de l'efficacité des protocoles",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_101_piggybacking",
+        "title": "I. Le mécanisme de Piggybacking"
+      },
+      {
+        "id": "res_102_efficacite",
+        "title": "II. L'efficacité d'un protocole"
+      },
+      {
+        "id": "res_103_debit-utile",
+        "title": "III. Le débit nominal et le débit utile"
+      },
+      {
+        "id": "res_104_efficacite-erreurs",
+        "title": "IV. L'impact des erreurs sur l'efficacité"
+      },
+      {
+        "id": "res_105_compromis-trames",
+        "title": "V. Le compromis entre taille des trames et taux d'erreur"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 4
+  }  

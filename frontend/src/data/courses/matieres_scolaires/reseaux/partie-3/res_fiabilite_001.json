@@ -1,0 +1,30 @@
+
+{
+    "id": "reseaux-fiabilite-1",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Délimitation des données et transparence des transmissions",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_086_protocole-fiabilite",
+        "title": "I. Protocole et Fiabilité"
+      },
+      {
+        "id": "res_087_fanion",
+        "title": "II. Notion de fanion"
+      },
+      {
+        "id": "res_088_echappement",
+        "title": "III. Notion de transparence : l'échappement"
+      },
+      {
+        "id": "res_089_bit-bourrage",
+        "title": "IV. Technique du bit de bourrage"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 1
+  }  

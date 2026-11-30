@@ -1,0 +1,21 @@
+{
+    "id": "reseaux-fiabilite-6",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Contrôle de flux et signalisation",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_113_controle-flux",
+        "title": "I. Le principe du contrôle de flux"
+      },
+      {
+        "id": "res_114_signalisation",
+        "title": "II. La signalisation dans les réseaux"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 6
+  }

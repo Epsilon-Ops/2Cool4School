@@ -1963,3 +1963,79 @@ button.chip { cursor: pointer; font: inherit; }
 /* ---------- Réinitialisation ---------- */
 .danger-zone { border-color: var(--red); }
 .btn.danger, .danger-zone .btn { background: var(--red); border-color: var(--red-d); color: #fff; }
+
+/*
+ * Styles des nouveautés v3 (maîtrise par question, cours dépliables).
+ * À importer APRÈS styles.css. Utilise les variables existantes du thème,
+ * avec des valeurs de repli si elles ne sont pas définies.
+ */
+
+/* Cours : chaque cours est replié par défaut, son contenu se déplie sur place */
+.course-item {
+  list-style: none;
+}
+.course-item .course-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  text-align: left;
+}
+.course-item .course-card b {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.course-item .course-card .chev {
+  transition: transform 0.2s ease;
+}
+.course-item.open .course-card .chev {
+  transform: rotate(180deg);
+}
+.course-body {
+  padding: 0.5rem 0 0.25rem 0.75rem;
+  border-left: 3px solid var(--c, var(--line, #e5e5e5));
+  margin: 0.4rem 0 0.6rem;
+}
+
+/* Pourcentage affiché pendant un exercice */
+.q-pct {
+  display: inline-block;
+  margin: 0.25rem 0 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted, #666);
+}
+
+/* Liste des questions d'une section (onglet Sâ€™exercer) */
+.q-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0.75rem;
+  display: grid;
+  gap: 0.4rem;
+}
+.q-row {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) 1fr;
+  align-items: center;
+  gap: 0.6rem;
+}
+.q-row .bar-wrap {
+  min-width: 0;
+}
+.q-text {
+  font-size: 0.92rem;
+  line-height: 1.35;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+@media (max-width: 480px) {
+  .q-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

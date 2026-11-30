@@ -1,88 +1,99 @@
 /**
- * Maîtrise, confiance, certification et lacunes.
+ * MaÃ®trise, confiance, certification et lacunes.
  *
- * Tout part du journal des réponses question par question (progress.qlog).
- * Un score par question tient compte de la récence et du nombre de réponses ;
- * la maîtrise d'une compétence est la somme de ces scores, rapportée à une
- * référence de 8 questions bien réussies (ou moins si la banque est plus petite).
+ * RÃ¨gles (v3) :
+ * - Chaque question a une maÃ®trise de 0 Ã  100 %, calculÃ©e par relecture de son journal (progress.qlog).
+ * - Une bonne rÃ©ponse vÃ©rifiÃ©e ajoute un crÃ©dit ; une erreur fait perdre 40 % de la maÃ®trise acquise.
+ * - Au plus DAY_CAP bonnes rÃ©ponses par jour comptent pour une mÃªme question : la maÃ®trise demande
+ *   des rÃ©visions rÃ©parties sur plusieurs jours, pas une sÃ©rie d'essais le mÃªme jour.
+ * - L'auto-Ã©valuation peut faire progresser, mais plafonnÃ©e Ã  SELF_CAP : elle ne valide jamais seule.
+ * - Une question n'est maÃ®trisÃ©e qu'Ã  100 %.
+ * - Une compÃ©tence est maÃ®trisÃ©e (et certifiable) seulement si toutes ses questions sont Ã  100 %.
+ * - Un cours est maÃ®trisÃ© Ã  fond si toutes ses questions indexÃ©es sont Ã  100 % (voir courseProgress.js).
  */
 import { nextCard } from './srs.js';
 import { PRACTICE_FORMATS } from './formats.js';
 import { addActivity, addJournal, dayKey, daysBetween, lastActiveBefore } from './activity.js';
 
 export const LEVELS = [
-  { min: 0, name: 'Débutant' },
+  { min: 0, name: 'DÃ©butant' },
   { min: 5, name: 'Apprenti' },
-  { min: 10, name: 'Initié' },
+  { min: 10, name: 'InitiÃ©' },
   { min: 15, name: 'Amateur' },
   { min: 20, name: 'Novice' },
-  { min: 25, name: 'Novice confirmé' },
-  { min: 30, name: 'Élève prometteur' },
+  { min: 25, name: 'Novice confirmÃ©' },
+  { min: 30, name: 'Ã‰lÃ¨ve prometteur' },
   { min: 35, name: 'Pratiquant' },
-  { min: 40, name: 'Intermédiaire' },
-  { min: 45, name: 'Intermédiaire confirmé' },
-  { min: 50, name: 'Compétent' },
+  { min: 40, name: 'IntermÃ©diaire' },
+  { min: 45, name: 'IntermÃ©diaire confirmÃ©' },
+  { min: 50, name: 'CompÃ©tent' },
   { min: 55, name: 'Talentueux' },
-  { min: 60, name: 'Avancé' },
-  { min: 65, name: 'Avancé confirmé' },
-  { min: 70, name: 'Vétéran' },
+  { min: 60, name: 'AvancÃ©' },
+  { min: 65, name: 'AvancÃ© confirmÃ©' },
+  { min: 70, name: 'VÃ©tÃ©ran' },
   { min: 75, name: 'Professionnel' },
   { min: 80, name: 'Expert' },
-  { min: 85, name: 'Expert confirmé' },
-  { min: 90, name: 'Élite' },
-  { min: 95, name: 'Maître' },
-  { min: 100, name: 'Grand Maître' },
-  { min: 110, name: 'Maître Suprême' },
+  { min: 85, name: 'Expert confirmÃ©' },
+  { min: 90, name: 'Ã‰lite' },
+  { min: 95, name: 'MaÃ®tre' },
+  { min: 100, name: 'Grand MaÃ®tre' },
+  { min: 110, name: 'MaÃ®tre SuprÃªme' },
   { min: 120, name: 'Champion' },
-  { min: 130, name: 'Champion Élite' },
+  { min: 130, name: 'Champion Ã‰lite' },
   { min: 140, name: 'Virtuose' },
   { min: 150, name: 'Prodige' },
-  { min: 175, name: 'Génie' },
-  { min: 200, name: 'Légende' },
-  { min: 225, name: 'Légende Vivante' },
+  { min: 175, name: 'GÃ©nie' },
+  { min: 200, name: 'LÃ©gende' },
+  { min: 225, name: 'LÃ©gende Vivante' },
   { min: 250, name: 'Mythique' },
-  { min: 275, name: 'Mythique Suprême' },
+  { min: 275, name: 'Mythique SuprÃªme' },
   { min: 300, name: 'Immortel' },
   { min: 350, name: 'Titan' },
-  { min: 400, name: 'Titan Suprême' },
-  { min: 450, name: 'Divinité' },
+  { min: 400, name: 'Titan SuprÃªme' },
+  { min: 450, name: 'DivinitÃ©' },
   { min: 500, name: 'Demi-Dieu' },
   { min: 600, name: 'Dieu' },
-  { min: 700, name: 'Dieu Suprême' },
-  { min: 800, name: 'Céleste' },
+  { min: 700, name: 'Dieu SuprÃªme' },
+  { min: 800, name: 'CÃ©leste' },
   { min: 900, name: 'Transcendant' },
   { min: 1000, name: 'Ultime' },
-  { min: 1250, name: 'Éternel' },
+  { min: 1250, name: 'Ã‰ternel' },
   { min: 1500, name: 'Omnipotent' },
-  { min: 2000, name: 'Être Absolu' },
-  { min: 2500, name: 'Au-delà des Limites' },
-  { min: 3000, name: 'Légende Cosmique' }, // exige aussi la certification
+  { min: 2000, name: 'ÃŠtre Absolu' },
+  { min: 2500, name: 'Au-delÃ  des Limites' },
+  { min: 3000, name: 'LÃ©gende Cosmique' }, // exige aussi la certification
 ];
 
 export { PRACTICE_FORMATS };
 export const kindOf = (format) => (PRACTICE_FORMATS.includes(format) ? 'practice' : 'theory');
 
-export const REFERENCE_COUNT = 8; // nombre de questions à réussir pour une maîtrise complète
-export const EVIDENCE_FULL = 2;   // nombre de réponses par question pour une confiance pleine
-export const GAP_BELOW = 50;      // lacune : maîtrise sous ce seuil...
-export const GAP_MIN_EVENTS = 3;  // ...après au moins 3 réponses
-export const UNLOCK = 50;         // seuil de déblocage des compétences suivantes
-export const CERT = { mastery: 80, goodDays: 3, practice: 60 };
+// ConservÃ©s pour compatibilitÃ© avec les anciens imports (non utilisÃ©s par le calcul v3).
+export const REFERENCE_COUNT = 8;
+export const EVIDENCE_FULL = 2;
+
+export const GAP_BELOW = 50;      // lacune : maÃ®trise sous ce seuil...
+export const GAP_MIN_EVENTS = 3;  // ...aprÃ¨s au moins 3 rÃ©ponses
+export const UNLOCK = 50;         // seuil de dÃ©blocage des compÃ©tences suivantes
+// Certification : toutes les questions de la compÃ©tence Ã  100 %, rÃ©parties sur plusieurs jours.
+export const CERT = { mastery: 100, goodDays: 3, practice: 60 };
 export const MAX_LOG = 20;
 export const MAX_HISTORY = 40;
 export const MAX_DAYS = 60;
 export const XP_WRONG = 2;        // une erreur rapporte un peu d'XP : l'effort compte
-export const COMEBACK_DAYS = 7;   // retour après au moins 7 jours sans activité
+export const COMEBACK_DAYS = 7;   // retour aprÃ¨s au moins 7 jours sans activitÃ©
+
+/** CrÃ©dits de maÃ®trise par bonne rÃ©ponse. */
+export const CREDIT = { strong: 0.25, ok: 0.15, selfStrong: 0.08, selfOk: 0.04 };
+export const DAY_CAP = 2;         // bonnes rÃ©ponses comptÃ©es au plus par jour et par question
+export const SELF_CAP = 0.5;      // plafond de la part auto-Ã©valuÃ©e
+export const WRONG_KEEP = 0.6;    // une erreur conserve 60 % de la maÃ®trise
 
 const DAY = 86400000;
-const today = () => new Date().toDateString();
 const addDay = (arr = [], day) => (arr.includes(day) ? arr : [...arr, day].slice(-MAX_DAYS));
 
 /**
- * Valeur d'une réponse, entre 0 et 1.
- * Une réponse vérifiée par le système vaut selon sa qualité. Une auto-évaluation (l'élève se note lui-même)
- * est plafonnée : « Compris » vaut 0,6 et « Presque » 0,3. Elle ne peut donc pas faire monter la maîtrise
- * aussi vite qu'une réponse vérifiée, ni valider un cours.
+ * Valeur d'une rÃ©ponse, entre 0 et 1.
+ * Une auto-Ã©valuation est plafonnÃ©e : Â« Compris Â» vaut 0,6 et Â« Presque Â» 0,3.
  */
 export const SELF_VALUE = { compris: 0.6, presque: 0.3 };
 export function valueOfAnswer(ok, quality, verified = true) {
@@ -93,68 +104,96 @@ export function valueOfAnswer(ok, quality, verified = true) {
   return 0.7;
 }
 
-/** Score d'une question : moyenne pondérée par la récence, pondérée par la preuve (entre 0 et 1, ou null). */
-export function scoreOf(events) {
+/**
+ * MaÃ®trise d'une question (0 Ã  1) Ã  partir de son journal, relu dans l'ordre chronologique.
+ * Retourne null si la question n'a jamais Ã©tÃ© travaillÃ©e.
+ */
+export function scoreOf(events = []) {
   if (!events.length) return null;
-  let num = 0;
-  let den = 0;
-  let w = 1;
-  for (let i = events.length - 1; i >= 0; i--) {
-    num += w * events[i].v;
-    den += w;
-    w *= 0.7;
+  let verified = 0;
+  let self = 0;
+  let day = null;
+  let dayCount = 0;
+  for (const e of events) {
+    if (!e.v) {
+      verified *= WRONG_KEEP;
+      self *= WRONG_KEEP;
+      continue;
+    }
+    const k = dayKey(e.t);
+    if (k !== day) {
+      day = k;
+      dayCount = 0;
+    }
+    if (dayCount >= DAY_CAP) continue;
+    dayCount++;
+    if (e.s) self += e.v >= 0.5 ? CREDIT.selfStrong : CREDIT.selfOk;
+    else verified += e.v >= 0.9 ? CREDIT.strong : CREDIT.ok;
   }
-  const evidence = Math.min(1, events.length / EVIDENCE_FULL);
-  return (num / den) * evidence;
+  return Math.min(1, verified + Math.min(self, SELF_CAP));
 }
 
-function masteryOf(questionIds, qlog, reference, kind) {
-  if (reference <= 0) return 0;
+/** MaÃ®trise d'une question, de 0 Ã  1 (0 si jamais travaillÃ©e). */
+export function questionFraction(qlog = {}, qid) {
+  return scoreOf(qlog[qid] ?? []) ?? 0;
+}
+
+/** MaÃ®trise d'une question en pourcentage entier (100 seulement si elle est vraiment Ã  100 %). */
+export function questionPct(progress, qid) {
+  return Math.floor(100 * questionFraction(progress.qlog, qid));
+}
+
+/** Vrai si la question est maÃ®trisÃ©e Ã  100 %. */
+export function isQuestionMastered(progress, qid) {
+  return questionFraction(progress.qlog, qid) >= 1;
+}
+
+/** Moyenne des maÃ®trises d'une liste de questions (0 Ã  1), Ã©ventuellement filtrÃ©e par nature. */
+function meanFraction(questionIds, qlog, kind) {
+  if (!questionIds.length) return 0;
   let sum = 0;
   for (const id of questionIds) {
     const events = (qlog[id] ?? []).filter((e) => !kind || kindOf(e.f) === kind);
-    const s = scoreOf(events);
-    if (s !== null) sum += s;
+    sum += scoreOf(events) ?? 0;
   }
-  return 100 * Math.min(1, sum / reference);
+  return sum / questionIds.length;
 }
 
-/** Niveau de maîtrise. « Maître » exige la certification. */
+/** Niveau de maÃ®trise. Â« MaÃ®tre Â» exige la certification. */
 export function levelOf(mastery, certified = false) {
   let lvl = LEVELS[0];
   for (const l of LEVELS) if (mastery >= l.min) lvl = l;
-  if (lvl.name === 'Maître' && !certified) return LEVELS[4];
+  if (lvl.name === 'MaÃ®tre' && !certified) return LEVELS[4];
   return lvl;
 }
 
 export function confidenceLabel(c) {
   if (c < 40) return 'Faible';
   if (c < 75) return 'Moyenne';
-  return 'Élevée';
+  return 'Ã‰levÃ©e';
 }
 
-/** Une question dont la dernière réponse était fausse (pour le mode « reprise »). */
+/** Une question dont la derniÃ¨re rÃ©ponse Ã©tait fausse (pour le mode Â« reprise Â»). */
 export function lastWasFailed(qlog = {}, id) {
   const events = qlog[id];
   return Boolean(events?.length) && events[events.length - 1].v === 0;
 }
 
-/** Statistiques d'une compétence à partir de ses questions et de la progression. */
+/** Statistiques d'une compÃ©tence Ã  partir de ses questions et de la progression. */
 export function statsForSkill(skill, questions, progress) {
   const qlog = progress.qlog ?? {};
   const rec = progress.skills?.[skill.id] ?? {};
   const qids = questions.map((q) => q.id);
-  const reference = Math.min(REFERENCE_COUNT, qids.length);
   const events = qids.reduce((n, id) => n + (qlog[id]?.length ?? 0), 0);
   const hasPractice = questions.some((q) => (q.formats ?? []).some((f) => PRACTICE_FORMATS.includes(f)));
 
-  let mastery = masteryOf(qids, qlog, reference, null);
-  let theory = masteryOf(qids, qlog, reference, 'theory');
-  let practice = masteryOf(qids, qlog, reference, 'practice');
-  // Données sauvegardées avant la v2 : on garde la maîtrise connue tant qu'il n'y a pas de nouvelles réponses.
-  if (events === 0 && rec.mastery > 0) {
-    mastery = theory = practice = rec.mastery;
-  }
+  const fractions = qids.map((id) => questionFraction(qlog, id));
+  const masteredCount = fractions.filter((f) => f >= 1).length;
+  const allMastered = qids.length > 0 && masteredCount === qids.length;
+  const mastery = Math.floor(100 * meanFraction(qids, qlog, null));
+  const theory = Math.floor(100 * meanFraction(qids, qlog, 'theory'));
+  const practice = Math.floor(100 * meanFraction(qids, qlog, 'practice'));
+  const qPct = Object.fromEntries(qids.map((id, i) => [id, Math.floor(100 * fractions[i])]));
 
   const goodDays = rec.goodDays?.length ?? 0;
   const days = rec.days?.length ?? 0;
@@ -163,11 +202,11 @@ export function statsForSkill(skill, questions, progress) {
   );
   const certified = rec.certified ?? null;
 
-  // Fraîcheur : temps écoulé depuis la dernière réponse sur la compétence.
+  // FraÃ®cheur : temps Ã©coulÃ© depuis la derniÃ¨re rÃ©ponse sur la compÃ©tence.
   const times = qids.flatMap((id) => (qlog[id] ?? []).map((e) => e.t));
   const lastAt = times.length ? Math.max(...times) : null;
   const staleDays = lastAt ? Math.floor((Date.now() - lastAt) / DAY) : null;
-  const risk = staleDays === null ? null : staleDays >= 14 ? 'Élevé' : staleDays >= 7 ? 'Moyen' : 'Faible';
+  const risk = staleDays === null ? null : staleDays >= 14 ? 'Ã‰levÃ©' : staleDays >= 7 ? 'Moyen' : 'Faible';
 
   // Tendance : stagnation (5 derniers points quasi identiques) ou acquisition rapide (< 3 jours).
   const recent = (rec.history ?? []).slice(-5).map((h) => h.m);
@@ -181,10 +220,13 @@ export function statsForSkill(skill, questions, progress) {
     id: skill.id,
     qCount: qids.length,
     events,
-    mastery: Math.round(mastery),
-    theory: Math.round(theory),
-    practice: Math.round(practice),
+    mastery,
+    theory,
+    practice,
     hasPractice,
+    masteredCount,
+    allMastered,
+    qPct,
     confidence,
     confidenceLabel: confidenceLabel(confidence),
     level: levelOf(mastery, Boolean(certified)),
@@ -203,8 +245,8 @@ export function statsForSkill(skill, questions, progress) {
 }
 
 /**
- * Statistiques de toutes les compétences, plus les lacunes et les compétences bloquantes
- * (une lacune dont dépend une compétence pas encore certifiée).
+ * Statistiques de toutes les compÃ©tences, plus les lacunes et les compÃ©tences bloquantes
+ * (une lacune dont dÃ©pend une compÃ©tence pas encore certifiÃ©e).
  */
 export function buildStats(skills, bank, progress) {
   const bySkill = {};
@@ -225,19 +267,19 @@ export function buildStats(skills, bank, progress) {
 }
 
 /**
- * XP d'une réponse, selon la maîtrise de cet exercice avant la réponse.
- * Exercice nouveau : ×1,5 ; exercice déjà maîtrisé : ×0,5. Une erreur rapporte XP_WRONG.
+ * XP d'une rÃ©ponse, selon la maÃ®trise de la question avant la rÃ©ponse.
+ * Question nouvelle : Ã—1,5 ; question dÃ©jÃ  maÃ®trisÃ©e : Ã—0,5. Une erreur rapporte XP_WRONG.
  */
 export function xpForAnswer(q, ok, events = [], verified = true) {
   if (!ok) return XP_WRONG;
   const base = 10 + (q.difficulty ?? 1) * 5;
   const mastered = scoreOf(events) ?? 0;
   const factor = 1.5 - Math.min(1, mastered);
-  // Une auto-évaluation « réussie » rapporte beaucoup moins : on ne gagne pas des XP en se notant bien.
+  // Une auto-Ã©valuation Â« rÃ©ussie Â» rapporte beaucoup moins : on ne gagne pas des XP en se notant bien.
   return Math.round(base * factor * (verified ? 1 : 0.4));
 }
 
-/** Applique le résultat d'une réponse : SRS, journal, historique, certification, XP, activité. */
+/** Applique le rÃ©sultat d'une rÃ©ponse : SRS, journal, historique, certification, XP, activitÃ©. */
 export function recordAnswer(progress, bank, q, ok, quality, format, verified = true) {
   const p = structuredClone(progress);
   const now = Date.now();
@@ -247,13 +289,13 @@ export function recordAnswer(progress, bank, q, ok, quality, format, verified = 
 
   p.cards[q.id] = nextCard(p.cards[q.id], quality, now);
   const event = { t: now, v: valueOfAnswer(ok, quality, verified), f: format ?? 'single_choice' };
-  if (!verified) event.s = 1; // marque une auto-évaluation
+  if (!verified) event.s = 1; // marque une auto-Ã©valuation
   p.qlog[q.id] = [...log, event].slice(-MAX_LOG);
 
-  // Journal par matière et par jour : alimente le tableau d'apprentissage (vue Streaks).
+  // Journal par matiÃ¨re et par jour : alimente le tableau d'apprentissage (vue Streaks).
   p.journal = addJournal(p.journal ?? {}, now, q.subjectId, ok);
 
-  // Régularité : un retour après une longue pause est récompensé, jamais le fait de s'absenter.
+  // RÃ©gularitÃ© : un retour aprÃ¨s une longue pause est rÃ©compensÃ©, jamais le fait de s'absenter.
   const today = dayKey(now);
   p.activity = p.activity ?? {};
   if (!p.activity[today]) {
@@ -268,7 +310,7 @@ export function recordAnswer(progress, bank, q, ok, quality, format, verified = 
   const rec = { ...(p.skills[q.skill] ?? {}) };
   rec.seen = (rec.seen ?? 0) + 1;
   rec.days = addDay(rec.days, day);
-  // Un jour « réussi » exige une réponse vérifiée : l'auto-évaluation ne compte pas pour la certification.
+  // Un jour Â« rÃ©ussi Â» exige une rÃ©ponse vÃ©rifiÃ©e : l'auto-Ã©valuation ne compte pas pour la certification.
   if (ok && verified) rec.goodDays = addDay(rec.goodDays, day);
   p.skills[q.skill] = rec;
 
@@ -277,14 +319,15 @@ export function recordAnswer(progress, bank, q, ok, quality, format, verified = 
 
   rec.history = [...(rec.history ?? []), { t: now, m: s.mastery }].slice(-MAX_HISTORY);
   const practiceOk = !s.hasPractice || s.practice >= CERT.practice;
-  if (!rec.certified && s.mastery >= CERT.mastery && (rec.goodDays?.length ?? 0) >= CERT.goodDays && practiceOk) {
+  // Certification : toutes les questions Ã  100 %, sur au moins CERT.goodDays jours diffÃ©rents.
+  if (!rec.certified && s.allMastered && (rec.goodDays?.length ?? 0) >= CERT.goodDays && practiceOk) {
     rec.certified = now;
   }
 
   p.xp += xpGain;
   p.stats.answered += 1;
   if (ok) p.stats.correct += 1;
-  // Séries : bonnes réponses d'affilée, et rebonds après une erreur.
+  // SÃ©ries : bonnes rÃ©ponses d'affilÃ©e, et rebonds aprÃ¨s une erreur.
   p.stats.run = ok ? (p.stats.run ?? 0) + 1 : 0;
   p.stats.runBest = Math.max(p.stats.runBest ?? 0, p.stats.run);
   if (ok && prevFailed) p.stats.recoveries = (p.stats.recoveries ?? 0) + 1;

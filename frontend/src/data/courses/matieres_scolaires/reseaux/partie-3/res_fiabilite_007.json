@@ -1,0 +1,45 @@
+{
+    "id": "reseaux-fiabilite-7",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Le protocole HDLC",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_115_presentation-hdlc",
+        "title": "I. Présentation générale du protocole HDLC"
+      },
+      {
+        "id": "res_116_fonctionnement-hdlc",
+        "title": "II. Le fonctionnement général de HDLC"
+      },
+      {
+        "id": "res_117_types-trames",
+        "title": "III. Les trois types de trames HDLC : I, S et U"
+      },
+      {
+        "id": "res_118_format-trame",
+        "title": "IV. Le format et la structure d'une trame HDLC"
+      },
+      {
+        "id": "res_119_champ-commande",
+        "title": "V. Le champ de commande et la numérotation NS/NR"
+      },
+            {
+        "id": "res_120_trames-supervision",
+        "title": "VI. Les trames de supervision : RR, RNR, REJ et SREJ"
+      },
+      {
+        "id": "res_121_connexion-hdlc",
+        "title": "VII. L'ouverture et la fermeture d'une liaison HDLC"
+      },
+      {
+        "id": "res_122_temporisateurs-hdlc",
+        "title": "VIII. Les temporisateurs HDLC : T1 et T2"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 7
+  }

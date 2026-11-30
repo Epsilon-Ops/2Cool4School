@@ -1,0 +1,34 @@
+
+{
+    "id": "reseaux-fiabilite-2",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Contrôle d'intégrité et détection des erreurs",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_090_erreurs",
+        "title": "I. La notion d'erreur et le taux d'erreur binaire (BER)"
+      },
+      {
+        "id": "res_091_probabilite-erreur",
+        "title": "II. La probabilité d'erreur d'une trame"
+      },
+      {
+        "id": "res_092_detection-erreurs",
+        "title": "III. Les mécanismes de détection d'erreurs"
+      },
+      {
+        "id": "res_093_checksum",
+        "title": "IV. La somme de contrôle (Checksum)"
+      },
+      {
+        "id": "res_094_parite",
+        "title": "V. Le bit de parité"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 2
+  }  

@@ -1,0 +1,41 @@
+{
+    "id": "reseaux-fiabilite-5",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Protocoles à anticipation et gestion des fenêtres",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_106_anticipation",
+        "title": "I. Le principe des protocoles à anticipation"
+      },
+      {
+        "id": "res_107_fenetre-emission",
+        "title": "II. La fenêtre d'émission"
+      },
+      {
+        "id": "res_108_taille-fenetre",
+        "title": "III. Le dimensionnement optimal de la fenêtre d'émission"
+      },
+      {
+        "id": "res_109_fenetre-glissante-sautante",
+        "title": "IV. La gestion glissante et sautante de la fenêtre"
+      },
+      {
+        "id": "res_110_rejet-simple",
+        "title": "V. Le mécanisme de rejet simple"
+      },
+      {
+        "id": "res_111_rejet-selectif",
+        "title": "VI. Le mécanisme de rejet sélectif"
+      },
+      {
+        "id": "res_112_fenetre-reception",
+        "title": "VII. La fenêtre de réception"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 5
+  }

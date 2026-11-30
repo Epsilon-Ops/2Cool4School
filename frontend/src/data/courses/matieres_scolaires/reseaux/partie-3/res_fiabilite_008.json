@@ -1,0 +1,33 @@
+{
+    "id": "reseaux-fiabilite-8",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Étude pratique : échanges et gestion des erreurs avec HDLC",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_123_regles-reprise",
+        "title": "I. Les règles de reprise et la gestion des fenêtres"
+      },
+      {
+        "id": "res_124_echange-donnees",
+        "title": "II. Exemple d'échange de données en HDLC"
+      },
+      {
+        "id": "res_125_gestion-erreurs",
+        "title": "III. La gestion des erreurs et le rejet simple"
+      },
+      {
+        "id": "res_126_controle-flux-hdlc",
+        "title": "IV. Exemple de contrôle de flux avec HDLC"
+      },
+      {
+        "id": "res_127_fenetre-sautante-hdlc",
+        "title": "V. La gestion sautante de la fenêtre dans HDLC"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 8
+  }

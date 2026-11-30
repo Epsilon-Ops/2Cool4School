@@ -1,0 +1,38 @@
+
+{
+    "id": "reseaux-fiabilite-3",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.fiabilite",
+    "title": "Fiabilité des transmissions : le protocole Send & Wait",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_095_send-wait",
+        "title": "I. Le principe du protocole Send & Wait"
+      },
+      {
+        "id": "res_096_acquittement",
+        "title": "II. Les accusés de réception (ACK)"
+      },
+      {
+        "id": "res_097_temporisation",
+        "title": "III. La temporisation et la retransmission"
+      },
+      {
+        "id": "res_098_duplication",
+        "title": "IV. La détection et la gestion des messages dupliqués"
+      },
+      {
+        "id": "res_099_numerotation",
+        "title": "V. La numérotation des messages : NS et NR"
+      },
+      {
+        "id": "res_100_acquittement-numerote",
+        "title": "VI. La numérotation des accusés de réception"
+      }
+    ],
+    "chapter": "Fiabilité des Protocoles",
+    "chapterOrder": 3,
+    "order": 3
+  }  

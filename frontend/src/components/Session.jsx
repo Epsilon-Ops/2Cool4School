@@ -3,13 +3,15 @@ import Activity from './Activity.jsx';
 import MathText from './MathText.jsx';
 import Mascot from './Mascot.jsx';
 import { pickQuestions, dueQuestions } from '../engine/selection.js';
+import { shuffle } from '../engine/random.js';
 import { availableFormats, buildExercise, FORMAT_LABELS, explainOf } from '../engine/formats.js';
-import { xpForAnswer } from '../engine/mastery.js';
+import { xpForAnswer, questionPct } from '../engine/mastery.js';
 
-function makeExercise(q) {
+/** Exercice pour la question q. En répétition, `pref` impose le format s'il existe pour cette question. */
+function makeExercise(q, pref = null) {
   if (!q) return null;
   const formats = availableFormats(q);
-  const format = formats[Math.floor(Math.random() * formats.length)];
+  const format = pref && formats.includes(pref) ? pref : formats[Math.floor(Math.random() * formats.length)];
   return buildExercise(q, format);
 }
 
@@ -19,7 +21,7 @@ function revealOf(ex, q) {
 }
 
 const EMPTY_MESSAGE = {
-  reprise: 'Aucune erreur à reprendre pour l’instant, bravo !',
+  reprise: 'Aucune erreur à reprendre pour lâ€™instant, bravo !',
   assimilation: 'Aucune lacune détectée pour le moment.',
 };
 
@@ -30,13 +32,35 @@ const EMPTY_MESSAGE = {
  * skill = { id, name, color, review?, mix? } ; review pour les révisions dues, mix pour le mélange.
  */
 export default function Session({ skill, bank, config, progress, stats, onAnswer, onExit }) {
+  // Mode répétition : format imposé et ordre choisi. Entraînement : format tiré au sort, ordre aléatoire.
+  const repeat = Boolean(config.repeat);
+  const prefFormat = repeat ? config.format ?? null : null;
   const [queue, setQueue] = useState(() => {
     const isGlobal = Boolean(skill.review || skill.mix);
     const due = skill.review ? dueQuestions(bank, progress) : [];
     const base = skill.questionIds ? bank.filter((q) => skill.questionIds.includes(q.id)) : bank;
     const pool = (skill.review && due.length ? due : base).filter(
-      (q) => availableFormats(q).length > 0 && !progress.skills[q.skill]?.paused,
+      (q) =>
+        availableFormats(q).length > 0 &&
+        !progress.skills[q.skill]?.paused &&
+        (!prefFormat || availableFormats(q).includes(prefFormat)),
     );
+    if (repeat && config.order === 'weakest') {
+      // Les questions les moins maîtrisées d'abord (ordre aléatoire pour départager les égalités).
+      return shuffle(pool.filter((q) => isGlobal || q.skill === skill.id))
+        .sort((a, b) => questionPct(progress, a.id) - questionPct(progress, b.id))
+        .slice(0, config.count);
+    }
+    if (repeat && config.order === 'ordered') {
+      // Ordre du cours : on suit l'ordre de la liste de questions, sans mélange.
+      const sequence = skill.questionIds
+        ? skill.questionIds.map((id) => bank.find((q) => q.id === id)).filter(Boolean)
+        : bank;
+      const ids = new Set(pool.map((q) => q.id));
+      return sequence
+        .filter((q) => ids.has(q.id) && (isGlobal || q.skill === skill.id))
+        .slice(0, config.count);
+    }
     return pickQuestions(pool, {
       skill: isGlobal ? undefined : skill.id,
       count: config.count,
@@ -47,7 +71,7 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
     });
   });
   const [idx, setIdx] = useState(0);
-  const [ex, setEx] = useState(() => makeExercise(queue[0]));
+  const [ex, setEx] = useState(() => makeExercise(queue[0], prefFormat));
   const [feedback, setFeedback] = useState(null);
   const [results, setResults] = useState([]); // premières tentatives : { ok }
   const [xp, setXp] = useState(0);
@@ -102,7 +126,7 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
       return;
     }
     setIdx(idx + 1);
-    setEx(makeExercise(queue[idx + 1]));
+    setEx(makeExercise(queue[idx + 1], prefFormat));
     setFeedback(null);
   }
 
@@ -133,7 +157,11 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
       <div className="session">
         <div className="summary">
           <Mascot mood="idle" size={96} />
-          <p>{EMPTY_MESSAGE[config.mode] ?? 'Pas encore de questions pour cette sélection.'}</p>
+          <p>
+            {prefFormat
+              ? 'Aucune question ne correspond à ce format dans cette sélection.'
+              : EMPTY_MESSAGE[config.mode] ?? 'Pas encore de questions pour cette sélection.'}
+          </p>
           <button className="check" onClick={onExit}>Retour</button>
         </div>
       </div>
@@ -163,7 +191,7 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
               <ol className="correction">
                 {log.map((l, i) => (
                   <li key={i} className={l.ok ? 'good' : 'bad'}>
-                    <b>{l.ok ? '✓' : '✗'} <MathText text={l.ex.prompt} /></b>
+                    <b>{l.ok ? 'âœ“' : 'âœ—'} <MathText text={l.ex.prompt} /></b>
                     <span>Réponse : <MathText text={revealOf(l.ex, l.q)} /></span>
                     <p><MathText text={explainOf(l.ex, config.explain)} /></p>
                   </li>
@@ -183,11 +211,11 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
   return (
     <div className={`session ${feedback ? 'has-feedback' : ''}`} style={{ '--c': skill.color }}>
       <div className="session-top">
-        <button className="close" onClick={onExit} aria-label="Quitter">✕</button>
+        <button className="close" onClick={onExit} aria-label="Quitter">âœ•</button>
         <div className="bar" role="progressbar" aria-valuenow={Math.round(pct)} aria-valuemin={0} aria-valuemax={100}>
           <div style={{ width: `${pct}%` }} />
         </div>
-        {combo >= 2 && <span key={combo} className="combo">🔥 {combo}</span>}
+        {combo >= 2 && <span key={combo} className="combo">ðŸ”¥ {combo}</span>}
         {left !== null && (
           <span className="timer">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span>
         )}
@@ -196,6 +224,7 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
       {ex && (
         <div className="exercise-card" key={idx}>
           <span className="fmt-tag">{FORMAT_LABELS[ex.format]}{tag && ` · ${tag}`}</span>
+          <span className="q-pct" title="Maîtrise de cette question : 100 % = maîtrisée à fond">Maîtrise de la question : {questionPct(progress, current.id)} %</span>
           <Activity ex={ex} done={!!feedback} onResult={submit} />
         </div>
       )}

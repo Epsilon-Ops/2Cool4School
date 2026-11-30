@@ -1,0 +1,228 @@
+Skills (LIFLC) :
+    liflc.rappels - Module 1 [Rappels de mathématiques]
+    liflc.logique_prop
+    liflc.logique_premier
+    liflc.prog_coq
+    liflc.suite_coq
+    liflc.preuves_coq
+    liflc.induction_coq
+
+    >> Module 1 [Rappels de mathématiques]
+        --> Thème 1 : Rappels mathématiques et propriétés des ensembles
+            + liflc_001_stabilite [Stabilité des ensembles par les opérations]
+            + liflc_002_cloture [Clôture d'un ensemble par une opération]
+            + liflc_003_relations [Fermeture réflexive et transitive des relations]
+
+        --> Thème 2 : Raisonnement par induction
+            + liflc_004_induction [Principe de démonstration par induction sur ℕ]
+            + liflc_005_sommes [Démonstration de formules de sommes par induction]
+            + liflc_006_divisibilite [Démonstration de propriétés de divisibilité par induction]
+
+        --> Thème 3 : Ensembles inductifs et définitions récursives
+            + liflc_007_ensembles-inductifs [Définition et construction d'ensembles inductifs]
+            + liflc_008_palindromes [Définition inductive des palindromes sur un alphabet]
+            + liflc_009_mots [Définition inductive d'ensembles de mots]
+            + liflc_010_listes [Définition inductive des listes d'entiers]
+            + liflc_011_fonctions-recursives [Définition et calcul de fonctions récursives sur les listes]
+            + liflc_012_longueur-listes [Démonstration de la longueur des listes par induction]
+
+        --> Thème 4 : Relations de réécriture et confluence
+            + liflc_013_recriture [Relations binaires de réécriture]
+            + liflc_014_confluence [Confluence et confluence locale]
+            + liflc_015_lemme-newman [Lemme de Newman : confluence et terminaison]
+            + liflc_016_bien-fondee [Relations bien fondées et démonstration de la confluence]
+
+    >> Module 2 [Logique Propositionelle]
+        --> Thème 1 : Syntaxe et formules propositionnelles
+            + liflc_017_formules [Définition et reconnaissance des formules propositionnelles]
+            + liflc_018_operateurs [Priorité et ordre d'application des opérateurs logiques]
+            + liflc_019_interpretations [Interprétation et substitution de variables propositionnelles]
+            + liflc_020_validite [Validité, satisfiabilité et insatisfiabilité des formules]
+            + liflc_021_equivalences [Équivalences logiques et équivalences remarquables]
+
+        --> Thème 2 : Modélisation et démonstrations sémantiques
+            + liflc_022_modelisation [Traduction d'énoncés en formules propositionnelles]
+            + liflc_023_semantique [Démonstration sémantique et conséquence logique]
+            + liflc_024_raisonnement [Démonstration de conclusions à partir d'hypothèses]
+            + liflc_025_applications [Résolution de problèmes concrets par la logique propositionnelle]
+
+        --> Thème 3 : Déduction naturelle
+            + liflc_026_sequents [Définition et démonstration des séquents prouvables]
+            + liflc_027_regles [Règles d'introduction et d'élimination des connecteurs logiques]
+            + liflc_028_implication [Démonstration de propriétés de l'implication]
+            + liflc_029_negation [Négation, contradiction et faux]
+            + liflc_030_peirce [Loi de Peirce]
+            + liflc_031_tiers-exclu [Principe du tiers exclu]
+            + liflc_032_demonstrations [Démonstrations en déduction naturelle à partir d'hypothèses]
+
+        --> Thème 4 : Forme normale conjonctive et résolution
+            + liflc_033_fnc [Transformation de formules en forme normale conjonctive (FNC)]
+            + liflc_034_clauses [Décomposition et dénombrement des clauses]
+            + liflc_035_equisatisfiabilite [Équisatisfiabilité et transformation de formules]
+            + liflc_036_taille-lineaire [Transformation en formules de taille linéaire]
+            + liflc_037_resolution [Principe de résolution propositionnelle]
+            + liflc_038_factorisation [Règle de factorisation des clauses]
+            + liflc_039_preuve-resolution [Démonstration de formules par résolution]
+
+    >> Module 3 [Logique du premier ordre]
+        --> Thème 1 : Syntaxe et structure des formules du premier ordre
+            + liflc_040_langage-premier-ordre [Définition d'un langage du premier ordre : constantes, fonctions et relations]
+            + liflc_041_termes [Construction et reconnaissance des termes]
+            + liflc_042_formules [Construction et reconnaissance des formules du premier ordre]
+            + liflc_043_variables-libres [Variables libres et variables liées]
+            + liflc_044_quantificateurs [Quantificateurs universel et existentiel]
+
+        --> Thème 2 : Filtrage et unification des termes
+            + liflc_045_filtrage [Filtrage de termes par des motifs]
+            + liflc_046_substitution [Substitutions de variables dans les termes]
+            + liflc_047_unification [Principe et algorithme d'unification]
+            + liflc_048_mgu [Calcul du plus général unificateur (MGU)]
+
+        --> Thème 3 : Modélisation et sémantique du premier ordre
+            + liflc_049_modelisation [Traduction d'énoncés en formules du premier ordre]
+            + liflc_050_quantification [Modélisation avec les quantificateurs universels et existentiels]
+            + liflc_051_relations [Modélisation des propriétés et relations entre individus]
+            + liflc_052_egalite [Utilisation de l'égalité et expression de l'unicité]
+            + liflc_053_correction-completude [Correction et complétude des fonctions interprétées]
+            + liflc_054_arithmetique [Expression des propriétés arithmétiques dans un langage du premier ordre]
+            + liflc_055_listes [Modélisation des opérations sur les listes]
+
+        --> Thème 4 : Déduction naturelle en logique du premier ordre
+            + liflc_056_regles-premier-ordre [Règles d'introduction et d'élimination des quantificateurs]
+            + liflc_057_instanciation [Instanciation des variables et substitution de termes]
+            + liflc_058_egalite-deduction [Règles de déduction utilisant l'égalité]
+            + liflc_059_preuves-premier-ordre [Démonstrations en déduction naturelle du premier ordre]
+            + liflc_060_applications [Démonstration de propriétés mathématiques : involution, bijection et relations]
+
+        --> Thème 5 : Évaluation et interprétation des formules
+            + liflc_061_interpretation [Domaines d'interprétation et interprétation des symboles]
+            + liflc_062_valuation [Valuation des variables et affectation des valeurs]
+            + liflc_063_evaluation-termes [Évaluation des termes dans une interprétation]
+            + liflc_064_satisfaction [Satisfaction des formules dans une interprétation]
+            + liflc_065_proprietes-relations [Vérification des propriétés des relations dans différents domaines]
+
+        --> Thème 6 : Résolution en logique du premier ordre
+            + liflc_066_resolution-premier-ordre [Principe de résolution en logique du premier ordre]
+            + liflc_067_factorisation [Factorisation des clauses et unification des littéraux]
+            + liflc_068_preuves-resolution [Démonstration de formules par résolution]
+            + liflc_069_definitions-clauses [Représentation de fonctions sous forme d'ensembles de clauses]
+            + liflc_070_arithmetique-resolution [Définition de l'addition et de la multiplication par résolution]
+            + liflc_071_listes-resolution [Définition de la concaténation et du miroir des listes par résolution]
+
+    >> Module 4 [Programmation et preuves en Coq]
+        --> Thème 1 : Prise en main de Coq et du langage Gallina
+            + liflc_072_introduction-coq [Introduction à Coq et à l'environnement Gallina]
+            + liflc_073_definition [Déclaration d'objets et de fonctions avec Definition]
+            + liflc_074_calcul [Évaluation d'expressions avec Compute]
+            + liflc_075_types [Vérification et affichage des types avec Check et Print]
+
+        --> Thème 2 : Types inductifs et filtrage de motifs
+            + liflc_076_types-enumeres [Définition de types énumérés avec Inductive]
+            + liflc_077_pattern-matching [Filtrage de motifs avec match et with]
+            + liflc_078_fonctions-types [Définition de fonctions sur les types inductifs]
+            + liflc_079_booleens [Définition des booléens et des opérations logiques]
+            + liflc_080_composition [Composition de fonctions booléennes]
+
+        --> Thème 3 : Entiers naturels et fonctions récursives
+            + liflc_081_entiers-inductifs [Construction des entiers naturels avec Z et Succ]
+            + liflc_082_successeur-predecesseur [Définition des fonctions successeur et prédécesseur]
+            + liflc_083_recursivite [Définition de fonctions récursives avec Fixpoint]
+            + liflc_084_addition [Implémentation de l'addition sur les entiers naturels]
+            + liflc_085_multiplication [Implémentation de la multiplication sur les entiers naturels]
+            + liflc_086_parite [Détermination de la parité d'un entier]
+            + liflc_087_factorielle [Implémentation de la fonction factorielle]
+            + liflc_088_soustraction [Implémentation de la soustraction non négative]
+            + liflc_089_comparaison [Comparaison et égalité des entiers naturels]
+
+        --> Thème 4 : Premières preuves en logique propositionnelle avec Coq
+            + liflc_090_propositions [Déclaration de variables propositionnelles avec Prop]
+            + liflc_091_assumption [Utilisation de assumption pour appliquer une hypothèse]
+            + liflc_092_introduction-implication [Introduction de l'implication avec intro]
+            + liflc_093_elimination-implication [Élimination de l'implication avec apply]
+            + liflc_094_conjonction [Introduction et décomposition de la conjonction avec split et destruct]
+            + liflc_095_disjonction [Introduction et décomposition de la disjonction avec left, right et destruct]
+            + liflc_096_faux [Manipulation de False et principe ex falso quodlibet]
+            + liflc_097_tactiques [Utilisation des tactiques fondamentales pour construire des preuves]
+
+    >> Module 5 [Suite de programmation en Coq]
+        --> Thème 1 : Manipulation des listes en Coq
+            + liflc_098_listes-inductives [Définition inductive des listes d'entiers naturels]
+            + liflc_099_concatenation [Implémentation de la concaténation de listes avec Fixpoint]
+            + liflc_100_longueur [Implémentation de la fonction de calcul de longueur d'une liste]
+            + liflc_101_appartenance [Détermination de l'appartenance d'un élément à une liste]
+
+        --> Thème 2 : Modélisation et preuves propositionnelles avec Coq
+            + liflc_102_modelisation [Traduction de problèmes logiques en propositions Coq]
+            + liflc_103_demonstrations [Démonstration de conclusions à partir d'hypothèses]
+            + liflc_104_negation [Manipulation de la négation avec not et unfold]
+            + liflc_105_contradiction [Démonstration par contradiction avec contradiction]
+            + liflc_106_de-morgan [Démonstration des lois de De Morgan]
+
+        --> Thème 3 : Logique classique et tiers exclu
+            + liflc_107_tiers-exclu [Utilisation du principe du tiers exclu dans Coq]
+            + liflc_108_double-negation [Équivalence entre une proposition et sa double négation en logique classique]
+            + liflc_109_peirce [Démonstration de la loi de Peirce]
+            + liflc_110_exfalso [Utilisation de exfalso pour démontrer une proposition à partir d'une contradiction]
+
+        --> Thème 4 : Équivalences logiques et démonstrations avancées
+            + liflc_111_equivalence [Démonstration d'équivalences logiques avec iff]
+            + liflc_112_commutativite [Démonstration de la commutativité de la disjonction]
+            + liflc_113_conjonction-implication [Équivalence entre implication successive et implication sous conjonction]
+            + liflc_114_distribution [Équivalence entre implications séparées et implication d'une conjonction]
+            + liflc_115_applications [Modélisation et démonstration de problèmes concrets en Coq]
+
+    >> Module 6 [Égalité et preuves en Coq]
+        --> Thème 1 : Égalité et quantification universelle
+            + liflc_116_egalite [Introduction et élimination de l'égalité avec reflexivity et rewrite]
+            + liflc_117_substitution [Substitution de termes à partir d'une égalité]
+            + liflc_118_contradiction [Détection d'égalités impossibles avec discriminate]
+            + liflc_119_quantificateur-universel [Introduction et démonstration du quantificateur universel]
+            + liflc_120_simplification [Simplification et évaluation des expressions avec simpl et cbv]
+            + liflc_121_proprietes-booleens [Démonstration des propriétés des opérations booléennes]
+
+        --> Thème 2 : Fonctions sur les types inductifs et preuves associées
+            + liflc_122_types-enumeres [Définition et manipulation de types énumérés]
+            + liflc_123_comparaison-symboles [Définition d'une fonction de comparaison de symboles]
+            + liflc_124_correctitude [Démonstration de la correction d'une fonction de comparaison]
+            + liflc_125_completude [Démonstration de la complétude d'une fonction de comparaison]
+            + liflc_126_proprietes-inductives [Démonstration de propriétés sur les éléments d'un type inductif]
+
+        --> Thème 3 : Comparaison et égalité des types composés
+            + liflc_127_options [Définition et manipulation du type option nat]
+            + liflc_128_comparaison-options [Comparaison de valeurs optionnelles avec comp_option_nat]
+            + liflc_129_injectivite-constructeurs [Propriétés d'injectivité des constructeurs inductifs]
+            + liflc_130_paires [Manipulation des paires d'entiers et propriétés des projections]
+            + liflc_131_involution [Démonstration qu'une fonction swap est involutive]
+            + liflc_132_comparaison-paires [Comparaison de paires d'entiers avec comp_pair_nat]
+            + liflc_133_equivalence-comparaison [Correction et propriétés des fonctions de comparaison sur les types composés]
+
+    >> Module 7 [Quantification et induction en Coq]
+        --> Thème 1 : Quantificateur existentiel
+            + liflc_134_quantificateur-existential [Introduction du quantificateur existentiel avec exists]
+            + liflc_135_temoins [Construction de preuves existentielles à partir de témoins]
+            + liflc_136_existences [Démonstration de propriétés existentielles avec des fonctions]
+
+        --> Thème 2 : Récursivité et induction sur les entiers naturels
+            + liflc_137_induction-nat [Principe d'induction sur les entiers naturels avec nat_ind]
+            + liflc_138_cas-base [Démonstration du cas de base de l'induction]
+            + liflc_139_hypothese-induction [Utilisation de l'hypothèse d'induction]
+            + liflc_140_proprietes-addition [Démonstration des propriétés de l'addition : neutre et successeur]
+            + liflc_141_specialisation [Spécialisation de théorèmes avec specialize]
+            + liflc_142_commutativite [Démonstration de la commutativité de l'addition]
+
+        --> Thème 3 : Induction et propriétés des listes
+            + liflc_143_induction-listes [Principe d'induction sur les listes avec nlist_ind]
+            + liflc_144_structure-listes [Raisonnement sur les constructeurs de listes : liste vide et ajout en tête]
+            + liflc_145_longueur-listes [Démonstration des propriétés de la longueur des listes]
+            + liflc_146_egalite-listes [Démonstration de l'inégalité entre liste vide et liste non vide]
+            + liflc_147_concatenation [Propriétés de la concaténation de listes]
+            + liflc_148_longueur-concatenation [Longueur d'une concaténation et addition des longueurs]
+            + liflc_149_elements-neutres [Propriétés de la liste vide comme élément neutre de la concaténation]
+
+        --> Thème 4 : Appartenance et propriétés des fonctions sur les listes
+            + liflc_150_appartenance [Définition et évaluation de l'appartenance d'un élément à une liste]
+            + liflc_151_appartenance-vide [Démonstration de la fausseté de l'appartenance à une liste vide]
+            + liflc_152_appartenance-singleton [Appartenance à une liste singleton et égalité des éléments]
+            + liflc_153_correction-completude [Correction et complétude de la fonction d'appartenance]
+            + liflc_154_decomposition-listes [Caractérisation de l'appartenance par décomposition d'une liste en concaténation]
+            + liflc_155_injectivite-listes [Injectivité du constructeur de listes et manipulation des égalités]

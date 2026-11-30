@@ -1,8 +1,10 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { courses } from '../data/utils/courseLoader.js';
 import MathText from './MathText.jsx';
-import { noteKey, notionRead, sectionPct, coursePct, groupPct } from '../engine/courseProgress.js';
+import { noteKey, notionRead, sectionPct, coursePct, groupPct, courseMastered } from '../engine/courseProgress.js';
+import { questionPct } from '../engine/mastery.js';
 import Lens from './Lenses.jsx';
+import RepeatOptions, { TRAINING } from './RepeatOptions.jsx';
 
 /** Onglets de contenu rédigés par section (les trois premiers sont des outils, pas du contenu). */
 const LENS_TABS = new Set(['summary', 'examples', 'visual', 'step_by_step', 'simplified', 'detailed', 'comparison', 'mnemonics', 'case_studies', 'teach_back', 'mistakes']);
@@ -14,7 +16,7 @@ const CATEGORIES = categories.map((c) => [c.id, c.label]);
 const TABS = [
   ['analogies', 'Analogies'],
   ['terms', 'Mots & formules'],
-  ['practice', 'S’exercer'],
+  ['practice', 'Sâ€™exercer'],
   ['summary', 'Résumé du cours'],
   ['examples', 'Exemples'],
   ['visual', 'Schémas'],
@@ -38,7 +40,7 @@ function Bar({ pct }) {
   );
 }
 
-/** Arbre catégorie → matière → chapitre → cours. Seuls les cours avec du contenu sont listés. */
+/** Arbre catégorie â†’ matière â†’ chapitre â†’ cours. Seuls les cours avec du contenu sont listés. */
 export function buildTree(subjects) {
   const ready = courses.filter((c) => c.sections?.length > 0);
   return CATEGORIES.map(([cat, label]) => ({
@@ -75,12 +77,20 @@ function Body({ text, terms, onTerm }) {
   });
 }
 
-function Section({ course, section, index, open, onToggle, onPractice, progress, onSeen, playable }) {
+function Section({ course, section, index, open, onToggle, onPractice, progress, onSeen, playable, qById }) {
   const [tab, setTab] = useState('analogies');
   const [focus, setFocus] = useState(null);
   const count = section.questionIds?.length ?? 0;
   const [n, setN] = useState(Math.min(5, count));
+  const [opts, setOpts] = useState(TRAINING);
   const pct = sectionPct(course.id, section, progress, playable);
+  // Questions de la section, les moins maîtrisées en tête.
+  const questions = (section.questionIds ?? [])
+    .map((id) => qById[id])
+    .filter(Boolean)
+    .map((q) => ({ q, pct: questionPct(progress, q.id) }))
+    .sort((a, b) => a.pct - b.pct);
+  const masteredQ = questions.filter((x) => x.pct === 100).length;
 
   const seeTerm = (term) => onSeen(course.id, noteKey(section.id, term));
   const pickTerm = (term) => {
@@ -95,7 +105,7 @@ function Section({ course, section, index, open, onToggle, onPractice, progress,
         <span className="num">{index + 1}</span>
         <span className="lesson-title">{section.title}</span>
         <Bar pct={pct} />
-        <span className="chev" aria-hidden="true">▾</span>
+        <span className="chev" aria-hidden="true">â–¾</span>
       </button>
 
       {open && (
@@ -149,7 +159,19 @@ function Section({ course, section, index, open, onToggle, onPractice, progress,
 
           {tab === 'practice' && (
             <div className="lesson-practice">
-              <p className="muted">{count} question{count > 1 ? 's' : ''} liée{count > 1 ? 's' : ''} à cette section, sans indication de matière.</p>
+              <p className="muted">
+                {masteredQ}/{count} question{count > 1 ? 's' : ''} maîtrisée{count > 1 ? 's' : ''} à 100 %. Les moins maîtrisées sont en tête.
+              </p>
+              {questions.length > 0 && (
+                <ul className="q-list">
+                  {questions.map(({ q, pct: qp }) => (
+                    <li key={q.id} className="q-row">
+                      <Bar pct={qp} />
+                      <span className="q-text"><MathText text={q.prompt ?? q.template?.prompt ?? ''} /></span>
+                    </li>
+                  ))}
+                </ul>
+              )}
               <label className="count-pick">
                 Nombre de questions
                 <select value={n} onChange={(e) => setN(Number(e.target.value))} disabled={!count}>
@@ -158,8 +180,9 @@ function Section({ course, section, index, open, onToggle, onPractice, progress,
                   ))}
                 </select>
               </label>
-              <button className="btn btn-primary" disabled={!count} onClick={() => onPractice(section, n)}>
-                S’exercer sur {n} question{n > 1 ? 's' : ''}
+              <RepeatOptions value={opts} onChange={setOpts} />
+              <button className="btn btn-primary" disabled={!count} onClick={() => onPractice(section, { ...opts, count: n })}>
+                Sâ€™exercer sur {n} question{n > 1 ? 's' : ''}
               </button>
             </div>
           )}
@@ -169,51 +192,58 @@ function Section({ course, section, index, open, onToggle, onPractice, progress,
   );
 }
 
-/** Un cours ouvert : progression globale puis sous-sections dépliables. */
-function CourseView({ course, progress, onBack, onPractice, onSeen, playable }) {
-  const [openId, setOpenId] = useState(null);
+/** Un cours, replié par défaut : son ouverture révèle ses compétences, elles-mêmes dépliables une à une. */
+function CourseItem({ course, progress, onPractice, onSeen, playable, qById }) {
+  const [open, setOpen] = useState(false);
+  const [openSection, setOpenSection] = useState(null);
+  const mastered = courseMastered(course, progress, playable);
   return (
-    <div className="cours">
-      <button className="pill back" onClick={onBack}>← Tous les cours</button>
-      <section className="hero">
-        <div className="hero-main">
-          <span className="eyebrow">{course.subjectName} · {course.chapter}</span>
-          <h1>{course.title}</h1>
-          <p className="muted">{course.intro}</p>
-          <Bar pct={coursePct(course, progress, playable)} />
+    <li className={`course-item${open ? ' open' : ''}`}>
+      <button className="course-card" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+        <b>{course.title}</b>
+        {mastered && <span className="tag ok">Maîtrisé à fond</span>}
+        <Bar pct={coursePct(course, progress, playable)} />
+        <span className="chev" aria-hidden="true">â–¾</span>
+      </button>
+      {open && (
+        <div className="course-body">
+          {course.intro && <p className="muted">{course.intro}</p>}
+          <div className="lesson-list">
+            {course.sections.map((s, i) => (
+              <Section
+                key={s.id}
+                course={course}
+                section={s}
+                index={i}
+                open={openSection === s.id}
+                onToggle={() => setOpenSection(openSection === s.id ? null : s.id)}
+                onPractice={onPractice}
+                progress={progress}
+                playable={playable}
+                onSeen={onSeen}
+                qById={qById}
+              />
+            ))}
+          </div>
         </div>
-      </section>
-      <div className="lesson-list">
-        {course.sections.map((s, i) => (
-          <Section
-            key={s.id}
-            course={course}
-            section={s}
-            index={i}
-            open={openId === s.id}
-            onToggle={() => setOpenId(openId === s.id ? null : s.id)}
-            onPractice={onPractice}
-            progress={progress}
-            playable={playable}
-            onSeen={onSeen}
-          />
-        ))}
-      </div>
-    </div>
+      )}
+    </li>
   );
 }
 
-/** Vue « Cours » : catégories, matières, chapitres, cours, avec progression à chaque niveau. */
-export default function Cours({ subjects, progress, onSeen, onPractice, playable }) {
-  const [openCourse, setOpenCourse] = useState(null);
+/** Vue « Cours » : catégories, matières, chapitres, cours. Tout est replié par défaut. */
+export default function Cours({ subjects, progress, onSeen, onPractice, playable, bank = [] }) {
+  const [openSubs, setOpenSubs] = useState(() => new Set());
   const tree = buildTree(subjects);
+  const qById = useMemo(() => Object.fromEntries(bank.map((q) => [q.id, q])), [bank]);
 
-  if (openCourse) {
-    const course = courses.find((c) => c.id === openCourse);
-    if (course) {
-      return <CourseView course={course} progress={progress} onBack={() => setOpenCourse(null)} onPractice={onPractice} onSeen={onSeen} playable={playable} />;
-    }
-  }
+  const toggleSub = (id) =>
+    setOpenSubs((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
 
   if (tree.length === 0) return <p className="muted">Aucun cours disponible pour le moment.</p>;
 
@@ -223,26 +253,35 @@ export default function Cours({ subjects, progress, onSeen, onPractice, playable
         <section key={cat.cat} className="cours-cat">
           <h2 className="cat-title">{cat.label}</h2>
           {cat.subjects.map((sub) => (
-            <details key={sub.id} className="subject-block" open style={{ '--c': sub.color }}>
-              <summary>
+            <details key={sub.id} className="subject-block" open={openSubs.has(sub.id)} style={{ '--c': sub.color }}>
+              <summary
+                onClick={(e) => {
+                  e.preventDefault();
+                  toggleSub(sub.id);
+                }}
+              >
                 <span>{sub.emoji} {sub.name}</span>
                 <Bar pct={groupPct(sub.courses, progress, playable)} />
               </summary>
-              {sub.chapters.map((ch) => (
-                <div key={ch.title} className="chapter">
-                  <h3>{ch.title} <Bar pct={groupPct(ch.courses, progress, playable)} /></h3>
-                  <ul className="course-cards">
-                    {ch.courses.map((c) => (
-                      <li key={c.id}>
-                        <button className="course-card" onClick={() => setOpenCourse(c.id)}>
-                          <b>{c.title}</b>
-                          <Bar pct={coursePct(c, progress, playable)} />
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
+              {openSubs.has(sub.id) &&
+                sub.chapters.map((ch) => (
+                  <div key={ch.title} className="chapter">
+                    <h3>{ch.title} <Bar pct={groupPct(ch.courses, progress, playable)} /></h3>
+                    <ul className="course-cards">
+                      {ch.courses.map((c) => (
+                        <CourseItem
+                          key={c.id}
+                          course={c}
+                          progress={progress}
+                          onPractice={onPractice}
+                          onSeen={onSeen}
+                          playable={playable}
+                          qById={qById}
+                        />
+                      ))}
+                    </ul>
+                  </div>
+                ))}
             </details>
           ))}
         </section>

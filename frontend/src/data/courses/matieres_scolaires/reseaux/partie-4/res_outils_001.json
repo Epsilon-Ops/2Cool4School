@@ -1,0 +1,17 @@
+{
+    "id": "reseaux-outils-1",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.outils",
+    "title": "Introduction aux outils de travail et d'analyse réseau",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_128_presentation-outils",
+        "title": "I. Présentation des outils : Terminal, Wireshark et Filius"
+      }
+    ],
+    "chapter": "Outils (Wireshark + Filius)",
+    "chapterOrder": 4,
+    "order": 1
+  }
