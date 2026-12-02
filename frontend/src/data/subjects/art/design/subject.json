@@ -2,8 +2,8 @@
   "id": "des",
   "code": "DES",
   "name": "Design",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "✏️",
+  "color": "#65A30D",
+  "description": "Découvrez les principes du design et de la création visuelle : typographie, couleurs, composition, identité graphique, design d’interface, ergonomie, expérience utilisateur et conception de produits.",
   "category": "art"
 }

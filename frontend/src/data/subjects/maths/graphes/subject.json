@@ -2,8 +2,8 @@
   "id": "matthe",
   "code": "MATTHE",
   "name": "Théorie des graphes",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🕸️",
+  "color": "#E11D48",
+  "description": "Découvrez les graphes et leurs applications : sommets, arêtes, chemins, cycles, connexité, arbres, graphes orientés, coloration, parcours et algorithmes de recherche de chemins optimaux.",
   "category": "maths"
 }

@@ -145,7 +145,7 @@ export default function App() {
       course: { ...p.course, [courseId]: { ...(p.course?.[courseId] ?? {}), [key]: true } },
     }));
 
-  /** cfg = { count, repeat, format, order } choisi dans l'onglet « Sâ€™exercer » d'une section. */
+  /** cfg = { count, repeat, format, order } choisi dans l'onglet « S'exercer » d'une section. */
   const startPractice = (section, cfg) =>
     startSkill(
       { id: null, name: section.title, mix: true, questionIds: section.questionIds },
@@ -169,17 +169,17 @@ export default function App() {
 
           <div className="stats">
             <span className="chip xp" title="Points d'expérience : plus de points sur les exercices que tu maîtrises encore peu">
-              <span className="ico" aria-hidden="true">âš¡</span>
+              <span className="ico" aria-hidden="true">🫧</span>
               <span key={progress.xp} className="pop">{progress.xp}</span>
               <span className="unit-label">XP</span>
             </span>
             <button className="chip streak" onClick={() => setView({ name: 'streaks' })} title="Série de jours et semaines régulières : voir la rubrique Streaks">
-              <span className="ico" aria-hidden="true">ðŸ”¥</span>
+              <span className="ico" aria-hidden="true">⏳</span>
               <span key={streakDays} className="pop">{streakDays}</span>
               <span className="unit-label">j · {regular} sem.</span>
             </button>
             <span className="chip lvl" title={`Niveau logarithmique : encore ${lvl.toNext} XP avant le niveau ${lvl.level + 1} (${lvl.pct} % du niveau actuel)`}>
-              <span className="ico" aria-hidden="true">ðŸ †</span>
+              <span className="ico" aria-hidden="true">🔥</span>
               <span>Niv. {lvl.level} · {lvl.pct} %</span>
               <span className="lvl-bar" aria-hidden="true"><i style={{ width: `${lvl.pct}%` }} /></span>
               <small className="to-next">{lvl.toNext} XP</small>
@@ -261,12 +261,12 @@ export default function App() {
           <div className="toast">
             {toasts[0].reward !== undefined ? (
               <>
-                <span aria-hidden="true">ðŸ …</span> Succès : <b>{toasts[0].text}</b>
+                <span aria-hidden="true"> …</span> Succès : <b>{toasts[0].text}</b>
                 {toasts[0].reward > 0 && <em> +{toasts[0].reward} XP</em>}
               </>
             ) : (
               <>
-                <span aria-hidden="true">ðŸ …</span> <b>{toasts[0].text}</b>
+                <span aria-hidden="true"> …</span> <b>{toasts[0].text}</b>
               </>
             )}
             {toasts.length > 1 && <small> · +{toasts.length - 1} autre{toasts.length > 2 ? 's' : ''}</small>}

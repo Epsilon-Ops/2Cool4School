@@ -2004,7 +2004,7 @@ button.chip { cursor: pointer; font: inherit; }
   color: var(--muted, #666);
 }
 
-/* Liste des questions d'une section (onglet Sâ€™exercer) */
+/* Liste des questions d'une section (onglet S'exercer) */
 .q-list {
   list-style: none;
   padding: 0;

@@ -37,16 +37,16 @@ export default function LessonSheet({
 
   const diff = theory - practice;
   const insight =
-    !hasPractice ? 'Pas encore dâ€™exercice pratique pour cette compétence.'
+    !hasPractice ? 'Pas encore d\'exercice pratique pour cette compétence.'
     : events === 0 ? 'Commence pour comparer ta théorie et ta pratique.'
-    : diff >= 20 ? 'Tu retiens la théorie mais tu lâ€™appliques moins bien : fais les exercices pratiques.'
+    : diff >= 20 ? 'Tu retiens la théorie mais tu l\'appliques moins bien : fais les exercices pratiques.'
     : diff <= -20 ? 'Tu réussis la pratique sans toujours retenir la théorie : relis les définitions.'
     : 'Théorie et pratique sont au même niveau.';
 
   const reqs = [
     { ok: mastery >= CERT.mastery, text: `toutes les questions à ${CERT.mastery} % (${masteredCount}/${qCount})` },
     { ok: goodDays >= CERT.goodDays, text: `réussites sur ${CERT.goodDays} jours différents (${Math.min(goodDays, CERT.goodDays)}/${CERT.goodDays})` },
-    ...(hasPractice ? [{ ok: practice >= CERT.practice, text: `pratique â‰¥ ${CERT.practice} %` }] : []),
+    ...(hasPractice ? [{ ok: practice >= CERT.practice, text: `pratique comprise à ${CERT.practice} %` }] : []),
   ];
 
   return (
@@ -59,7 +59,7 @@ export default function LessonSheet({
         aria-labelledby="sheet-title"
         onClick={(e) => e.stopPropagation()}
       >
-        <button className="close" onClick={onClose} aria-label="Fermer">âœ•</button>
+        <button className="close" onClick={onClose} aria-label="Fermer">×•</button>
         <span className={`badge ${status}`}>{STATUS_LABEL[status]}</span>
         <span className="eyebrow">{subjectName}</span>
         <h3 id="sheet-title">{skill.name}</h3>
@@ -81,15 +81,15 @@ export default function LessonSheet({
         </ol>
 
         <div className="compare">
-          <div><span>Théorie</span><b>{events ? `${theory} %` : 'â€”'}</b></div>
-          <div><span>Pratique</span><b>{hasPractice && events ? `${practice} %` : 'â€”'}</b></div>
+          <div><span>Théorie</span><b>{events ? `${theory} %` : '? %'}</b></div>
+          <div><span>Pratique</span><b>{hasPractice && events ? `${practice} %` : '? %'}</b></div>
           <div><span>Confiance</span><b>{confidenceLabel} · {confidence} %</b></div>
-          <div><span>Fraîcheur</span><b>{staleDays === null ? 'â€”' : staleDays === 0 ? 'aujourdâ€™hui' : `${staleDays} j`}</b></div>
-          <div><span>Risque dâ€™oubli</span><b>{risk ?? 'â€”'}</b></div>
+          <div><span>Fraîcheur</span><b>{staleDays === null ? '? %' : staleDays === 0 ? 'aujourd\'hui' : `${staleDays} j`}</b></div>
+          <div><span>Risque d'oubli</span><b>{risk ?? '? %'}</b></div>
         </div>
         <p className="insight">{insight}</p>
-        {trend === 'stagnant' && <p className="insight">Ta maîtrise stagne : varie les types dâ€™exercices ou relis le cours.</p>}
-        {trend === 'fast' && <p className="insight">Acquise en moins de 3 jours : revois-la bientôt pour quâ€™elle reste solide.</p>}
+        {trend === 'stagnant' && <p className="insight">Ta maîtrise stagne : varie les types d'exercices ou relis le cours.</p>}
+        {trend === 'fast' && <p className="insight">Acquise en moins de 3 jours : revois-la bientôt pour qu'elle reste solide.</p>}
 
         {gap && (
           <p className="gap-note">
@@ -99,11 +99,11 @@ export default function LessonSheet({
 
         <h4>{certified ? 'Certification' : 'Pour être certifiée'}</h4>
         {certified ? (
-          <p className="cert-ok">âœ“ Certifiée le {new Date(certified).toLocaleDateString('fr-FR')}</p>
+          <p className="cert-ok">×“ Certifiée le {new Date(certified).toLocaleDateString('fr-FR')}</p>
         ) : (
           <ul className="cert-req">
             {reqs.map((r) => (
-              <li key={r.text} className={r.ok ? 'ok' : ''}><span>{r.ok ? 'âœ“' : 'â—‹'}</span>{r.text}</li>
+              <li key={r.text} className={r.ok ? 'ok' : ''}><span>{r.ok ? '×“' : '×'}</span>{r.text}</li>
             ))}
           </ul>
         )}
@@ -117,7 +117,7 @@ export default function LessonSheet({
             <ul className="prereqs">
               {prereqs.map((p) => (
                 <li key={p.id} className={p.soon ? 'soon' : p.ok ? 'ok' : 'todo'}>
-                  <span>{p.soon ? 'â€¦' : p.ok ? 'âœ“' : 'â—‹'}</span>
+                  <span>{p.soon ? '×' : p.ok ? '×“' : '×'}</span>
                   {p.name}{p.soon && <em> (bientôt)</em>}
                 </li>
               ))}

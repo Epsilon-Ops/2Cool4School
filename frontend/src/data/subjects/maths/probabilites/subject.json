@@ -2,8 +2,8 @@
   "id": "matpro",
   "code": "MATPRO",
   "name": "Probabilités",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🎲",
+  "color": "#990b3a",
+  "description": "Explorez les notions de hasard et d’incertitude : événements, probabilités conditionnelles, indépendance, variables aléatoires, lois de probabilité, espérance, variance et théorèmes fondamentaux.",
   "category": "maths"
 }

@@ -2,8 +2,8 @@
   "id": "lifweb",
   "code": "LIFWEB",
   "name": "Développement web",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "💻",
+  "color": "#0D9488",
+  "description": "Apprenez à créer des sites web et des applications web : HTML, CSS, JavaScript, frameworks front-end, développement back-end, API, bases de données, responsive design et déploiement.",
   "category": "info"
 }

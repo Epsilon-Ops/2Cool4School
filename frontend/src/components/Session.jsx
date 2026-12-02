@@ -21,7 +21,7 @@ function revealOf(ex, q) {
 }
 
 const EMPTY_MESSAGE = {
-  reprise: 'Aucune erreur à reprendre pour lâ€™instant, bravo !',
+  reprise: 'Aucune erreur à reprendre pour l\'instant, bravo !',
   assimilation: 'Aucune lacune détectée pour le moment.',
 };
 
@@ -191,7 +191,7 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
               <ol className="correction">
                 {log.map((l, i) => (
                   <li key={i} className={l.ok ? 'good' : 'bad'}>
-                    <b>{l.ok ? 'âœ“' : 'âœ—'} <MathText text={l.ex.prompt} /></b>
+                    <b>{l.ok ? '×“' : '×—'} <MathText text={l.ex.prompt} /></b>
                     <span>Réponse : <MathText text={revealOf(l.ex, l.q)} /></span>
                     <p><MathText text={explainOf(l.ex, config.explain)} /></p>
                   </li>
@@ -211,11 +211,11 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
   return (
     <div className={`session ${feedback ? 'has-feedback' : ''}`} style={{ '--c': skill.color }}>
       <div className="session-top">
-        <button className="close" onClick={onExit} aria-label="Quitter">âœ•</button>
+        <button className="close" onClick={onExit} aria-label="Quitter">×•</button>
         <div className="bar" role="progressbar" aria-valuenow={Math.round(pct)} aria-valuemin={0} aria-valuemax={100}>
           <div style={{ width: `${pct}%` }} />
         </div>
-        {combo >= 2 && <span key={combo} className="combo">ðŸ”¥ {combo}</span>}
+        {combo >= 2 && <span key={combo} className="combo"> {combo}</span>}
         {left !== null && (
           <span className="timer">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span>
         )}

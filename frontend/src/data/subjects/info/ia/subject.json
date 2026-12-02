@@ -2,8 +2,8 @@
   "id": "lifia",
   "code": "LIFIA",
   "name": "Intelligence artificielle",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🤖",
+  "color": "#3beef7",
+  "description": "Explorez les technologies de l’intelligence artificielle : apprentissage automatique, réseaux de neurones, deep learning, traitement du langage naturel, vision par ordinateur, IA générative, robotique et automatisation.",
   "category": "info"
 }

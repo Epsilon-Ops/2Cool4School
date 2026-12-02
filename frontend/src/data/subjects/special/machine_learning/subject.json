@@ -1,9 +1,9 @@
 {
   "id": "lifml",
   "code": "LIFML",
-  "name": "Machine learning",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "name": "Machine Learning",
+  "emoji": "🧠",
+  "color": "#9333EA",
+  "description": "Explorez les méthodes d’apprentissage automatique : apprentissage supervisé et non supervisé, classification, régression, clustering, réseaux de neurones, entraînement des modèles, évaluation des performances, traitement des données et applications de l’intelligence artificielle.",
   "category": "specialite"
 }

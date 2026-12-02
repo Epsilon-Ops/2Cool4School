@@ -2,8 +2,8 @@
   "id": "matdis",
   "code": "MATDIS",
   "name": "Mathématiques discrètes",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🔣",
+  "color": "#9333EA",
+  "description": "Explorez les structures mathématiques fondamentales de l’informatique : logique, théorie des ensembles, combinatoire, graphes, relations, récurrence, arithmétique et théorie des nombres.",
   "category": "maths"
 }

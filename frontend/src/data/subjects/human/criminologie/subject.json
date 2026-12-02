@@ -2,8 +2,8 @@
   "id": "crim",
   "code": "CRIM",
   "name": "Criminologie",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🔍",
+  "color": "#475569",
+  "description": "Étudiez le phénomène criminel et ses mécanismes : causes de la criminalité, comportements délinquants, profil criminologique, victimologie, enquêtes, justice pénale, prévention et réinsertion sociale.",
   "category": "human"
 }

@@ -2,8 +2,8 @@
   "id": "lifcis",
   "code": "LIFCIS",
   "name": "Cisco",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🌐",
+  "color": "#0891B2",
+  "description": "Maîtrisez les technologies et équipements Cisco : configuration des routeurs et commutateurs, adressage IPv4 et IPv6, VLAN, routage, commutation, protocoles réseau, ACL, dépannage et préparation aux certifications CCNA et CCNP.",
   "category": "specialite"
 }

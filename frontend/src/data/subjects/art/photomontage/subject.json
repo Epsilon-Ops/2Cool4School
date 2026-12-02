@@ -2,8 +2,8 @@
   "id": "phot",
   "code": "PHOT",
   "name": "Photographie & montage",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "📸",
+  "color": "#334155",
+  "description": "Maîtrisez l’art de l’image : cadrage, composition, lumière, exposition, profondeur de champ, réglages photographiques, retouche photo, montage numérique et narration visuelle.",
   "category": "art"
 }

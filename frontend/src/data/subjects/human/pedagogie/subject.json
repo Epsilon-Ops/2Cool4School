@@ -2,8 +2,8 @@
   "id": "ped",
   "code": "PED",
   "name": "Pédagogie",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🎓",
+  "color": "#1a1a1a",
+  "description": "Découvrez les méthodes et les sciences de l’apprentissage : théories pédagogiques, stratégies d’enseignement, didactique, motivation, mémorisation, évaluation, gestion de classe et accompagnement des apprenants.",
   "category": "human"
 }

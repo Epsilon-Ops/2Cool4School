@@ -2,8 +2,8 @@
   "id": "lifapi",
   "code": "LIFAPI",
   "name": "Développement d’API",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🔌",
+  "color": "#0F766E",
+  "description": "Apprenez à concevoir, développer et documenter des interfaces de programmation : API REST et GraphQL, requêtes HTTP, JSON, authentification, autorisation, gestion des erreurs, validation des données, tests, versionnement et intégration de services.",
   "category": "specialite"
 }

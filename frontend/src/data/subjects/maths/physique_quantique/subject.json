@@ -2,8 +2,8 @@
   "id": "phyqua",
   "code": "PHYQUA",
   "name": "Physique quantique",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "⚛️",
+  "color": "#0F766E",
+  "description": "Explorez les phénomènes du monde microscopique : dualité onde-particule, superposition, intrication quantique, principe d’incertitude, fonction d’onde, mécanique quantique et applications aux technologies modernes.",
   "category": "maths"
 }

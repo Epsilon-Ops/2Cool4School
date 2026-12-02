@@ -16,7 +16,7 @@ const CATEGORIES = categories.map((c) => [c.id, c.label]);
 const TABS = [
   ['analogies', 'Analogies'],
   ['terms', 'Mots & formules'],
-  ['practice', 'Sâ€™exercer'],
+  ['practice', 'S\'exercer'],
   ['summary', 'Résumé du cours'],
   ['examples', 'Exemples'],
   ['visual', 'Schémas'],
@@ -105,7 +105,7 @@ function Section({ course, section, index, open, onToggle, onPractice, progress,
         <span className="num">{index + 1}</span>
         <span className="lesson-title">{section.title}</span>
         <Bar pct={pct} />
-        <span className="chev" aria-hidden="true">â–¾</span>
+        <span className="chev" aria-hidden="true"></span>
       </button>
 
       {open && (
@@ -182,7 +182,7 @@ function Section({ course, section, index, open, onToggle, onPractice, progress,
               </label>
               <RepeatOptions value={opts} onChange={setOpts} />
               <button className="btn btn-primary" disabled={!count} onClick={() => onPractice(section, { ...opts, count: n })}>
-                Sâ€™exercer sur {n} question{n > 1 ? 's' : ''}
+                S'exercer sur {n} question{n > 1 ? 's' : ''}
               </button>
             </div>
           )}
@@ -203,7 +203,7 @@ function CourseItem({ course, progress, onPractice, onSeen, playable, qById }) {
         <b>{course.title}</b>
         {mastered && <span className="tag ok">Maîtrisé à fond</span>}
         <Bar pct={coursePct(course, progress, playable)} />
-        <span className="chev" aria-hidden="true">â–¾</span>
+        <span className="chev" aria-hidden="true"></span>
       </button>
       {open && (
         <div className="course-body">

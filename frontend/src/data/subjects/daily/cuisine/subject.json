@@ -2,8 +2,8 @@
   "id": "cui",
   "code": "CUI",
   "name": "Cuisine",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "👨‍🍳",
+  "color": "#F97316",
+  "description": "Développez vos compétences culinaires : techniques de préparation, cuisson, découpe, recettes du monde, associations de saveurs, pâtisserie, conservation des aliments et organisation en cuisine.",
   "category": "daily"
 }

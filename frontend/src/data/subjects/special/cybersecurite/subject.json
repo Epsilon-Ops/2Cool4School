@@ -2,8 +2,8 @@
   "id": "lifcyb",
   "code": "LIFCYB",
   "name": "Cybersécurité",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🔐",
+  "color": "#4338CA",
+  "description": "Apprenez à protéger les systèmes informatiques, les réseaux et les données : cryptographie, authentification, gestion des vulnérabilités, sécurité réseau, protection des applications, analyse des menaces, réponse aux incidents et bonnes pratiques de défense numérique.",
   "category": "specialite"
 }

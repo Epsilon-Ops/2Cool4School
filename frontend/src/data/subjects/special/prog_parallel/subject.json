@@ -2,8 +2,8 @@
   "id": "lifpar",
   "code": "LIFPAR",
   "name": "Programmation parallèle",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "⚡",
+  "color": "#D97706",
+  "description": "Découvrez les techniques d’exécution simultanée des programmes : parallélisme, programmation concurrente, threads, processus, synchronisation, mémoire partagée, communication entre processus, calcul distribué et optimisation des performances.",
   "category": "specialite"
 }

@@ -2,8 +2,8 @@
   "id": "lifihm",
   "code": "LIFIHM",
   "name": "Interaction humain-machine",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🖱️",
+  "color": "#65A30D",
+  "description": "Étudiez les interactions entre les humains et les systèmes numériques : ergonomie cognitive, interfaces interactives, expérience utilisateur, accessibilité, comportements utilisateurs, facteurs humains, conception centrée utilisateur et évaluation des interactions.",
   "category": "specialite"
 }

@@ -2,8 +2,8 @@
   "id": "lifnlp",
   "code": "LIFNLP",
   "name": "Traitement du langage naturel",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "💬",
+  "color": "#0284C7",
+  "description": "Découvrez les techniques permettant aux machines de comprendre et de générer le langage humain : tokenisation, linguistique computationnelle, analyse syntaxique et sémantique, classification de texte, embeddings, modèles Transformers, grands modèles de langage et génération automatique de texte.",
   "category": "specialite"
 }

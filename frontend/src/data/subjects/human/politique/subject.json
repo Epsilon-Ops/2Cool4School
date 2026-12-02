@@ -2,8 +2,8 @@
   "id": "pol",
   "code": "POL",
   "name": "Politique",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🏛️",
+  "color": "#1D4ED8",
+  "description": "Explorez les systèmes politiques, les idéologies, les institutions, la démocratie, les régimes politiques, les élections, les relations internationales, la géopolitique et les grands enjeux de gouvernance des sociétés.",
   "category": "human"
 }

@@ -2,8 +2,8 @@
   "id": "matsta",
   "code": "MATSTA",
   "name": "Statistiques",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "📊",
+  "color": "#0b990f",
+  "description": "Apprenez à collecter, organiser, analyser et interpréter des données : statistiques descriptives, moyenne, médiane, dispersion, corrélation, régression, échantillonnage et statistiques inférentielles.",
   "category": "maths"
 }

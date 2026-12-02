@@ -1,9 +1,9 @@
 {
   "id": "lifgit",
   "code": "LIFGIT",
-  "name": "Git & versionnage",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "name": "Git & Versionnage",
+  "emoji": "🌳",
+  "color": "#16A34A",
+  "description": "Maîtrisez la gestion de versions et le travail collaboratif : dépôts Git, commits, branches, fusion, résolution de conflits, historique, GitHub, GitLab, pull requests, workflows collaboratifs et bonnes pratiques de développement.",
   "category": "specialite"
 }

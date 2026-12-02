@@ -2,8 +2,8 @@
   "id": "ani",
   "code": "ANI",
   "name": "Animation 2D/3D",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🎞️",
+  "color": "#0891B2",
+  "description": "Apprenez les techniques de création d’animations 2D et 3D : dessin animé, modélisation, rigging, keyframes, mouvements, textures, éclairage, rendu, effets visuels et animation de personnages.",
   "category": "art"
 }

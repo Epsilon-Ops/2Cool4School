@@ -2,8 +2,8 @@
   "id": "art",
   "code": "ART",
   "name": "Arts plastiques",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🎨",
+  "color": "#DB2777",
+  "description": "Explorez les techniques et les formes d’expression artistique : dessin, peinture, sculpture, composition, couleurs, perspective, matériaux, créativité et histoire des arts plastiques.",
   "category": "art"
 }

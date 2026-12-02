@@ -2,8 +2,8 @@
   "id": "lifvir",
   "code": "LIFVIR",
   "name": "Virtualisation",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🖥️",
+  "color": "#6366F1",
+  "description": "Apprenez à créer et gérer des environnements informatiques virtualisés : machines virtuelles, hyperviseurs, conteneurs, Docker, ressources système, réseaux virtuels, orchestration et administration des infrastructures.",
   "category": "info"
 }

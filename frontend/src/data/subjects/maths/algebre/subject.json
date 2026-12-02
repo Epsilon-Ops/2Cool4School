@@ -2,8 +2,8 @@
   "id": "matalg",
   "code": "MATALG",
   "name": "Algèbre linéaire",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🔢",
+  "color": "#7C3AED",
+  "description": "Découvrez les espaces vectoriels, les matrices, les déterminants, les systèmes d’équations linéaires, les applications linéaires, les valeurs propres, les vecteurs propres et les transformations géométriques.",
   "category": "maths"
 }

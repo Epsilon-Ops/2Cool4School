@@ -2,8 +2,8 @@
   "id": "lifjeu",
   "code": "LIFJEU",
   "name": "Développement de jeux vidéo",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🎮",
+  "color": "#9333EA",
+  "description": "Apprenez à concevoir et développer des jeux vidéo : programmation, moteurs de jeu, graphismes 2D et 3D, physique, intelligence artificielle, gameplay, animations et création d’expériences interactives.",
   "category": "info"
 }

@@ -2,8 +2,8 @@
   "id": "lit",
   "code": "LIT",
   "name": "Littérature",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "📚",
+  "color": "#92400E",
+  "description": "Explorez les grandes œuvres littéraires, les auteurs et les mouvements artistiques : poésie, roman, théâtre, nouvelles, figures de style, analyse de textes, genres littéraires et histoire de la littérature.",
   "category": "art"
 }

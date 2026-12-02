@@ -2,8 +2,8 @@
   "id": "matana",
   "code": "MATANA",
   "name": "Analyse mathématique",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "📈",
+  "color": "#2563EB",
+  "description": "Étudiez les fondements de l’analyse mathématique : limites, continuité, dérivées, intégrales, suites, séries, fonctions de plusieurs variables et équations différentielles.",
   "category": "maths"
 }

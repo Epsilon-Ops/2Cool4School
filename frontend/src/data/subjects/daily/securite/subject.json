@@ -2,8 +2,8 @@
   "id": "sec",
   "code": "SEC",
   "name": "Sécurité & prévention",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🛡️",
+  "color": "#DC2626",
+  "description": "Apprenez à prévenir les risques et à protéger les personnes et les biens : sécurité domestique, prévention des accidents, premiers secours, gestes d’urgence, sécurité incendie, prévention des dangers et comportements responsables.",
   "category": "daily"
 }

@@ -2,8 +2,8 @@
   "id": "lifdat",
   "code": "LIFDAT",
   "name": "Science des données",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "📊",
+  "color": "#7C3AED",
+  "description": "Découvrez la collecte, l’analyse, le traitement et la visualisation des données : statistiques, exploration de données, Python, apprentissage automatique, intelligence artificielle et aide à la décision.",
   "category": "info"
 }

@@ -2,8 +2,8 @@
   "id": "mat2",
   "code": "MAT2",
   "name": "Mathématiques avancées",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "∑",
+  "color": "#4F46E5",
+  "description": "Approfondissez les concepts mathématiques complexes : algèbre linéaire, analyse réelle et complexe, calcul différentiel et intégral, équations, probabilités, statistiques et structures mathématiques.",
   "category": "maths"
 }

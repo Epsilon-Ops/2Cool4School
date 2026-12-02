@@ -2,8 +2,8 @@
   "id": "neu",
   "code": "NEU",
   "name": "Neurosciences",
-  "emoji": "🔬",
-  "color": "#58cc02",
-  "description": "Contenu en préparation.",
+  "emoji": "🧠",
+  "color": "#4F46E5",
+  "description": "Explorez le fonctionnement du cerveau et du système nerveux, les neurones, les connexions cérébrales, la perception, la mémoire, les émotions et les mécanismes de la conscience.",
   "category": "general"
 }

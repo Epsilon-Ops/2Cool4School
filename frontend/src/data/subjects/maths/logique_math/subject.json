@@ -2,8 +2,8 @@
   "id": "matlog",
   "code": "MATLOG",
   "name": "Logique mathématique avancée",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🧩",
+  "color": "#f5df38",
+  "description": "Approfondissez les fondements du raisonnement mathématique : logique propositionnelle et prédicative, quantificateurs, démonstrations, systèmes formels, théorie des modèles, calculabilité, décidabilité et théories de la preuve.",
   "category": "maths"
 }

@@ -2,8 +2,8 @@
   "id": "con",
   "code": "CON",
   "name": "Consommation & vie quotidienne",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🛒",
+  "color": "#0E7490",
+  "description": "Apprenez à mieux gérer votre quotidien : consommation responsable, droits des consommateurs, comparaison des prix, achats intelligents, gestion des dépenses, démarches administratives, services du quotidien et éco-gestes.",
   "category": "daily"
 }

@@ -1,9 +1,9 @@
 {
   "id": "lifux",
   "code": "LIFUX",
-  "name": "UX/UI design",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "name": "UX/UI Design",
+  "emoji": "🎨",
+  "color": "#DB2777",
+  "description": "Maîtrisez la conception d’expériences et d’interfaces numériques : recherche utilisateur, ergonomie, architecture de l’information, wireframes, prototypage, design systems, accessibilité, tests utilisateurs et principes d’interaction.",
   "category": "specialite"
 }

@@ -2,8 +2,8 @@
   "id": "lifresx",
   "code": "LIFRESX",
   "name": "Administration réseaux",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🌐",
+  "color": "#2563EB",
+  "description": "Apprenez à concevoir, configurer, administrer et sécuriser des infrastructures réseaux : protocoles, routage, commutation, adressage IP, serveurs, services réseau et supervision.",
   "category": "info"
 }

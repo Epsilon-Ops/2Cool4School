@@ -2,8 +2,8 @@
   "id": "jar",
   "code": "JAR",
   "name": "Jardinage",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🪴",
+  "color": "#4D7C0F",
+  "description": "Apprenez à cultiver et entretenir votre jardin : plantation, semis, taille, arrosage, fertilisation, compostage, potager, plantes d’intérieur, biodiversité et entretien des espaces verts.",
   "category": "daily"
 }

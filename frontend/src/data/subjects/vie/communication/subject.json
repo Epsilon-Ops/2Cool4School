@@ -2,8 +2,8 @@
   "id": "com",
   "code": "COM",
   "name": "Communication",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "💬",
+  "color": "#D946EF",
+  "description": "Développez vos compétences en communication : expression orale et écrite, écoute active, communication interpersonnelle, prise de parole en public, argumentation, négociation, langage non verbal et gestion des conflits.",
   "category": "vie"
 }

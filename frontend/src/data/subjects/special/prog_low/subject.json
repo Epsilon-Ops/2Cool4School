@@ -2,8 +2,8 @@
   "id": "liflin",
   "code": "LIFLIN",
   "name": "Programmation de bas niveau",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "💾",
+  "color": "#475569",
+  "description": "Explorez les mécanismes internes des systèmes informatiques : langage assembleur, architecture des processeurs, gestion de la mémoire, pointeurs, registres, interruptions, appels système, programmation en C et interaction directe avec le matériel.",
   "category": "specialite"
 }

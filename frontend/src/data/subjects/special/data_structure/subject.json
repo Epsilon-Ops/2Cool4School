@@ -2,8 +2,8 @@
   "id": "lifalg",
   "code": "LIFALG",
   "name": "Structures de données & algorithmique avancée",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🧮",
+  "color": "#7C3AED",
+  "description": "Approfondissez les structures de données et les algorithmes : arbres équilibrés, graphes, tables de hachage, files de priorité, programmation dynamique, algorithmes gloutons, parcours, optimisation, complexité temporelle et spatiale et analyse de performances.",
   "category": "specialite"
 }

@@ -2,8 +2,8 @@
   "id": "geol",
   "code": "GEOL",
   "name": "Géologie",
-  "emoji": "🔬",
-  "color": "#58cc02",
-  "description": "Contenu en préparation.",
+  "emoji": "🪨",
+  "color": "#A16207",
+  "description": "Explorez la structure de la Terre, les roches, les minéraux, les volcans, les séismes et les phénomènes géologiques qui façonnent notre planète.",
   "category": "general"
 }

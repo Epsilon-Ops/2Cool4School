@@ -14,8 +14,8 @@ const SESSIONS = [
 
 const ORDERS = [
   ['shuffle', 'Aléatoire'],
-  ['ordered', 'Dans lâ€™ordre du cours'],
-  ['weakest', 'Les moins maîtrisées dâ€™abord'],
+  ['ordered', 'Dans l\'ordre du cours'],
+  ['weakest', 'Les moins maîtrisées d\'abord'],
 ];
 
 /** Choix du type de session. `value` = { repeat, format, order }, `onChange` reçoit le nouvel objet. */

@@ -2,8 +2,8 @@
   "id": "lifemb",
   "code": "LIFEMB",
   "name": "Systèmes embarqués",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🔧",
+  "color": "#0D9488",
+  "description": "Découvrez la conception et la programmation des systèmes informatiques intégrés aux objets : microcontrôleurs, architecture matérielle, programmation C et C++, capteurs, actionneurs, systèmes temps réel, communication électronique et optimisation des ressources.",
   "category": "specialite"
 }

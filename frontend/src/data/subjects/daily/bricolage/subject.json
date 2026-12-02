@@ -2,8 +2,8 @@
   "id": "bric",
   "code": "BRIC",
   "name": "Bricolage",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🛠️",
+  "color": "#A1A1A1",
+  "description": "Développez vos compétences en travaux manuels et entretien : outillage, réparation, assemblage, menuiserie, plomberie, électricité domestique, peinture, rénovation et aménagement de la maison.",
   "category": "daily"
 }

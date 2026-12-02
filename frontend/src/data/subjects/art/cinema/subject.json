@@ -2,8 +2,8 @@
   "id": "cin",
   "code": "CIN",
   "name": "Cinéma",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🎬",
+  "color": "#BE123C",
+  "description": "Découvrez l’art du cinéma : réalisation, scénario, mise en scène, cadrage, montage, photographie, direction artistique, effets spéciaux, genres cinématographiques et analyse des œuvres.",
   "category": "art"
 }

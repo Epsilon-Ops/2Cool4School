@@ -2,8 +2,8 @@
   "id": "biogen",
   "code": "BIOGEN",
   "name": "Génétique",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🧬",
+  "color": "#BE185D",
+  "description": "Explorez les mécanismes de l’hérédité et de la transmission des caractères : ADN, gènes, chromosomes, mutations, expression génétique, génomes, génétique moléculaire, évolution et biotechnologies.",
   "category": "human"
 }

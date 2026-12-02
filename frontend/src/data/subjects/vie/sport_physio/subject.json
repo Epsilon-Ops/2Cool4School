@@ -1,9 +1,9 @@
 {
   "id": "spo",
   "code": "SPO",
-  "name": "Sport & physiologie",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "name": "Sport & Physiologie",
+  "emoji": "🏃",
+  "color": "#EA580C",
+  "description": "Découvrez les sciences du sport et le fonctionnement du corps pendant l’effort : anatomie, muscles, système cardiovasculaire, endurance, force, mobilité, récupération, biomécanique et préparation physique.",
   "category": "vie"
 }

@@ -1,9 +1,9 @@
 {
   "id": "lifdl",
   "code": "LIFDL",
-  "name": "Deep learning",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "name": "Deep Learning",
+  "emoji": "🕸️",
+  "color": "#C026D3",
+  "description": "Approfondissez les réseaux de neurones profonds : architectures neuronales, CNN, RNN, Transformers, rétropropagation, fonctions d’activation, optimisation, traitement d’images, langage naturel, modèles génératifs et entraînement à grande échelle.",
   "category": "specialite"
 }

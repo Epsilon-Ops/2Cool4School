@@ -2,8 +2,8 @@
   "id": "phyrel",
   "code": "PHYREL",
   "name": "Relativité",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🌀",
+  "color": "#EA580C",
+  "description": "Découvrez les théories de la relativité restreinte et générale : espace-temps, dilatation du temps, contraction des longueurs, gravitation, courbure de l’espace-temps, trous noirs et équivalence masse-énergie.",
   "category": "maths"
 }

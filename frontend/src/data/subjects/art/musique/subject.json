@@ -2,8 +2,8 @@
   "id": "mus",
   "code": "MUS",
   "name": "Musique",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🎵",
+  "color": "#9333EA",
+  "description": "Explorez l’univers musical : théorie musicale, solfège, rythme, harmonie, mélodie, composition, instruments, interprétation, genres musicaux et histoire de la musique.",
   "category": "art"
 }

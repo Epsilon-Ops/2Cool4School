@@ -2,8 +2,8 @@
   "id": "eth",
   "code": "ETH",
   "name": "Éthique",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🧭",
+  "color": "#0F766E",
+  "description": "Explorez les grands principes de la réflexion morale : valeurs, devoirs, justice, responsabilité, liberté, dignité humaine, dilemmes moraux, éthique professionnelle et enjeux éthiques des nouvelles technologies.",
   "category": "human"
 }

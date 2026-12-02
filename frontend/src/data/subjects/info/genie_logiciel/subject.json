@@ -2,8 +2,8 @@
   "id": "lifdev",
   "code": "LIFDEV",
   "name": "Génie logiciel",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "⚙️",
+  "color": "#475569",
+  "description": "Maîtrisez les méthodes et les bonnes pratiques de conception et de développement logiciel : architecture, programmation, algorithmique, tests, qualité du code, gestion de projets, intégration continue et maintenance des applications.",
   "category": "info"
 }

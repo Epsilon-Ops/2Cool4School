@@ -2,8 +2,8 @@
   "id": "lifbdd",
   "code": "LIFBDD",
   "name": "Bases de données",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🗄️",
+  "color": "#0891B2",
+  "description": "Découvrez la conception, la modélisation, la gestion et l’optimisation des bases de données : SQL, relations entre tables, requêtes, normalisation, transactions et systèmes de gestion de bases de données.",
   "category": "info"
 }

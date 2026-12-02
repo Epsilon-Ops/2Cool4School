@@ -2,8 +2,8 @@
   "id": "voy",
   "code": "VOY",
   "name": "Voyage & tourisme",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "✈️",
+  "color": "#0369A1",
+  "description": "Préparez et profitez pleinement de vos voyages : organisation de séjours, destinations, transports, hébergements, itinéraires, formalités administratives, cultures locales, tourisme durable et conseils pratiques pour voyager sereinement.",
   "category": "daily"
 }

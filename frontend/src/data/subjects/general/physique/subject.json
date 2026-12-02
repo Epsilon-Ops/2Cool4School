@@ -2,8 +2,8 @@
   "id": "phy",
   "code": "PHY",
   "name": "Physique",
-  "emoji": "🔬",
-  "color": "#58cc02",
-  "description": "Contenu en préparation.",
+  "emoji": "⚛️",
+  "color": "#6366F1",
+  "description": "Découvrez les lois fondamentales de l’Univers, les forces, le mouvement, l’énergie, la lumière, l’électricité et les phénomènes qui régissent la matière.",
   "category": "general"
 }

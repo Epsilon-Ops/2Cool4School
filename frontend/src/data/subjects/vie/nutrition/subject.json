@@ -2,8 +2,8 @@
   "id": "nut",
   "code": "NUT",
   "name": "Nutrition",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🥑",
+  "color": "#65A30D",
+  "description": "Comprenez les bases de l’alimentation et du fonctionnement du corps : macronutriments, micronutriments, digestion, métabolisme, équilibre alimentaire, hydratation, besoins nutritionnels et habitudes alimentaires saines.",
   "category": "vie"
 }

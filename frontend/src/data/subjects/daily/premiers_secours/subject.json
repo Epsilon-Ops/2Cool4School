@@ -2,8 +2,8 @@
   "id": "pre",
   "code": "PRE",
   "name": "Premiers secours",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🩹",
+  "color": "#E11D48",
+  "description": "Apprenez les gestes essentiels pour réagir face aux urgences : évaluation d’une situation, protection et alerte, réanimation cardio-pulmonaire (RCP), utilisation d’un défibrillateur (DAE), gestion des hémorragies, malaises, brûlures et traumatismes.",
   "category": "daily"
 }

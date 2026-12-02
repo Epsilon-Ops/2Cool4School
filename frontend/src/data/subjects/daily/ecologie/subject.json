@@ -2,8 +2,8 @@
   "id": "ecologie",
   "code": "ECO",
   "name": "Écologie",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🌱",
+  "color": "#15803D",
+  "description": "Comprenez les enjeux environnementaux et les solutions durables : biodiversité, écosystèmes, changement climatique, pollution, ressources naturelles, recyclage, énergies renouvelables, développement durable et protection de la planète.",
   "category": "daily"
 }

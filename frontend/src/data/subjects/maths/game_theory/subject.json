@@ -2,8 +2,8 @@
   "id": "matgam",
   "code": "MATGAM",
   "name": "Théorie des jeux",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "♟️",
+  "color": "#0891B2",
+  "description": "Étudiez les stratégies et les interactions entre décideurs : jeux coopératifs et non coopératifs, stratégies dominantes, équilibre de Nash, dilemme du prisonnier, jeux à somme nulle et prise de décision en situation de conflit ou de coopération.",
   "category": "maths"
 }

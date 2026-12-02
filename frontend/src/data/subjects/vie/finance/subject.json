@@ -2,8 +2,8 @@
   "id": "fin",
   "code": "FIN",
   "name": "Finance",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "💰",
+  "color": "#15803D",
+  "description": "Apprenez à gérer et comprendre l’argent : budget personnel, épargne, investissements, marchés financiers, actions, obligations, fiscalité, crédit, gestion des risques et planification financière.",
   "category": "vie"
 }

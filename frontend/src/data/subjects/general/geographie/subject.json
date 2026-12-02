@@ -2,8 +2,8 @@
   "id": "geo",
   "code": "GEO",
   "name": "Géographie",
-  "emoji": "🔬",
-  "color": "#58cc02",
-  "description": "Contenu en préparation.",
+  "emoji": "🌍",
+  "color": "#0EA5E9",
+  "description": "Explorez les continents, les pays, les paysages, les climats, les populations et les richesses naturelles de notre planète.",
   "category": "general"
 }

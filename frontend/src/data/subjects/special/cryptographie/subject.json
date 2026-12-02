@@ -2,8 +2,8 @@
   "id": "lifcry",
   "code": "LIFCRY",
   "name": "Cryptographie",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "emoji": "🔏",
+  "color": "#7E22CE",
+  "description": "Explorez les techniques de protection de l’information : chiffrement symétrique et asymétrique, AES, RSA, fonctions de hachage, signatures numériques, certificats, échange de clés, protocoles cryptographiques et cryptographie post-quantique.",
   "category": "specialite"
 }

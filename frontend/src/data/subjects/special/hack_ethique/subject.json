@@ -1,9 +1,9 @@
 {
   "id": "lifeth",
   "code": "LIFETH",
-  "name": "Hacking éthique",
-  "emoji": "🇬🇧",
-  "color": "#8000FF",
-  "description": "Grammaire, vocabulaire, conjugaison, compréhension et expression anglaise.",
+  "name": "Hacking Éthique",
+  "emoji": "🕵️",
+  "color": "#CA8A04",
+  "description": "Découvrez les méthodes de test et d’évaluation de la sécurité informatique dans un cadre légal et autorisé : tests d’intrusion, audit de sécurité, analyse des vulnérabilités, méthodologie OWASP, sécurité des applications, investigation numérique et rédaction de rapports de sécurité.",
   "category": "specialite"
 }

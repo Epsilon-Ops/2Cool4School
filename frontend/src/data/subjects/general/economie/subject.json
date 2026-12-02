@@ -2,8 +2,8 @@
   "id": "eco",
   "code": "ECO",
   "name": "Économie",
-  "emoji": "🔬",
-  "color": "#58cc02",
-  "description": "Contenu en préparation.",
+  "emoji": "📈",
+  "color": "#0D9488",
+  "description": "Comprenez le fonctionnement de l’économie, les marchés, les entreprises, la monnaie, les échanges commerciaux, l’offre, la demande et les grands enjeux économiques mondiaux.",
   "category": "general"
 }
