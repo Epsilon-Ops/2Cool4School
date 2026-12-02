@@ -1,0 +1,37 @@
+--> Thème 1 : Modélisation Entité-Association
+    bda_001_notions_bases [Construction d'un schéma Entité-Association et identification des entités, associations et attributs]
+    bda_002_contraintes [Contraintes avancées : associations ternaires, cardinalités, contraintes temporelles et règles de gestion]
+    bda_003_modelisation [Modélisation de cas pratiques : employés, départements, salaires, artistes, œuvres, groupes et commandes]
+    bda_004_contraintes_avancees [Modélisation de projets, tâches, départements, taux d'implication et coordonnateurs]
+    bda_005_traduction_relationnel [Traduction d'un schéma Entité-Association en modèle relationnel, clés primaires, clés étrangères et contraintes]
+
+--> Thème 2 : Algèbre relationnelle, Dépendances Fonctionnelles et Dépendances de Jointure
+    bda_006_algebre_relationnelle [Requêtes en algèbre relationnelle : sélection, projection, jointure, union, différence, produit cartésien et division]
+    bda_007_dependances_fonctionnelles [Dépendances fonctionnelles : expression des contraintes du cahier des charges et identification des déterminants]
+    bda_008_dependances_jointure [Dépendances de jointure : décomposition des relations et modélisation des contraintes entre agences, véhicules et commerciaux]
+    bda_009_satisfaction_df [Satisfaction des dépendances fonctionnelles par une relation et propagation des DF à travers les opérations relationnelles]
+    bda_010_transitivite_df [Démonstration de la propriété de transitivité des dépendances fonctionnelles]
+
+--> Thème 3 : Clés et Formes Normales
+    bda_011_cles_minimales [Calcul des clés minimales à partir des dépendances fonctionnelles et de jointure]
+    bda_012_formes_normales [Tests des formes normales : 1FN, 3FN, FNBC, 4FN et 5FN]
+    bda_013_df_schema_ea [Identification des dépendances fonctionnelles et des clés à partir d'un schéma Entité-Association]
+    bda_014_decomposition_relations [Décomposition et normalisation des schémas relationnels : préservation des DF et algorithme de traduction]
+    bda_015_dependances_jointure [Dépendances de jointure, décomposition des relations et vérification de leur validité]
+    bda_016_semantique_relation [Analyse d'une relation existante : détection des redondances, DF, dépendances d'inclusion et reconstruction du schéma E/A]
+
+--> Thème 4 :
+    ...
+
+--> Thème 5 : Normalisation des relations
+    bda_017_decomposition_sans_pertes [Décomposition sans perte de dépendances fonctionnelles : couverture minimale, projection des DF et préservation des dépendances]
+    bda_018_decomposition_sans_perte_donnees [Vérification de la conservation des données lors d'une décomposition relationnelle]
+    bda_019_normalisation_synthese [Normalisation par synthèse : application de l'algorithme de synthèse et détermination des formes normales obtenues]
+    bda_020_normalisation_enonce [Normalisation à partir d'un cahier des charges : identification des DF, tests de formes normales et correction des anomalies]
+
+--> Thème 6 : Optimisation des performances
+    bda_021_structures_index [Modèle physique et structures d'index : calcul du nombre de blocs, index dense et coûts d'accès aux données]
+    bda_022_arbres_b [Arbres B : construction, insertion de valeurs et organisation des nœuds]
+    bda_023_requetes_chemins_acces [Optimisation des chemins d'accès : choix des index pertinents selon les requêtes et les clés]
+    bda_024_optimisation_sql [Optimisation des requêtes SQL : analyse des jointures, suppression des opérations inutiles et amélioration des performances]
+    bda_025_partitionnement_donnees [Optimisation des grandes relations : partitionnement des données selon les dates et gestion des requêtes temporelles]

@@ -1,0 +1,1964 @@
+Module 1 - Les fondamentaux de la cuisine
+    >> Thème 1 : Introduction à la cuisine et culture culinaire
+        cui_001_introduction [Introduction à la cuisine : comprendre l'univers culinaire]
+        cui_002_histoire [Histoire de la cuisine et évolution des pratiques alimentaires]
+        cui_003_cultures [Les grandes cultures culinaires du monde]
+        cui_004_styles [Les différents styles de cuisine : traditionnelle, familiale, gastronomique et moderne]
+        cui_005_vocabulaire [Le vocabulaire fondamental de la cuisine]
+        cui_006_recette [Comprendre et lire une recette]
+        cui_007_organisation [Les étapes de préparation d'un plat]
+        cui_008_autonomie [Développer son autonomie en cuisine]
+
+    Thème 2 : Les aliments et les ingrédients
+        cui_009_familles-aliments [Les grandes familles d'aliments]
+        cui_010_fruits [Les fruits : variétés, saisons et utilisations]
+        cui_011_legumes [Les légumes : variétés, saisons et utilisations]
+        cui_012_viandes [Les viandes : bœuf, porc, agneau et autres]
+        cui_013_volailles [Les volailles : poulet, dinde, canard et autres]
+        cui_014_poissons [Les poissons : familles, espèces et utilisations]
+        cui_015_fruits-mer [Les crustacés, coquillages et fruits de mer]
+        cui_016_oeufs [Les œufs : propriétés, utilisations et cuisson]
+        cui_017_laitiers [Les produits laitiers : lait, crème, beurre et yaourts]
+        cui_018_fromages [Les fromages : familles, textures et utilisations]
+        cui_019_feculents [Les féculents : riz, pâtes, pommes de terre et céréales]
+        cui_020_legumineuses [Les légumineuses : lentilles, pois chiches, haricots et pois]
+        cui_021_farines [Les farines et leurs différentes utilisations]
+        cui_022_matieres-grasses [Les huiles, beurres et matières grasses]
+        cui_023_sucres [Les sucres, miels, sirops et édulcorants]
+        cui_024_epices [Les épices : familles, propriétés et utilisations]
+        cui_025_herbes [Les herbes aromatiques fraîches et séchées]
+        cui_026_condiments [Les condiments : moutarde, vinaigre, sauces et pickles]
+        cui_027_produits-transformes [Les produits bruts, transformés et ultra-transformés]
+        cui_028_saisonnalite [Comprendre les saisons et choisir les bons produits]
+
+    Thème 3 : Les outils, équipements et ustensiles de cuisine
+        cui_029_equipement [Présentation de l'équipement d'une cuisine]
+        cui_030_couteaux [Les différents couteaux et leurs utilisations]
+        cui_031_couteau-chef [Le couteau de chef : utilisation et entretien]
+        cui_032_planches [Les planches à découper et leur utilisation]
+        cui_033_ustensiles [Les ustensiles de base : spatules, fouets, louches et pinces]
+        cui_034_casseroles [Les casseroles : tailles, matériaux et utilisations]
+        cui_035_poeles [Les poêles : types, matériaux et utilisations]
+        cui_036_faitouts [Les marmites, cocottes et faitouts]
+        cui_037_plats [Les plats de cuisson et de présentation]
+        cui_038_four [Le four : fonctionnement et modes de cuisson]
+        cui_039_plaques [Les plaques de cuisson : gaz, induction et vitrocéramique]
+        cui_040_petit-electromenager [Les appareils électriques : mixeur, blender, robot et batteur]
+        cui_041_pesage [Les balances, verres doseurs et instruments de mesure]
+        cui_042_thermometres [Les thermomètres et sondes de cuisson]
+        cui_043_entretien [Nettoyage, entretien et rangement du matériel]
+        cui_044_securite-outils [Sécurité et bonnes pratiques d'utilisation des outils]
+
+    Thème 4 : Les techniques fondamentales de préparation
+        cui_045_lavage [Laver et nettoyer correctement les aliments]
+        cui_046_epluchage [Éplucher les fruits et les légumes]
+        cui_047_decoupe [Les techniques fondamentales de découpe]
+        cui_048_emince [Émincer les légumes et les aromates]
+        cui_049_ciseler [Ciseler les herbes et les légumes]
+        cui_050_hacher [Hacher les aliments]
+        cui_051_des [Tailler en dés et en cubes]
+        cui_052_julienne [Réaliser une julienne et des bâtonnets]
+        cui_053_brunoise [Réaliser une brunoise]
+        cui_054_tournage [Les techniques de taillage et de tournage]
+        cui_055_peser [Peser et mesurer les ingrédients]
+        cui_056_doser [Comprendre les proportions et les dosages]
+        cui_057_mise-en-place [La mise en place : préparer avant de cuisiner]
+        cui_058_melanger [Mélanger, incorporer et homogénéiser]
+        cui_059_fouetter [Fouetter, battre et monter une préparation]
+        cui_060_petrir [Pétrir et travailler une pâte]
+        cui_061_tamiser [Tamiser et filtrer les ingrédients]
+        cui_062_mariner [Comprendre et réaliser une marinade]
+        cui_063_assaisonner [Assaisonner correctement une préparation]
+
+    Thème 5 : Les saveurs, les associations et l'équilibre des goûts
+        cui_064_cinq-saveurs [Les cinq saveurs fondamentales : sucré, salé, acide, amer et umami]
+        cui_065_gout [Comprendre le goût et développer son palais]
+        cui_066_odorat [Le rôle des odeurs et des arômes dans la cuisine]
+        cui_067_sel [Le sel : types, propriétés et dosage]
+        cui_068_poivre [Les différents poivres et leurs utilisations]
+        cui_069_epices-associations [Associer les épices entre elles]
+        cui_070_herbes-associations [Associer les herbes aromatiques aux aliments]
+        cui_071_acidite [Utiliser l'acidité pour équilibrer un plat]
+        cui_072_sucre-sale [Les associations sucré-salé]
+        cui_073_amertume [Comprendre et maîtriser l'amertume]
+        cui_074_umami [Découvrir et utiliser la saveur umami]
+        cui_075_associations-viandes [Les associations entre viandes, sauces et accompagnements]
+        cui_076_associations-poissons [Les associations entre poissons, agrumes, herbes et sauces]
+        cui_077_associations-legumes [Les associations de légumes et d'aromates]
+        cui_078_associations-fromages [Les associations entre fromages, fruits et condiments]
+        cui_079_associations-feculents [Associer les féculents aux légumes, protéines et sauces]
+        cui_080_complements [Comprendre les associations de textures : croquant, fondant, moelleux et croustillant]
+        cui_081_equilibre [Équilibrer les saveurs d'un plat]
+        cui_082_correction [Corriger un plat trop salé, trop acide, trop sucré ou trop amer]
+        cui_083_composition [Construire une association cohérente d'ingrédients]
+
+Module 2 – Les techniques et modes de cuisson
+Thème 1 : Les fondamentaux de la cuisson
+Chef cooking vegetables in pan
+ 
+Hazard Analysis 101: How to Identify Food Safety Risks in Your Kitchen | Forkto | Forkto
+ 
+Should Poached Egg Water Be Boiling? Understanding the Ideal Temperature for Perfect Poaching - Cook Answers
+ 
+Guisar, saltear e marinar: o que são essas técnicas culinárias
+ 
+Food Temperatures - City of Minneapolis
+ 
+Сотейник vs сковорода: різниця і коли що використовувати | Arento
+ 
+Unrecognizable male chef cooking vegetables on a frying pan
+ 
+Il sottovuoto per la tua attività di laboratorio alimentare | Orved
+ 
+Easy Homemade Chicken Broth Substitute
+ 
+
+    cui_084_introduction-cuisson [Introduction aux techniques de cuisson]
+
+    cui_085_role-cuisson [Le rôle de la cuisson dans la transformation des aliments]
+
+    cui_086_chaleur [Les principes de transmission de la chaleur]
+
+    cui_087_conduction [La cuisson par conduction]
+
+    cui_088_convection [La cuisson par convection]
+
+    cui_089_rayonnement [La cuisson par rayonnement]
+
+    cui_090_temperature [Comprendre les températures de cuisson]
+
+    cui_091_temps-cuisson [Le rapport entre temps et température]
+
+    cui_092_cuisson-coeur [La cuisson à cœur des aliments]
+
+    cui_093_inertie [L'inertie thermique et la poursuite de la cuisson après retrait du feu]
+
+    cui_094_reactions [Les transformations physiques et chimiques pendant la cuisson]
+
+    cui_095_maillard [La réaction de Maillard : coloration et développement des arômes]
+
+    cui_096_caramelisation [La caramélisation des sucres]
+
+    cui_097_coagulation [La coagulation des protéines]
+
+    cui_098_eau-cuisson [L'évaporation et la gestion de l'eau pendant la cuisson]
+
+    cui_099_perte-nutriments [L'effet de la cuisson sur les vitamines et les nutriments]
+
+    cui_100_securite-cuisson [Les températures et règles de sécurité alimentaire]
+
+Thème 2 : Les cuissons à l'eau et à la vapeur
+Penne alla Vodka Recipe - Once Upon a Chef
+ 
+Slik bruker og tilbereder du fryste grønnsaker  | MENY
+ 
+Buy Ninja Grey Foodi ZEROSTICK 18cm Saucepan with Lid from the Next UK online shop
+ 
+Eater x Heritage Steel 8 Quart Stock Pot with Lid, Made in USA, 5 Ply Fully Clad
+ 
+Ångkoka - så gör du | Land
+ 
+Saray Mutfağının İncisi Kahvaltıların Efsanesi Çılbır Tarifi
+ 
+Close up of pasta cooking in boiling water in a stainless steel pot on a stovetop
+ 
+Croque-Monsieur With Poached Eggs (Croque-Madame) Recipe | SideChef
+ 
+
+    cui_101_cuisson-eau [Introduction à la cuisson dans l'eau]
+
+    cui_102_depart-froid [La cuisson avec départ à froid]
+
+    cui_103_depart-chaud [La cuisson avec départ à chaud]
+
+    cui_104_ebullition [L'ébullition et ses caractéristiques]
+
+    cui_105_fremissement [Le frémissement et la cuisson douce]
+
+    cui_106_pochage [Le pochage : cuisson dans un liquide sans forte ébullition]
+
+    cui_107_blanchiment [Le blanchiment des légumes et des aliments]
+
+    cui_108_cuisson-vapeur [Les principes de la cuisson à la vapeur]
+
+    cui_109_vapeur-materiel [Les équipements de cuisson vapeur]
+
+    cui_110_vapeur-legumes [La cuisson vapeur des légumes]
+
+    cui_111_vapeur-poissons [La cuisson vapeur des poissons]
+
+    cui_112_vapeur-viandes [La cuisson vapeur des viandes et volailles]
+
+    cui_113_pates [La cuisson des pâtes : eau, sel, temps et texture]
+
+    cui_114_riz [La cuisson du riz : absorption et cuisson à grande eau]
+
+    cui_115_legumineuses [La cuisson des lentilles, pois chiches et haricots]
+
+    cui_116_pommes-terre [Les différentes cuissons des pommes de terre dans l'eau]
+
+    cui_117_bouillons [La préparation des bouillons de cuisson]
+
+    cui_118_refroidissement [Le refroidissement et l'arrêt de cuisson des aliments]
+
+    cui_119_avantages-limites [Avantages, limites et erreurs des cuissons à l'eau et à la vapeur]
+
+Thème 3 : Les cuissons à la poêle, au gril et par friture
+Droge hitte - Bakken - Kooktechniek | CuliWolfs - Kooktechnieken
+ 
+Chef cooking vegetables in pan
+ 
+Kızartma Yaparken Yiyeceklerin Yağ Çekmemesi İçin Ne Yapılır? - Yemek.com
+ 
+Retourner sa viande une seule fois : mythe ou vraie règle ?
+ 
+Tossing vegetables
+ 
+The Advice Guy is back! And he's rendering some great answers on beef tallow
+ 
+
+    cui_120_cuisson-poele [Introduction à la cuisson à la poêle]
+
+    cui_121_chauffage-poele [Préchauffer et gérer la température d'une poêle]
+
+    cui_122_saisir [Saisir un aliment et créer une croûte]
+
+    cui_123_griller [Griller les aliments à haute température]
+
+    cui_124_sauter [La technique du sauté : cuire rapidement à feu vif]
+
+    cui_125_sauter-legumes [Faire sauter les légumes]
+
+    cui_126_sauter-viandes [Faire sauter les viandes et les volailles]
+
+    cui_127_sauter-poissons [Cuire les poissons à la poêle]
+
+    cui_128_deglacer [Déglacer une poêle et récupérer les sucs de cuisson]
+
+    cui_129_reduction [Réaliser une réduction à partir des sucs]
+
+    cui_130_cuisson-beurre [Cuire au beurre : coloration, arrosage et gestion de la température]
+
+    cui_131_cuisson-huile [Choisir et utiliser les huiles de cuisson]
+
+    cui_132_arrosage [Arroser une viande avec sa matière grasse pendant la cuisson]
+
+    cui_133_gril [La cuisson au gril et à la plancha]
+
+    cui_134_barbecue [Les principes de la cuisson au barbecue]
+
+    cui_135_friture [Introduction à la friture]
+
+    cui_136_friture-profonde [La friture en immersion]
+
+    cui_137_friture-plate [La friture à la poêle]
+
+    cui_138_panure [La panure : farine, œuf et chapelure]
+
+    cui_139_tempura [La technique de la tempura]
+
+    cui_140_gestion-huile [Température, entretien et utilisation de l'huile de friture]
+
+    cui_141_erreurs-poele [Les erreurs fréquentes lors des cuissons à la poêle]
+
+Thème 4 : Les cuissons au four et les cuissons lentes
+Brathähnchen Rezept | Leckeres Brathendl
+ 
+Frigidaire 30-in 5 Burners 5-cu ft Self-cleaning Freestanding Natural Gas Range (Fingerprint Resistant Stainless Steel) LFGF3054TF at Lowes.com
+ 
+What Is a Dutch Oven? | Food Network
+ 
+Chef de cozinha ensina a maneira mais fácil de cortar um frango assado inteiro e aproveitar todas as partes da ave sem desperdício - TudoGostoso
+ 
+10" x-15" Nonstick Cookie Pan — Farberware Cookware
+ 
+Slow-Simmered Beef and Root Vegetable Pot | Ovenarea | Delicious Home Cooking Recipes & Kitchen Tips
+ 
+Fırında Tavuk Nasıl Daha Lezzetli Olur? Püf Noktaları ve Pratik Tarif Önerileri -
+ 
+Roasted Vegetables in the Oven.
+ 
+7 Dutch oven recipes for braising, baking bread and more - The Washington Post
+ 
+SPARES2GO Large Vitreous Enamel Grill Pan for Bosch Oven/Cooker (420mm x 300mm) - Tesco Groceries
+ 
+Dutch Oven Mistakes You Didn't Know You Were Making
+ 
+
+    cui_142_cuisson-four [Introduction à la cuisson au four]
+
+    cui_143_chaleur-tournante [Four à chaleur tournante et chaleur statique]
+
+    cui_144_prechauffage [Le préchauffage et la gestion du four]
+
+    cui_145_rotir [La cuisson rôtie]
+
+    cui_146_roti-viande [Rôtir une viande et gérer sa cuisson]
+
+    cui_147_roti-volaille [Rôtir une volaille entière]
+
+    cui_148_roti-legumes [Rôtir les légumes au four]
+
+    cui_149_gratiner [La technique du gratinage]
+
+    cui_150_papillote [La cuisson en papillote]
+
+    cui_151_braiser [Le braisage : cuisson lente avec peu de liquide]
+
+    cui_152_mijoter [Le mijotage : cuisson longue et douce]
+
+    cui_153_ragoût [La réalisation des ragoûts et plats en sauce]
+
+    cui_154_cocotte [La cuisson en cocotte et en faitout]
+
+    cui_155_confit [La technique du confisage]
+
+    cui_156_basse-temperature [La cuisson à basse température]
+
+    cui_157_sous-vide [Les principes de la cuisson sous vide]
+
+    cui_158_autocuiseur [La cuisson à l'autocuiseur et à la cocotte-minute]
+
+    cui_159_thermostat [Les thermostats, degrés et équivalences du four]
+
+    cui_160_repos-viande [Le repos des viandes après cuisson]
+
+    cui_161_erreurs-four [Les erreurs fréquentes lors des cuissons au four]
+
+    cui_162_erreurs-cuisson-lente [Les erreurs fréquentes des cuissons lentes]
+
+Thème 5 : Maîtriser les cuissons selon les aliments
+Ασύρματο Ψηφιακό Θερμόμετρο Κρέατος & Ψησταριάς με 2 Ακίδες Μετρήσεων - Θερμοκρασία Φούρνου και Κρέατος - BBQ με 5 Ενδείξεις Ψησίματος Μαύρο | Klikit.gr
+ 
+Grilled Salmon Recipe (Easy, Flaky & Flavorful) | Forty Flavors
+ 
+How to Steam Frozen Vegetables - It's a Veg World After All®
+ 
+Salmon Doneness Without A Thermometer: 5 Tests - Know Sea Food
+ 
+Лучшие рецепты для пароварки: просто и вкусно - Я Покупаю
+ 
+The Perfect Steak: Understanding Doneness Levels at Ghwakhe Steakhouse | Ghwakhe Steakhouse
+ 
+Buy Fresh Salmon Online | Whole Fish, Fillets
+ 
+Meal with cooked and roasted vegetables
+ 
+
+    cui_163_cuisson-legumes [Choisir la cuisson adaptée à chaque légume]
+
+    cui_164_cuisson-fruits [Les différentes cuissons des fruits]
+
+    cui_165_cuisson-pommes-terre [Maîtriser les cuissons des pommes de terre : vapeur, four, poêle et friture]
+
+    cui_166_cuisson-riz [Maîtriser les cuissons du riz selon les variétés]
+
+    cui_167_cuisson-pates [Maîtriser la cuisson des pâtes et leur texture al dente]
+
+    cui_168_cuisson-legumineuses [Maîtriser la cuisson des légumineuses]
+
+    cui_169_cuisson-oeufs [Les cuissons des œufs : coque, mollet, dur, poché et au plat]
+
+    cui_170_cuisson-omelettes [La cuisson des omelettes et des œufs brouillés]
+
+    cui_171_cuisson-boeuf [Les cuissons du bœuf : bleu, saignant, à point et bien cuit]
+
+    cui_172_cuisson-porc [Les techniques de cuisson du porc]
+
+    cui_173_cuisson-volaille [Les techniques de cuisson des volailles]
+
+    cui_174_cuisson-agneau [Les cuissons de l'agneau]
+
+    cui_175_cuisson-poissons [Les cuissons des poissons : nacré, poché, rôti et grillé]
+
+    cui_176_cuisson-fruits-mer [La cuisson des crustacés et fruits de mer]
+
+    cui_177_cuisson-tofu [Les différentes cuissons du tofu et des protéines végétales]
+
+    cui_178_cuisson-fromages [La cuisson et la fonte des fromages]
+
+    cui_179_textures [Reconnaître les bonnes textures après cuisson]
+
+    cui_180_temperature-coeur [Les températures à cœur adaptées aux différents aliments]
+
+    cui_181_tableau-cuisson [Tableaux de référence des températures et temps de cuisson]
+
+    cui_182_rattrapage [Rattraper un aliment trop cuit ou insuffisamment cuit]
+
+    cui_183_choix-cuisson [Choisir la meilleure méthode de cuisson selon l'aliment et le résultat souhaité]
+
+Module 3 – Les bases culinaires, préparations fondamentales et sauces
+Thème 1 : Les bases aromatiques et préparations fondamentales
+Govedja koljenica na posteljici od orza - Coolinarika
+ 
+Garlic And Onions Benefits - Garlic Store
+ 
+How To Make Pot-Au-Feu
+ 
+Recipe(s) of the Week: Mirepoix
+ 
+Onions, Garlic, and Shallots  | VCE Publications | Virginia Tech
+ 
+All vegetables has to be fresh
+ 
+Smoky Chicken Tomato Bisque Recipe
+ 
+Salzarm ernähren & kochen | Tipps für Rezepte ohne Salz
+ 
+OX at the Ox - Behind the Scenes at Thyme
+ 
+
+    cui_184_bases-culinaires [Introduction aux bases culinaires et à leur importance]
+
+    cui_185_mirepoix [La mirepoix : association de carottes, oignons et céleri]
+
+    cui_186_matignon [La matignon : garniture aromatique pour les cuissons]
+
+    cui_187_oignons [Les différentes préparations d'oignons : ciselés, émincés et hachés]
+
+    cui_188_echalotes [Les échalotes : préparation et utilisations]
+
+    cui_189_ail [L'ail : préparation, cuisson et utilisation]
+
+    cui_190_bouquet-garni [Le bouquet garni : composition et utilisation]
+
+    cui_191_sachet-epices [Le sachet d'épices et les aromates]
+
+    cui_192_fondue-legumes [Les fondue d'oignons, de poireaux et de légumes]
+
+    cui_193_suer [Faire suer les légumes et les aromates]
+
+    cui_194_compoter [La compotée de légumes et d'oignons]
+
+    cui_195_concentre-tomate [Utilisation et cuisson du concentré de tomate]
+
+    cui_196_base-tomate [Préparer une base de tomate pour les sauces]
+
+    cui_197_persillade [La persillade : ail, persil et matières grasses]
+
+    cui_198_beurre-aromatise [Les beurres aromatisés et composés]
+
+    cui_199_huiles-aromatisees [Les huiles aromatisées et infusées]
+
+    cui_200_base-aromatique [Construire une base aromatique adaptée à un plat]
+
+Thème 2 : Les bouillons, fonds et jus
+Golden Herb Chicken Stock Recipe | ItsOnly.Recipes
+ 
+Fond brun de veau - La recette illustrée - Meilleur du Chef
+ 
+フュメ・ド・ポワソンって何だ？ 『L’esprit MITANI a GUETHARY』故・三谷青吾シェフのレシピ | buono
+ 
+Brown Veal Stock Recipe | Make Savory Sauces and Stews
+ 
+Cuál es el mejor caldo que activa el metabolismo y quita el cansancio
+ 
+Ljus kycklingbuljong | Gustavs Kitchen
+ 
+Veal Stock Recipe (Easy Homemade!) - Chef Billy Parisi
+ 
+Receta de caldo de pescado o fumet
+ 
+How To Make Brown Veal Stock - Great British Chefs
+ 
+Fischfond - Italienische Rezepte von GialloZafferano
+ 
+
+    cui_201_bouillons [Introduction aux bouillons et aux fonds]
+
+    cui_202_bouillon-legumes [Préparer un bouillon de légumes]
+
+    cui_203_bouillon-volaille [Préparer un bouillon de volaille]
+
+    cui_204_bouillon-boeuf [Préparer un bouillon de bœuf]
+
+    cui_205_fumet-poisson [Préparer un fumet de poisson]
+
+    cui_206_fond-blanc [Le fond blanc : principe et réalisation]
+
+    cui_207_fond-brun [Le fond brun : principe et réalisation]
+
+    cui_208_fond-volaille [Le fond de volaille]
+
+    cui_209_fond-veau [Le fond de veau]
+
+    cui_210_fond-poisson [Les fonds et fumets de poisson]
+
+    cui_211_gelatine-collagene [Le rôle du collagène et de la gélatine dans les fonds]
+
+    cui_212_ecumer [Écumer et clarifier un bouillon]
+
+    cui_213_filtrer [Filtrer et dégraisser un bouillon]
+
+    cui_214_reduction [Concentrer un bouillon par réduction]
+
+    cui_215_jus-viande [Réaliser un jus de viande]
+
+    cui_216_jus-volaille [Réaliser un jus de volaille]
+
+    cui_217_jus-deglacage [Réaliser un jus à partir des sucs de cuisson]
+
+    cui_218_glace-viande [La glace de viande et les fonds concentrés]
+
+    cui_219_conservation-fonds [Refroidissement, conservation et congélation des fonds]
+
+    cui_220_utilisation-fonds [Utiliser les fonds et bouillons dans les préparations culinaires]
+
+Thème 3 : Les sauces fondamentales et leurs dérivées
+Sauce béchamel classique - 5 ingredients 15 minutes
+ 
+Salsa holandesa clásica - receta y técnica - ComaBien
+ 
+Spanish sauce | Jonathan Garnier
+ 
+6 ingredientes y fuego lento: la clave de una salsa de tomate casera
+ 
+Espagnole Sauce - The Classic Recipe - COOKtheSTORY
+ 
+
+    cui_221_introduction-sauces [Introduction aux sauces et à leur rôle en cuisine]
+
+    cui_222_roux [Le roux : blanc, blond et brun]
+
+    cui_223_liaison [Les différentes techniques de liaison des sauces]
+
+    cui_224_bechamel [La sauce béchamel]
+
+    cui_225_mornay [La sauce Mornay : béchamel et fromage]
+
+    cui_226_veloute [La sauce velouté]
+
+    cui_227_sauce-supreme [La sauce suprême]
+
+    cui_228_espagnole [La sauce espagnole]
+
+    cui_229_demi-glace [La sauce demi-glace]
+
+    cui_230_tomate [La sauce tomate classique]
+
+    cui_231_derives-tomate [Les sauces dérivées de la sauce tomate]
+
+    cui_232_hollandaise [La sauce hollandaise]
+
+    cui_233_bearnaise [La sauce béarnaise]
+
+    cui_234_derives-hollandaise [Les sauces dérivées de la hollandaise]
+
+    cui_235_beurre-blanc [Le beurre blanc]
+
+    cui_236_beurre-rouge [Le beurre rouge]
+
+    cui_237_sauce-poivre [La sauce au poivre]
+
+    cui_238_sauce-champignons [La sauce aux champignons]
+
+    cui_239_sauce-vin [Les sauces au vin rouge et au vin blanc]
+
+    cui_240_sauce-creme [Les sauces à la crème]
+
+    cui_241_sauce-jus [Les sauces réalisées à partir des jus de cuisson]
+
+    cui_242_derives-sauces [Comprendre les sauces dérivées et savoir les personnaliser]
+
+Thème 4 : Les émulsions, vinaigrettes, marinades et condiments
+Ce conseil de chef explique pourquoi votre vinaigrette retombe… et comment la réussir à tous les coups
+ 
+Homemade Mayonnaise Recipe | Food Network Kitchen | Food Network
+ 
+Poulet aux Herbes Fraîches et Citron (350 kcal, 25 min)
+ 
+万能的黄芥末酱汁，9 款辛爽风味配方解析_名厨MINGCHU
+ 
+Marinad - grundrecept | Recept ICA.se
+ 
+Ricetta Maionese | La Cucina Italiana
+ 
+O truque simples para fazer um vinagrete caseiro com sabor equilibrado. - Helder Martins
+ 
+Tenderrizing Buttermilk, Smoked Paprika & Garlic Marinade — Feeding a Crowd
+ 
+Herbs and Spices. Variety of Mustards.
+ 
+
+    cui_243_emulsion [Comprendre le principe d'une émulsion]
+
+    cui_244_emulsion-stable [Les émulsions stables et instables]
+
+    cui_245_vinaigrette [La vinaigrette classique]
+
+    cui_246_vinaigrette-derives [Les différentes vinaigrettes et leurs variantes]
+
+    cui_247_mayonnaise [La mayonnaise : réalisation et émulsion]
+
+    cui_248_derives-mayonnaise [Les sauces dérivées de la mayonnaise : aïoli, tartare et cocktail]
+
+    cui_249_sauce-cesar [La sauce César]
+
+    cui_250_sauce-pesto [Le pesto : préparation et variantes]
+
+    cui_251_sauce-verte [Les sauces vertes aux herbes]
+
+    cui_252_sauce-yogourt [Les sauces à base de yaourt et de fromage blanc]
+
+    cui_253_marinades [Introduction aux marinades]
+
+    cui_254_marinade-seche [Les marinades sèches : épices, sel et aromates]
+
+    cui_255_marinade-humide [Les marinades liquides]
+
+    cui_256_marinade-acide [Les marinades acides : citron, vinaigre et agrumes]
+
+    cui_257_marinade-viande [Les marinades adaptées aux viandes]
+
+    cui_258_marinade-poisson [Les marinades adaptées aux poissons et fruits de mer]
+
+    cui_259_marinade-legumes [Les marinades adaptées aux légumes]
+
+    cui_260_condiments [Les condiments et leur rôle dans l'équilibre d'un plat]
+
+    cui_261_moutardes [Les différentes moutardes et leurs utilisations]
+
+    cui_262_purées-condiments [Les purées d'aromates et condiments]
+
+    cui_263_pickles [Les pickles et légumes marinés]
+
+    cui_264_chutneys [Les chutneys et condiments aigres-doux]
+
+    cui_265_conservation-condiments [Conservation et stockage des sauces et condiments]
+
+Thème 5 : Les appareils, préparations et garnitures de base
+How to make creamy mashed potatoes | Cook Free Recipes from Australia's Best Brands | myfoodbook
+ 
+Pastel de berenjena y calabacín gratinado
+ 
+L’ingrédient surprenant qui rend votre quiche 50% plus légère sans jamais sacrifier le goût
+ 
+How to Make Potato Dauphinoise | Potato Recipes | Tesco Real Food
+ 
+Gratin façon dauphinois au filet de lieu jaune et lardons Recette | HelloFresh
+ 
+Как создать пюре с ресторанным вкусом: один секрет превращает картофель в настоящий кулинарный шедевр
+ 
+Quiche, dalla Francia con (tanto) gusto - Sale&Pepe
+ 
+Gratin Dauphinoise — The Culinary Pro
+ 
+Le secret du chef qui transforme un gratin ordinaire en plat de restaurant raffiné.
+ 
+Steam-Baked Two-Potato Gratin | Combi Steam Oven Recipes
+ 
+Preparing French Quiche Lorraine with Bacon
+ 
+
+    cui_266_appareils [Introduction aux appareils culinaires]
+
+    cui_267_appareil-oeufs [Les appareils à base d'œufs]
+
+    cui_268_appareil-creme [Les appareils à base de crème et de lait]
+
+    cui_269_appareil-quiche [L'appareil à quiche et aux tartes salées]
+
+    cui_270_appareil-gratin [Les appareils à gratin]
+
+    cui_271_puree [Réaliser une purée de légumes]
+
+    cui_272_puree-pommes-terre [La purée de pommes de terre : texture et proportions]
+
+    cui_273_puree-legumes [Les purées de carottes, céleri, courge et autres légumes]
+
+    cui_274_mousseline [Les mousselines et préparations aériennes]
+
+    cui_275_espuma [Introduction aux mousses et espumas culinaires]
+
+    cui_276_farces [Introduction aux farces culinaires]
+
+    cui_277_farce-viande [Les farces à base de viande et de volaille]
+
+    cui_278_farce-legumes [Les farces à base de légumes]
+
+    cui_279_farce-poisson [Les farces à base de poisson]
+
+    cui_280_panades [Les panades et leurs rôles dans les farces]
+
+    cui_281_garnitures [Les garnitures classiques en cuisine]
+
+    cui_282_garniture-aromatique [Les garnitures aromatiques]
+
+    cui_283_garniture-legumes [Les garnitures de légumes]
+
+    cui_284_garniture-feculents [Les garnitures à base de riz, pâtes et pommes de terre]
+
+    cui_285_gratins [Les différents types de gratins]
+
+    cui_286_tartes-salees [Les préparations de base des tartes et tourtes salées]
+
+    cui_287_croquettes [Les croquettes et préparations panées]
+
+    cui_288_beignets [Les appareils à beignets et pâtes à frire]
+
+    cui_289_composition-garniture [Choisir et associer les garnitures à un plat principal]
+
+    Module 4 – Les grandes familles de plats et leur réalisation
+Thème 1 : Les entrées, amuse-bouches et préparations froides
+フェール アン ヌー(西区/イタリアン・フレンチ)＜ネット予約可＞ | ホットペッパーグルメ
+ 
+Bruschetta tomate, mozzarella & basilic
+ 
+Déjeuner buffet au restaurant "Zamana" Hôtel Le Relais du Moulin 🍽️🌮 e
+ – Carré Tropical
+ 
+A selection of various cheeses and meats arranged on a wooden board
+ 
+レストラン ル・ブラン（松本/フレンチ（フランス料理）） - 楽天ぐるなび
+ 
+Caffé Solaris - Taormina - Arrivalguides.com
+ 
+Verrine mousse de jambon et tomates : recette apéritive - LesBonnesRecettes.fr
+ 
+Tagliere di Salumi e Formaggi Perfetto
+ 
+Recipe of the week: Verrines (shot glasses) Aperitif à la Provençale - ItalyRivierAlps
+ 
+@ Kobe Kitano Hotel. Restaurant of a Grand Chef Relais & Châteaux and hotel in town.  3-3-20, Yamamoto-dori, Chuo-ku… | Gastronomie, Nouvelle cuisine, Art culinaire
+ 
+前菜（カプシーヌコース）(restaurant capucine レストランカプシーヌ)の口コミ一覧 | おいしい！が増えるグルメアプリ「SARAH」
+ 
+Recettes : les verrines aiment les produits laitiers !
+ 
+
+    cui_290_introduction-entrees [Introduction aux entrées et à leur rôle dans un repas]
+
+    cui_291_entrees-froides [Les différentes familles d'entrées froides]
+
+    cui_292_entrees-chaudes [Les différentes familles d'entrées chaudes]
+
+    cui_293_crudites [Préparer les crudités et légumes crus]
+
+    cui_294_salades-composees [Réaliser des salades composées]
+
+    cui_295_bruschetta [Les tartines, bruschettas et toasts]
+
+    cui_296_canapes [Les canapés et amuse-bouches]
+
+    cui_297_verrines [Les verrines salées et leurs associations]
+
+    cui_298_feuilletes [Les feuilletés salés]
+
+    cui_299_quiches [Les quiches et tartes salées]
+
+    cui_300_soupes-entrees [Les petites soupes et veloutés en entrée]
+
+    cui_301_charcuterie [Les charcuteries et leurs présentations]
+
+    cui_302_fromages-entrees [Les préparations à base de fromages]
+
+    cui_303_oeufs-entrees [Les œufs en entrée : mimosa, cocotte et autres]
+
+    cui_304_presentation-entrees [Présentation et dressage des entrées]
+
+    cui_305_portions-entrees [Les quantités et portions adaptées aux entrées]
+
+Thème 2 : Les salades, soupes, potages et préparations végétales
+Greek vegetable melody Nutrition
+ 
+vegetable soup
+ 
+Ratatouille – Ein Klassisches Französisches Gemüsegericht, das den Zauber der Provence einfängt | PEKIS Rezepte
+ 
+Pumpkin cream soup
+ 
+Top 7 Versailles Palace Restaurants | Where To Eat During your Visit to Paris
+ 
+【ピカール公式】４種類のBIO野菜のスープ 冷凍 400g Potage aux 4 legumes bio
+– Picard(ピカール)冷凍食品 Online Shop
+ 
+
+    cui_306_familles-salades [Les grandes familles de salades]
+
+    cui_307_salades-vertes [Les salades vertes et leurs accompagnements]
+
+    cui_308_salades-composees [Construire une salade complète et équilibrée]
+
+    cui_309_salades-feculents [Les salades de pâtes, riz, pommes de terre et céréales]
+
+    cui_310_salades-proteines [Les salades avec viande, poisson, œufs et légumineuses]
+
+    cui_311_salades-monde [Les grandes salades du monde : grecque, César, niçoise et autres]
+
+    cui_312_soupes [Les différentes familles de soupes]
+
+    cui_313_potages [Les potages classiques]
+
+    cui_314_veloutes [Les veloutés de légumes]
+
+    cui_315_consomme [Les consommés et bouillons clarifiés]
+
+    cui_316_soupes-monde [Les soupes traditionnelles du monde]
+
+    cui_317_gaspacho [Les soupes froides et gaspachos]
+
+    cui_318_legumes-fondamentaux [Préparer les légumes comme accompagnement]
+
+    cui_319_ratato uille [La ratatouille et les légumes mijotés]
+
+    cui_320_legumes-farcis [Les légumes farcis]
+
+    cui_321_legumes-grilles [Les légumes grillés et rôtis]
+
+    cui_322_legumes-glaces [Les légumes glacés et caramélisés]
+
+    cui_323_legumes-poeles [Les légumes sautés et poêlés]
+
+    cui_324_legumes-gratines [Les légumes gratinés]
+
+    cui_325_composition-vegetale [Construire un plat principal végétarien]
+
+Thème 3 : Les viandes et volailles
+Restaurant Boeuf & Cow à Caen - Menu, avis, prix et réservation | TheFork
+ 
+СЪС ЗВЕЗДЕВ ПО НАШЕНСКИ: Апетитно печено пиле с картофи на фурна - да си оближеш пръстите!|Телеграф
+ 
+Julia Child's Beef Bourguignon (Classic French Stew) - My Home Made Recipe
+ 
+Aska – Brooklyn - a MICHELIN Guide Restaurant
+ 
+Under the Table, Edinburgh, restaurant review — a new marvel in town
+ 
+L'EFFET BOEUF, Roupeldange - Restaurant Avis, Numéro de Téléphone & Photos - Tripadvisor
+ 
+Ako upiecť kura do chrumkava? TOP inšpirácia!
+ 
+Bœuf mijoté au vin rouge et légumes fondants - TopAssiette.com
+ 
+Madrid Bib Gourmand MICHELIN Restaurants – the MICHELIN Guide Spain
+ 
+
+    cui_326_familles-viandes [Présentation des différentes familles de viandes]
+
+    cui_327_morceaux-boeuf [Les morceaux du bœuf et leurs utilisations]
+
+    cui_328_morceaux-porc [Les morceaux du porc et leurs utilisations]
+
+    cui_329_morceaux-agneau [Les morceaux de l'agneau et leurs utilisations]
+
+    cui_330_morceaux-volaille [Les morceaux des volailles]
+
+    cui_331_choix-viande [Choisir, acheter et conserver les viandes]
+
+    cui_332_preparation-viande [Préparer une viande avant cuisson]
+
+    cui_333_steaks [Réaliser des steaks et pièces de bœuf]
+
+    cui_334_bourguignon [Préparer un bœuf bourguignon]
+
+    cui_335_boeuf-braise [Les plats de bœuf braisés et mijotés]
+
+    cui_336_roti-boeuf [Réaliser un rôti de bœuf]
+
+    cui_337_carpaccio [Les préparations de bœuf cru : carpaccio et tartare]
+
+    cui_338_porc-poele [Les côtes, filets et médaillons de porc]
+
+    cui_339_porc-mijote [Les plats de porc mijotés]
+
+    cui_340_roti-porc [Réaliser un rôti de porc]
+
+    cui_341_agneau [Les préparations classiques à base d'agneau]
+
+    cui_342_cotelettes [Les côtelettes et pièces grillées]
+
+    cui_343_poulet [Les différentes préparations du poulet]
+
+    cui_344_poulet-roti [Réaliser un poulet rôti]
+
+    cui_345_poulet-sauce [Préparer le poulet en sauce]
+
+    cui_346_escalopes [Les escalopes et viandes fines]
+
+    cui_347_volaille-farcie [Les volailles farcies]
+
+    cui_348_boulettes [Les boulettes de viande et préparations hachées]
+
+    cui_349_brochettes [Les brochettes de viande et de volaille]
+
+    cui_350_panures-viandes [Les viandes panées]
+
+    cui_351_accompagnements-viandes [Choisir les sauces et accompagnements des viandes]
+
+    cui_352_plats-viandes-monde [Les grandes préparations de viande du monde]
+
+Thème 4 : Les poissons, crustacés et fruits de mer
+Pan Seared Salmon Fillet - Teresa's Recipes
+ 
+Recette du dos de cabillaud au beurre blanc - Mon Marché
+ 
+Simple French recipes to try this week | lovefood.com
+ 
+Garlic Shrimp Recipe | Easy Buttery Garlic Seafood Dinner (printable PDF) - Etsy
+ 
+Beurre Blanc Recipe | Epicurious
+ 
+Camarones salteados al ajo y mantequilla con un toque de limón
+ 
+Mussels Mariniere - Cookidoo® – la plateforme de recettes officielle de Thermomix®
+ 
+A Delicious French Classic Salmon Meunière Recipe
+ 
+
+    cui_353_familles-poissons [Présentation des familles de poissons]
+
+    cui_354_poissons-blancs [Les poissons blancs : cabillaud, merlu, sole et autres]
+
+    cui_355_poissons-gras [Les poissons gras : saumon, maquereau, sardine et autres]
+
+    cui_356_choix-poisson [Choisir, acheter et conserver un poisson]
+
+    cui_357_preparation-poisson [Préparer, nettoyer et portionner un poisson]
+
+    cui_358_filetage [Les techniques de filetage des poissons]
+
+    cui_359_pavés-poisson [Préparer des pavés et filets de poisson]
+
+    cui_360_poisson-poele [Les poissons à la poêle]
+
+    cui_361_poisson-four [Les poissons au four]
+
+    cui_362_poisson-vapeur [Les poissons à la vapeur]
+
+    cui_363_poisson-papillote [Les poissons en papillote]
+
+    cui_364_poisson-sauce [Les poissons accompagnés de sauces]
+
+    cui_365_poisson-pane [Les poissons panés et frits]
+
+    cui_366_tartare-poisson [Les tartares et carpaccios de poisson : préparation et sécurité]
+
+    cui_367_familles-crustaces [Les familles de crustacés : crevettes, crabes, langoustines et homards]
+
+    cui_368_preparation-crustaces [Nettoyer et préparer les crustacés]
+
+    cui_369_cuisson-crustaces [Les différentes cuissons des crustacés]
+
+    cui_370_moules [Préparer les moules marinières]
+
+    cui_371_coquillages [Les coquillages : palourdes, coques, huîtres et Saint-Jacques]
+
+    cui_372_preparation-coquillages [Nettoyage et préparation des coquillages]
+
+    cui_373_cuisson-coquillages [Les cuissons des coquillages]
+
+    cui_374_plateau-fruits-mer [Composer et présenter un plateau de fruits de mer]
+
+    cui_375_plats-poisson-monde [Les grandes préparations de poissons du monde]
+
+    cui_376_accompagnements-poisson [Choisir les sauces et accompagnements des produits de la mer]
+
+Thème 5 : Les féculents, céréales, pâtes et plats complets
+Krämig Svamprisotto | Gustavs Kitchen
+ 
+Az eredeti olasz carbonara spagetti guanciale-val, vagyis borsos tokaszalonnával recept lépésről lépésre
+ |
+         Nosalty
+ 
+Recette gratin dauphinois traditionnel : les secrets pour le réussir fondant, doré et gourmand
+ 
+Gesunde Bowl mit Hähnchen | Proteinreich & Fit Rezept | Knuspr.de
+ 
+Pilzrisotto mit Parmesan Kalorien & Nährwerte
+ 
+Pâtes carbonara au Cooking Chef : Recette de Pâtes carbonara au Cooking Chef
+ 
+Gratin Dauphinois – das französische Originalrezept | Einfach Kochen
+ 
+Chicken with rice, broccoli, carrots and soy sauce. Healthy eating. Diet. Recipe.
+ 
+
+    cui_377_familles-feculents [Présentation des féculents et de leurs utilisations]
+
+    cui_378_riz-accompagnements [Les différentes préparations de riz en accompagnement]
+
+    cui_379_riz-pilaf [La technique du riz pilaf]
+
+    cui_380_risotto [La préparation du risotto]
+
+    cui_381_riz-creole [Le riz créole et la cuisson à grande eau]
+
+    cui_382_riz-monde [Les plats de riz du monde : paella, biryani et riz cantonais]
+
+    cui_383_pates [Les différentes familles de pâtes]
+
+    cui_384_pates-sauces [Associer les formes de pâtes aux sauces]
+
+    cui_385_carbonara [Préparer des pâtes à la carbonara]
+
+    cui_386_bolognaise [Préparer une sauce bolognaise]
+
+    cui_387_pates-gratinees [Les pâtes gratinées et les pâtes au four]
+
+    cui_388_pates-fraiches [Les pâtes fraîches maison]
+
+    cui_389_pommes-terre [Les grandes familles de préparations à base de pommes de terre]
+
+    cui_390_puree-accompagnement [Les purées et écrasés de pommes de terre]
+
+    cui_391_frites [Les frites maison et leur double cuisson]
+
+    cui_392_pommes-sautees [Les pommes de terre sautées et rissolées]
+
+    cui_393_gratin-dauphinois [Le gratin dauphinois]
+
+    cui_394_pommes-four [Les pommes de terre au four]
+
+    cui_395_pommes-terre-farcies [Les pommes de terre farcies]
+
+    cui_396_polenta [La préparation de la polenta]
+
+    cui_397_quinoa [La préparation du quinoa]
+
+    cui_398_boulgour [La préparation du boulgour]
+
+    cui_399_semoule [La préparation de la semoule et du couscous]
+
+    cui_400_legumineuses-plats [Les légumineuses en plats principaux]
+
+    cui_401_plats-complets [Construire un plat complet : protéines, légumes et féculents]
+
+    cui_402_plats-uniques [Les plats uniques et familiaux]
+
+    cui_403_gratins-complets [Les gratins complets]
+
+    cui_404_woks [Les woks et plats sautés complets]
+
+    cui_405_plats-monde [Les grands plats complets du monde : curry, chili, tajine et autres]
+
+    Module 5 – La pâtisserie, les desserts et les préparations sucrées
+Thème 1 : Les fondamentaux de la pâtisserie et les ingrédients
+Ultimate Cookie Cake Slice with Chocolate Chips and Cream Cheese Frosting Perfection | Flirt Recipes
+ 
+Boulanger/ère-pâtissier/ière-confiseur/euse CFC – Places d'apprentissage
+ 
+The difference between a baker and a pastry chef :: École Ducasse
+ 
+Stainless Steel Rechargeable Kitchen Scale | LCD Display | Salter
+ 
+Kentucky Silk Pie Recipe: How to Make This Creamy Dessert - Drool Recipes
+ 
+Avilés recupera un dulce centenario de Asturias, típico de Semana Santa: el mantecado de la confitería Galé  | Gastronomía: recetas, restaurantes y bebidas | EL PAÍS
+ 
+Stefan Gerber, König der Süssigkeiten im «Palace» | GaultMillau
+ 
+Apple Pie Pops by Saura Kline | Pastry Arts
+ 
+Chef preparing a sweet pie in a commercial kitchen
+ 
+Baking ingredients for chocolate cake muffins or cookies lying ready on wooden kitchen tray
+ 
+Как перевести все ингредиенты из одного веса в другой? - Хлебопечка.ру
+ 
+
+    cui_406_introduction-patisserie [Introduction à la pâtisserie et ses particularités]
+
+    cui_407_vocabulaire-patisserie [Le vocabulaire fondamental de la pâtisserie]
+
+    cui_408_ingredients-patisserie [Les ingrédients fondamentaux de la pâtisserie]
+
+    cui_409_farines-patisserie [Les différentes farines et leurs propriétés]
+
+    cui_410_sucres-patisserie [Les différents sucres et leurs utilisations]
+
+    cui_411_oeufs-patisserie [Le rôle des œufs dans les préparations sucrées]
+
+    cui_412_beurre-patisserie [Le beurre : pommade, fondu, noisette et clarifié]
+
+    cui_413_cremes-laits [Les crèmes et les produits laitiers en pâtisserie]
+
+    cui_414_chocolat [Les différents chocolats : noir, lait, blanc et couverture]
+
+    cui_415_levures [Les levures chimiques et biologiques]
+
+    cui_416_agents-texture [Les agents gélifiants, épaississants et stabilisants]
+
+    cui_417_aromes [Les arômes : vanille, agrumes, café et extraits]
+
+    cui_418_fruits-patisserie [Les fruits frais, secs, confits et déshydratés]
+
+    cui_419_fruits-secs [Les amandes, noisettes, noix, pistaches et autres fruits à coque]
+
+    cui_420_mesures [Les pesées, proportions et conversions en pâtisserie]
+
+    cui_421_equilibre-recette [Comprendre l'équilibre d'une recette sucrée]
+
+    cui_422_temperature-patisserie [Les températures des ingrédients et leur influence]
+
+    cui_423_organisation-patisserie [Organiser son travail et réaliser une mise en place]
+
+    cui_424_erreurs-patisserie [Comprendre et éviter les erreurs courantes]
+
+Thème 2 : Les pâtes fondamentales et leurs techniques
+Zucchini Tomaten Quiche – das knusprig leckere Rezept | Einfach Backen
+ 
+Brandteig-Grundrezept für Windbeutel & Eclairs | LECKER
+ 
+Laminadora horizontal LH612 | Praticidade e ergonomia
+ 
+Massa podre - Receitas italianas do GialloZafferano
+ 
+Maison Laminée – Buy French Croissants Online
+ 
+Ako na dokonalé odpaľované cesto
+ 
+Baking School In-Depth: Blueberry Crumble Tart - Bake from Scratch
+ 
+Croissant Class — Open Bakery
+ 
+Perfekcyjne ciasto kruche - PrzyslijPrzepis.pl
+ 
+Caramel-Ofenküchlein - Rezept | Betty Bossi
+ 
+Sweet Shortcrust Pastry Recipe | Edmonds Cooking
+ 
+
+    cui_425_familles-pates [Présentation des grandes familles de pâtes]
+
+    cui_426_pate-brisee [La pâte brisée]
+
+    cui_427_pate-sucree [La pâte sucrée]
+
+    cui_428_pate-sablee [La pâte sablée]
+
+    cui_429_pate-feuilletee [La pâte feuilletée classique]
+
+    cui_430_feuilletage-inverse [Le feuilletage inversé]
+
+    cui_431_tourage [Le tourage : tours simples et doubles]
+
+    cui_432_repos-pates [Le repos, la détente et la conservation des pâtes]
+
+    cui_433_foncer-tarte [Foncer un cercle ou un moule à tarte]
+
+    cui_434_cuisson-blanc [La cuisson à blanc des fonds de tarte]
+
+    cui_435_pate-choux [La pâte à choux : préparation et dessèchement]
+
+    cui_436_pochage-choux [Le pochage et la cuisson des choux]
+
+    cui_437_pate-crepes [La pâte à crêpes]
+
+    cui_438_pate-gaufres [La pâte à gaufres]
+
+    cui_439_pate-pancakes [La pâte à pancakes]
+
+    cui_440_pate-brioches [Les pâtes levées et les brioches]
+
+    cui_441_pate-pain-lait [Les pains au lait et les pâtes enrichies]
+
+    cui_442_pate-levain [Introduction aux pâtes fermentées et au levain]
+
+    cui_443_pate-pizza-sucree [Les pâtes fines et bases croustillantes]
+
+    cui_444_conservation-pates [La conservation et la congélation des pâtes]
+
+Thème 3 : Les crèmes, garnitures et préparations de base
+Crème pâtissière : la recette de base qui ne rate pas | L'Atelier Sucré
+ 
+Krem mascarpone do tortu | Przepisy PEKIS
+ 
+The Best Tarte Au Citron (Lemon Meringue Tart) – Cooking Gift Set Co.
+ 
+Ganache de chocolate, cómo hacerlo en casa paso a paso
+ 
+Crème pâtissière – das einfache Grundrezept | Einfach Backen
+ 
+Rrollade me luleshtrydhe dhe krem mascarpone – recetë e thjeshtë
+ 
+Zitronen-Meringue-Tarte | HOMEMADE
+ 
+Toque Fit
+ 
+Krém mascarpone | Vaření.cz
+ 
+
+    cui_445_familles-cremes [Les grandes familles de crèmes pâtissières]
+
+    cui_446_creme-patissiere [La crème pâtissière]
+
+    cui_447_creme-diplomate [La crème diplomate]
+
+    cui_448_creme-mousseline [La crème mousseline]
+
+    cui_449_creme-legere [La crème légère]
+
+    cui_450_creme-anglaise [La crème anglaise]
+
+    cui_451_creme-chiboust [La crème Chiboust]
+
+    cui_452_creme-fouettee [La crème fouettée]
+
+    cui_453_creme-chantilly [La crème Chantilly]
+
+    cui_454_creme-mascarpone [Les crèmes au mascarpone]
+
+    cui_455_creme-beur re [La crème au beurre]
+
+    cui_456_ganache [La ganache au chocolat]
+
+    cui_457_ganache-montee [La ganache montée]
+
+    cui_458_creme-amande [La crème d'amande]
+
+    cui_459_f r angipane [La frangipane]
+
+    cui_460_creme-citron [Le lemon curd et les crèmes aux agrumes]
+
+    cui_461_compotes [Les compotes et purées de fruits]
+
+    cui_462_coulis [Les coulis de fruits]
+
+    cui_463_confitures [Les confitures et les fruits pochés]
+
+    cui_464_caramel [Le caramel : à sec, avec eau et au beurre salé]
+
+    cui_465_nappage [Les nappages, glaçages et finitions]
+
+    cui_466_meringues [Les meringues : française, suisse et italienne]
+
+    cui_467_pralines [Le praliné et les préparations à base de fruits secs]
+
+    cui_468_cristallisation [La cristallisation du sucre et ses différentes étapes]
+
+Thème 4 : Les biscuits, gâteaux, tartes et entremets
+Фондан из тёмного шоколада без муки: самый вкусный пирог с влажной серединкой
+ 
+Strawberry Tart - Delicious Recipes
+ 
+Pavoni KE076 Pavocake Silicone Baking Mold Freezing Mould, Mini Cadeau 20.3 Ounce - Walmart.com
+ 
+Классический ванильный бисквит
+ 
+Silikomart Multi-Inserto rund silikoneform | KitchenOne
+ 
+【ピカール公式】モアローショコラ 冷凍 ２個入 2 moelleux au chocolat
+– Picard(ピカール)冷凍食品 Online Shop
+ 
+Tarte aux Fraises (French Strawberry Tart) - Vanilla Bean Cuisine
+ 
+Moule silicone Disco - Ø 18 cm - Pavoni - Meilleur du Chef
+ 
+
+    cui_469_familles-biscuits [Les différentes familles de biscuits]
+
+    cui_470_genoise [La génoise]
+
+    cui_471_biscuit-cuillere [Le biscuit à la cuillère]
+
+    cui_472_biscuit-joconde [Le biscuit Joconde]
+
+    cui_473_biscuit-savoie [Le biscuit de Savoie]
+
+    cui_474_dacquoise [La dacquoise]
+
+    cui_475_financiers [Les financiers]
+
+    cui_476_madeleines [Les madeleines]
+
+    cui_477_cookies [Les cookies et biscuits secs]
+
+    cui_478_sables [Les sablés et petits biscuits]
+
+    cui_479_brownies [Les brownies]
+
+    cui_480_fondants [Les fondants et moelleux au chocolat]
+
+    cui_481_cakes [Les cakes sucrés]
+
+    cui_482_gateau-yaourt [Les gâteaux simples et gâteaux au yaourt]
+
+    cui_483_quatre-quarts [Le quatre-quarts]
+
+    cui_484_tartes-fruits [Les tartes aux fruits]
+
+    cui_485_tarte-citron [La tarte au citron meringuée]
+
+    cui_486_tarte-chocolat [La tarte au chocolat]
+
+    cui_487_flan-patissier [Le flan pâtissier]
+
+    cui_488_millefeuille [Le millefeuille]
+
+    cui_489_eclairs [Les éclairs et religieuses]
+
+    cui_490_paris-brest [Le Paris-Brest]
+
+    cui_491_choux [Les choux à la crème et profiteroles]
+
+    cui_492_fraisier [Le fraisier]
+
+    cui_493_foret-noire [La forêt-noire]
+
+    cui_494_entremets [Les entremets : structure, montage et équilibre]
+
+    cui_495_mousses [Les mousses aux fruits et au chocolat]
+
+    cui_496_bavarois [Les bavarois]
+
+    cui_497_charlotte [Les charlottes]
+
+    cui_498_buche [Les bûches pâtissières]
+
+    cui_499_gateau-etages [Les gâteaux à étages et layer cakes]
+
+Thème 5 : Les desserts, chocolats, glaces et dressages sucrés
+Restaurants  | Château de Montreuil
+ 
+Verrines de crème à la vanille et aux fruits | RICARDO
+ 
+Chocolatiers | Bourg-en-Bresse destinations – Tourist Office
+ 
+Icecream scoop Nutrition
+ 
+Expériences et offres • AUBERGE DU CEP à Fleurie
+ 
+LA CHOCOLATIÈRE DE TOURS (APPARTIENT À DOLFI - A LA MÈRE DE FAMILLE - PARIS) : Ce qu'il faut savoir pour votre visite (avec avis)
+ 
+20 десертов из малины, которые сможет приготовить каждый
+ 
+ice cream spoon with vanilla ice cream
+ 
+Weddings at La Cour des Consuls Hotel & Spa Toulouse | MGallery Collection
+ 
+Trifles mangue et pamplemousse | Régal
+ 
+Coffret 25 bonbons de chocolats, ganache & pralinés
+ 
+7 Fruit verrine ideas to save today | mini desserts, dessert recipes, desserts and more
+ 
+
+    cui_500_familles-desserts [Les grandes familles de desserts]
+
+    cui_501_desserts-simples [Les desserts simples du quotidien]
+
+    cui_502_desserts-fruits [Les desserts à base de fruits]
+
+    cui_503_fruits-poeles [Les fruits poêlés et caramélisés]
+
+    cui_504_fruits-poches [Les fruits pochés et au sirop]
+
+    cui_505_cremes-desserts [Les crèmes desserts : vanille, chocolat et caramel]
+
+    cui_506_creme-brulee [La crème brûlée]
+
+    cui_507_creme-caramel [La crème caramel et les flans]
+
+    cui_508_riz-lait [Le riz au lait]
+
+    cui_509_semoule-lait [Le gâteau de semoule et les desserts céréaliers]
+
+    cui_510_tiramisu [Le tiramisu]
+
+    cui_511_panna-cotta [La panna cotta]
+
+    cui_512_mousse-chocolat [La mousse au chocolat]
+
+    cui_513_desserts-verrines [Les desserts en verrines]
+
+    cui_514_crepes-desserts [Les crêpes sucrées et leurs garnitures]
+
+    cui_515_gaufres-desserts [Les gaufres sucrées]
+
+    cui_516_beignets [Les beignets sucrés]
+
+    cui_517_chocolat-fondamentaux [Les fondamentaux du travail du chocolat]
+
+    cui_518_temp erage [Le tempérage du chocolat]
+
+    cui_519_moulage-chocolat [Le moulage et l'enrobage du chocolat]
+
+    cui_520_truffes [Les truffes et bonbons au chocolat]
+
+    cui_521_decors-chocolat [Les décors et copeaux de chocolat]
+
+    cui_522_glaces [Les principes de fabrication des glaces]
+
+    cui_523_sorbets [Les sorbets aux fruits]
+
+    cui_524_glaces-cremes [Les glaces à base de crème anglaise]
+
+    cui_525_parfaits-glaces [Les parfaits glacés et desserts glacés]
+
+    cui_526_montage-desserts [Le montage et la composition des desserts]
+
+    cui_527_dressage-sucre [Le dressage des desserts à l'assiette]
+
+    cui_528_decoration-patisserie [Les techniques de décoration en pâtisserie]
+
+    cui_529_equilibre-dessert [Équilibrer les textures, températures et saveurs d'un dessert]
+
+    cui_530_conservation-desserts [La conservation et le stockage des desserts]
+
+    Module 6 – Hygiène, sécurité alimentaire, organisation et gestion de cuisine
+Thème 1 : Hygiène personnelle et hygiène des locaux
+The 5 Most Common Food Safety Mistakes Restaurants Make (and How to Avoid Them) - Afya Food Safety & Sanitation
+ 
+How To Sustain The Highest Levels Of Hygiene In Your Restaurant Kitchen - Commercial Kitchen Cleaning London | Restaurant Fryers and Ovens Deep Cleaned
+ 
+G & F Products Unisex Disposable Hair Nets, 13040-100, White, Pack of 100, Spun-Bonded Polypropylene - Walmart.com
+ 
+IdealHouse Commercial Stainless Steel Hand Wash Sink with Side Splash Guards Small Wall Mount or Drop In Hand Washing Basin 360 degree Swivel Faucet and Drain Kit for Restaurant Kitchen Bar Garage in the Kitchen Sinks department at Lowes.com
+ 
+Чек-лист Леонова Кухня: контроль чистоты и гигиены | Free Template
+ 
+Shop Latest Disposable Beard Nets Online | WorkGlovesDepot
+ 
+Lave-mains en restauration : obligations et normes CHR
+ 
+Чек-лист закрытия кухни ресторана и кафе, контроль чистоты | Free Template
+ 
+Limpieza Final del Día: Checklist para Restaurantes | Free Template
+ 
+Viral Hepatitis | ACDC | LACDPH
+ 
+
+    cui_531_introduction-hygiene [Introduction à l'hygiène alimentaire]
+
+    cui_532_hygiene-personnelle [Les règles d'hygiène personnelle en cuisine]
+
+    cui_533_lavage-mains [Le lavage et la désinfection des mains]
+
+    cui_534_tenue-cuisine [La tenue professionnelle : veste, pantalon, tablier et chaussures]
+
+    cui_535_cheveux-bijoux [Gestion des cheveux, bijoux et accessoires]
+
+    cui_536_etat-sante [État de santé du cuisinier et prévention des contaminations]
+
+    cui_537_hygiene-locaux [Les règles d'hygiène des locaux alimentaires]
+
+    cui_538_nettoyage [Les techniques de nettoyage des surfaces et équipements]
+
+    cui_539_desinfection [La désinfection des surfaces et du matériel]
+
+    cui_540_plan-nettoyage [Élaborer un plan de nettoyage et de désinfection]
+
+    cui_541_produits-entretien [Les produits d'entretien et leurs utilisations]
+
+    cui_542_stockage-produits [Le stockage sécurisé des produits d'entretien]
+
+    cui_543_lavage-ustensiles [Le lavage et la désinfection des ustensiles]
+
+    cui_544_hygiene-plonge [L'organisation de la plonge et du lavage]
+
+    cui_545_nuisibles [La prévention des nuisibles : insectes et rongeurs]
+
+    cui_546_dechets [La gestion des déchets alimentaires et non alimentaires]
+
+    cui_547_contamination-croisee [Comprendre et prévenir les contaminations croisées]
+
+Thème 2 : Sécurité alimentaire, conservation et chaîne du froid
+Commercial Food Storage: Temperatures, Containers & Rules | Australia – Admerch
+ 
+Hazard Analysis 101: How to Identify Food Safety Risks in Your Kitchen | Forkto | Forkto
+ 
+Démonstrations
+ 
+Freezer Reach-In Guide | Commercial Reach-In Freezers for Restaurants
+ 
+Walk-in cooler shelving: Ultimate Guide 2026
+ 
+Digital Probe Thermometer - USB Rechargeable
+ 
+ 
+Commercial Chest Freezers Guide: Sizes, Features, Efficiency & Tips
+ 
+Stainless steel gastronorm vacuum container - Lava
+ 
+Chladicí skříň plné dveře nerez TEFCOLD UR 600 X1 - 570L, úspora 57% energie | HorákGastro
+ 
+Thermamite HACCP Process Thermometer Blauw | Digitale
+       – Thermapen
+ 
+Orved Vacuum Sealer Technology: A Smart Solution to Reduce Food Waste in Commercial Kitchens | Mastrada, Leading Supplier Kitchen & Laundry Equipment
+ 
+실패 없는 냉동고 구매 가이드: 용량별 가격과 브랜드 전격 비교 - 대한민국 냉장쇼케이스 점유율 1위 브랜드 한성쇼케이스 블로그
+ 
+Zwilling Fresh and Save 16-piece Vacuum Seal Food Storage Set | Costco
+ 
+
+    cui_548_securite-alimentaire [Introduction à la sécurité alimentaire]
+
+    cui_549_microorganismes [Les bactéries, virus, moisissures et parasites alimentaires]
+
+    cui_550_multiplication-bacteries [Les conditions de développement des microorganismes]
+
+    cui_551_danger-alimentaire [Les dangers biologiques, chimiques et physiques]
+
+    cui_552_intoxications [Les intoxications et infections alimentaires]
+
+    cui_553_allergenes [Les allergènes alimentaires et les risques associés]
+
+    cui_554_14-allergenes [Les 14 catégories d'allergènes à déclaration obligatoire dans l'Union européenne]
+
+    cui_555_temperature-danger [La maîtrise des températures et des zones de danger]
+
+    cui_556_chaine-froid [La chaîne du froid : principes et importance]
+
+    cui_557_chaine-chaud [La conservation et le maintien en température des plats chauds]
+
+    cui_558_refrigeration [Le fonctionnement et l'utilisation des réfrigérateurs]
+
+    cui_559_congelation [La congélation et la surgélation]
+
+    cui_560_decongelation [Les méthodes sûres de décongélation]
+
+    cui_561_refroidissement-rapide [Le refroidissement rapide des préparations]
+
+    cui_562_remise-temperature [La remise en température des préparations]
+
+    cui_563_dlc-ddm [Comprendre les dates limites de consommation (DLC) et de durabilité minimale (DDM)]
+
+    cui_564_conservation-cru [La conservation des aliments crus]
+
+    cui_565_conservation-cuit [La conservation des aliments cuits]
+
+    cui_566_conditionnement [Le conditionnement et l'emballage des aliments]
+
+    cui_567_sous-vide-conservation [La conservation sous vide et ses limites]
+
+    cui_568_tracabilite [La traçabilité des aliments et des lots]
+
+    cui_569_haccp [Introduction à la méthode HACCP]
+
+    cui_570_plan-maitrise [Le plan de maîtrise sanitaire (PMS)]
+
+    cui_571_controles-temperatures [Les relevés et contrôles des températures]
+
+Thème 3 : Organisation du travail et gestion du temps en cuisine
+Kit de Tareas Recurrentes: Restaurante Casual — Checklists Operativos | ChefBusiness
+ 
+The brutal math behind restaurant churn
+ 
+Pittsburgh chef Nik Forsberg on Fet-Fisk's secret sauce: time | 90.5 WESA
+ 
+How Ingredient Grouping Improves Kitchen Workflow
+– Giraffy Co.
+ 
+Menu Engineering in Hospitality · Controliza
+ 
+Digital Menus, QR Codes, and Off-Premise Menu Strategy — NineGuides
+ 
+Line Check Middle Template for Restaurant Kitchens | Free Template
+ 
+Fast Casual Recipe Costing · Controliza
+ 
+Kitchen Start of Shift Report Template and Checklist | Free Template
+ 
+Grupo de cotización hostelería: Actualización 2025
+ 
+Restaurant grand opening marketing plan: a 90-day roadmap to success
+ 
+22 Best Restaurants in Seattle | Food Network
+ 
+
+    cui_572_organisation-cuisine [Introduction à l'organisation du travail en cuisine]
+
+    cui_573_mise-en-place [La mise en place et la préparation avant le service]
+
+    cui_574_planification [Planifier les préparations et les tâches]
+
+    cui_575_ordre-travail [Organiser les tâches selon leur priorité]
+
+    cui_576_gestion-temps [La gestion du temps et des temps de cuisson]
+
+    cui_577_anticipation [Anticiper les besoins du service]
+
+    cui_578_poste-travail [Organiser efficacement son poste de travail]
+
+    cui_579_marche-en-avant [Le principe de la marche en avant]
+
+    cui_580_flux-cuisine [Les flux de circulation des aliments, du personnel et des déchets]
+
+    cui_581_fiche-technique [Lire et utiliser une fiche technique de préparation]
+
+    cui_582_fiche-production [Créer une fiche de production]
+
+    cui_583_quantites [Calculer les quantités nécessaires selon le nombre de personnes]
+
+    cui_584_multiplication-recettes [Adapter une recette de 2, 4, 10 ou 50 personnes]
+
+    cui_585_preparations-anticipation [Identifier les préparations réalisables à l'avance]
+
+    cui_586_gestion-imprevus [Gérer les retards, oublis et imprévus]
+
+    cui_587_nettoyage-progressif [Maintenir son poste propre pendant la production]
+
+    cui_588_rangement-fin-service [Organiser le rangement et le nettoyage après le service]
+
+    cui_589_productivite [Améliorer son efficacité sans sacrifier la qualité]
+
+Thème 4 : Gestion des stocks, achats et approvisionnement
+Mastering Ingredient Identification and Selection for Better Cooking - Chefts
+ 
+Test Kitchen Highlight: Building Smarter Storage with Cambro Shelving
+ – Superior Equipment & Supply
+ 
+Préparez le service de manière efficace
+ 
+Dans les coulisses de Rungis ce vendredi soir sur TMC. - LeBlogTVNews
+ 
+Walk-in cooler shelving: Ultimate Guide 2026
+ 
+5 ways a messy back office may be stunting your restaurant's growth
+ 
+We Went Shopping With a Riverside Luxury Cruises Chef — Here's What It Was Like | TravelAge West
+ 
+Complete Food Storage SOP: Complete Training Guide with SOP & Professional Standards
+ 
+How to Label Food in a Commercial Kitchen & Restaurant | HPRT
+ 
+CAAB - Storie
+ 
+Restaurant stock management: complete guide 2026 (FIFO, stocktake, food waste) · Onrush | Onrush
+ 
+¡Vámonos de mercado!  - Diario Libre
+ 
+Temperature Sensors
+ 
+Cómo organizar el inventario de alimentos de tu restaurante
+ 
+
+    cui_590_gestion-stocks [Introduction à la gestion des stocks alimentaires]
+
+    cui_591_inventaire [Réaliser un inventaire des produits]
+
+    cui_592_stock-minimum [Définir les stocks minimums et les stocks de sécurité]
+
+    cui_593_rotation-stocks [La rotation des stocks selon les principes FIFO et FEFO]
+
+    cui_594_reception-marchandises [La réception des marchandises]
+
+    cui_595_controle-livraison [Contrôler la qualité et la conformité d'une livraison]
+
+    cui_596_fournisseurs [Choisir et gérer les fournisseurs]
+
+    cui_597_commandes [Préparer et passer une commande alimentaire]
+
+    cui_598_achats-saison [Acheter des produits frais et de saison]
+
+    cui_599_qualite-produits [Évaluer la qualité des matières premières]
+
+    cui_600_traçabilite-stock [Assurer la traçabilité des produits en stock]
+
+    cui_601_conditionnement-stock [Organiser le conditionnement et le rangement des stocks]
+
+    cui_602_conservation-stock [Adapter les conditions de stockage à chaque famille d'aliments]
+
+    cui_603_gestion-pertes [Identifier et limiter les pertes alimentaires]
+
+    cui_604_gaspillage [Réduire le gaspillage alimentaire]
+
+    cui_605_reemploi [Valoriser les restes et les excédents dans le respect des règles sanitaires]
+
+    cui_606_gestion-produits [Gérer les produits ouverts, entamés et préparés]
+
+    cui_607_cout-achat [Calculer le coût d'achat des ingrédients]
+
+Thème 5 : Gestion d'une cuisine et fonctionnement professionnel
+Kitchen Workflow Systems: Prep Lists, Line Checks, and Service Flow That Actually Work | LineCheck | LineCheck
+ 
+Restaurant Operations Improvement | Chef Batuhan Özkök
+ 
+Menu Engineering in Hospitality · Controliza
+ 
+Écran cuisine (KDS), shopcaisse
+ 
+Advanced Basic Kitchen Operations: Complete Training Guide with SOP & Professional Standards - Hospitality Career Profile
+ 
+Chef Jobs in Cardiff & South Wales | Constellation
+ 
+Mise en place na cozinha: o segredo para uma operação eficiente
+ 
+Ego jobs at M&B: Bring your passion for hospitality to life in our Mediterranean-inspired restaurant
+ 
+Best restaurant management software for multi-location operators
+ 
+SALT + MARROW KITCHEN, North Augusta - 2026 Reviews & Info
+ 
+올 스테인리스 김밥냉장고가 정답일까? 사양별 장단점 전격 비교 - 대한민국 냉장쇼케이스 점유율 1위 브랜드 한성쇼케이스 블로그
+ 
+Beste kassesystemer for restaurant i 2026: Slik sikrer du marginene
+ 
+The Staff Canteen Australia - What 30 Percent Labour Cost Actually Means in 2026
+ 
+Søndervig | Visitvesterhavet
+ 
+O Valor de Cada Profissional na Cozinha: Organização, Comunicação e Excelência
+ 
+
+    cui_608_types-cuisine [Les différents types de cuisines : familiale, collective, commerciale et gastronomique]
+
+    cui_609_organisation-professionnelle [L'organisation générale d'une cuisine professionnelle]
+
+    cui_610_brigade [Le fonctionnement de la brigade de cuisine]
+
+    cui_611_postes-cuisine [Les différents postes : garde-manger, entremétier, saucier, rôtisseur et pâtissier]
+
+    cui_612_roles-equipe [Les rôles et responsabilités des membres de l'équipe]
+
+    cui_613_hierarchie [La hiérarchie et la communication en cuisine]
+
+    cui_614_fonctionnement-service [Le fonctionnement d'un service de restauration]
+
+    cui_615_preparation-service [La préparation de la cuisine avant l'arrivée des commandes]
+
+    cui_616_gestion-commandes [La réception et la gestion des commandes]
+
+    cui_617_bons-commandes [La lecture et l'organisation des bons de commande]
+
+    cui_618_priorisation [La priorisation des préparations pendant le service]
+
+    cui_619_coordination [La coordination entre les différents postes]
+
+    cui_620_controle-qualite [Le contrôle de la qualité avant l'envoi d'un plat]
+
+    cui_621_standardisation [Standardiser les recettes et les portions]
+
+    cui_622_fiches-techniques [Créer et utiliser des fiches techniques professionnelles]
+
+    cui_623_gestion-couts [Comprendre les coûts de fonctionnement d'une cuisine]
+
+    cui_624_cout-revient [Calculer le coût de revient d'un plat]
+
+    cui_625_marge [Comprendre la marge brute et le taux de marge]
+
+    cui_626_prix-vente [Déterminer le prix de vente d'un plat]
+
+    cui_627_rentabilite [Comprendre la rentabilité d'une carte]
+
+    cui_628_communication-equipe [Communiquer efficacement pendant le service]
+
+    cui_629_gestion-conflits [Gérer les tensions et les imprévus en cuisine]
+
+    cui_630_bilan-service [Faire le bilan et analyser un service]
+
+Module 7 – Le dressage, la présentation des plats et les techniques de service
+Thème 1 : Les fondamentaux du dressage et de la présentation
+Bistro Nijeholt – Beetsterzwaag - a MICHELIN Guide Restaurant
+ 
+TERROIR – Küche mit Herkunft - Romantikhotel Jagdhaus Eiden
+ 
+Kempinski Gourmet Tour | Kempinski Hotel Grand Arena Bansko
+ 
+The Atlantic Hotel, Luxury Hotel in Jersey, Channel Islands | SLH
+ 
+HARRY CIPRIANI, New York City - Central Park - Restaurant Reviews, Photos & Phone Number - Tripadvisor
+ 
+Restaurant Zout & Citroen — Gault&Millau Nederland
+ 
+FAGN – Trondheim - a MICHELIN Guide Restaurant
+ 
+Gallery | Gingerman Restaurant
+ 
+Ristorante Il Narciso - Marina di Carrara
+ 
+The Best Vegan Restaurants in NYC
+ 
+アニヴェルセル 大阪で結婚式 | マイナビウエディング
+ 
+Chef - Villa Cordevigo
+ 
+Traube in Efringen-Kirchen – speisekarte.de
+ 
+フードパブリシスト高橋綾子が感動！ モチモチ食感の手もみ麺がおいしい塩そば | 食べログマガジン
+ 
+メニュー | レストラン シンフォニー
+ 
+RESTAURACJA OBFITOŚĆ, Poznan - Restaurant Reviews, Photos & Phone Number - Tripadvisor
+ 
+Peter Brunel Ristorante Gourmet – Arco - a MICHELIN Guide Restaurant
+ 
+【ベーシックプラン】地上50ｍで味わう美しき那須のフランス料理≪スタンダードコース≫☆ ホテルエピナール那須 - 宿泊予約は[じゃらん]
+ 
+
+    cui_631_introduction-dressage [Introduction au dressage culinaire]
+
+    cui_632_regles-presentation [Les règles fondamentales de présentation d'un plat]
+
+    cui_633_composition-assiette [La composition et l'équilibre visuel d'une assiette]
+
+    cui_634_points-focaux [Les points focaux et la hiérarchie visuelle]
+
+    cui_635_volumes [La gestion des volumes et des hauteurs]
+
+    cui_636_proportions [Les proportions entre les différents éléments d'un plat]
+
+    cui_637_couleurs [Les associations de couleurs dans l'assiette]
+
+    cui_638_contrastes-visuels [Les contrastes visuels et les harmonies]
+
+    cui_639_textures-visuelles [La présentation des différentes textures]
+
+    cui_640_symetrie-asymetrie [La symétrie et l'asymétrie dans le dressage]
+
+    cui_641_regle-impair [L'utilisation des nombres impairs dans la composition]
+
+    cui_642_espace-negatif [La gestion des espaces vides dans l'assiette]
+
+    cui_643_centre-assiette [Le dressage centré et décentré]
+
+    cui_644_presentation-moderne [Les tendances du dressage contemporain]
+
+    cui_645_presentation-classique [Les règles du dressage classique]
+
+    cui_646_presentation-gastronomique [Les codes du dressage gastronomique]
+
+    cui_647_erreurs-dressage [Les erreurs courantes de présentation]
+
+    cui_648_coherence-visuelle [Créer une cohérence visuelle entre les ingrédients]
+
+Thème 2 : Les techniques et outils de dressage
+BILLIONAIRE Magazine | BLLNR | Is This The World’s Most Expensive Dinner?
+ 
+Squeeze Sauce Bottle 8oz Clear | Cooksmill
+ 
+Chef is serving risotto
+ 
+Le Cordon Bleu Brasil - Cordontec
+ 
+How to make... Hakkasan's famous crispy duck salad  | The National
+ 
+Squeeze Sauce Bottle 32oz Clear | Cooksmill
+ 
+La Table du Marensin – Uza - a MICHELIN Guide Restaurant
+ 
+Karriere | Rauschenberger | Chef de Partie für die Patisserie (m/w/d) Eventcatering | Motorworld Inn München
+ 
+Chef plating gourmet dish in a professional kitchen
+ 
+What is a Michelin star? | Fine Dining Lovers
+ 
+Professional Chef at Work Preparing Desserts.
+ 
+Chef is serving dish with metal ring, toned
+ 
+
+    cui_649_outils-dressage [Présentation des outils de dressage]
+
+    cui_650_assiettes [Les différentes formes et tailles d'assiettes]
+
+    cui_651_pinces [L'utilisation des pinces de dressage]
+
+    cui_652_cuilleres [Les cuillères et techniques de dressage]
+
+    cui_653_biberons [L'utilisation des pipettes et bouteilles à sauce]
+
+    cui_654_poches-douilles [Les poches à douille et leurs utilisations]
+
+    cui_655_emporte-pieces [Les cercles et emporte-pièces de dressage]
+
+    cui_656_pinceaux [L'utilisation des pinceaux alimentaires]
+
+    cui_657_spatules [Les spatules et palettes de présentation]
+
+    cui_658_sauces-traits [Réaliser des traits et lignes de sauce]
+
+    cui_659_points-sauce [Réaliser des points et gouttes de sauce]
+
+    cui_660_coulis [Créer des coulis et des traces décoratives]
+
+    cui_661_quinelles [Former des quenelles à la cuillère]
+
+    cui_662_emulsions [Dresser des mousses et émulsions]
+
+    cui_663_superpositions [Superposer les ingrédients et créer du relief]
+
+    cui_664_empilement [Créer des empilements harmonieux]
+
+    cui_665_decorations [Les décorations comestibles]
+
+    cui_666_finitions [Les finitions : herbes, zestes, graines et poudres]
+
+    cui_667_fleurs-comestibles [L'utilisation des fleurs comestibles]
+
+    cui_668_micro-pousses [L'utilisation des micro-pousses et jeunes pousses]
+
+    cui_669_nettoyage-assiette [Le nettoyage et la finition des bords d'assiette]
+
+Thème 3 : Le dressage selon les familles de plats
+フランス料理 盛り付け 画像 895629
+ 
+The Dining Room | Luxury Restaurant in Grasmere
+ 
+Los seis restaurantes de Bilbao compiten por ser los mejores del Estado
+ 
+Restaurante San Fernando, Hotel Alfonso XIII, a Luxury Collection Hotel, Sevilla - More Cravings by Marriott Bonvoy™
+ 
+13 restaurants with terraces in Angers | Destination Angers
+ 
+Maison Chabran - La Grande Table – Pont-de-l'Isère - a MICHELIN Guide Restaurant
+ 
+mindtrip
+ 
+PRÉSENCE, Schoten - Restaurant Reviews, Photos & Phone Number - Tripadvisor
+ 
+Andermatt MICHELIN Restaurants - The MICHELIN Guide Switzerland
+ 
+MARINE TOWER WEDDING　(マリンタワーウエディング) | 宴会・パーティーの予約問い合わせ
+ 
+センチュリーコート丸の内
+ 
+Porcellane Saturnia professionali per ristoranti | Made in Italy
+ 
+Vitalia Seehotel | Golf i Nordtyskland | NordicGolfers.com
+ 
+Constellation Culinary Group | New York Caterer | 257 photos | PartySlate
+ 
+The Ingham Swan – Ingham - a MICHELIN Guide Restaurant
+ 
+The Elephant, Devon - Restaurant Review, Menu, Opening Times
+ 
+RESTAURANT LESSING'S, Neu-Ulm - Menu, Prices & Restaurant Reviews - Tripadvisor
+ 
+
+    cui_670_dressage-entrees [Les principes de dressage des entrées]
+
+    cui_671_entrees-froides [Le dressage des entrées froides]
+
+    cui_672_entrees-chaudes [Le dressage des entrées chaudes]
+
+    cui_673_salades [La présentation des salades composées]
+
+    cui_674_soupes [La présentation des soupes, veloutés et consommés]
+
+    cui_675_viandes [Le dressage des plats à base de viande]
+
+    cui_676_decoupe-viandes [La découpe et la présentation des viandes]
+
+    cui_677_volailles [Le dressage des volailles]
+
+    cui_678_poissons [La présentation des poissons]
+
+    cui_679_decoupe-poissons [La découpe et le service des poissons]
+
+    cui_680_fruits-mer [La présentation des fruits de mer et crustacés]
+
+    cui_681_legumes [Le dressage des légumes et accompagnements]
+
+    cui_682_feculents [La présentation du riz, des pâtes et des féculents]
+
+    cui_683_sauces-plats [L'intégration des sauces dans le dressage]
+
+    cui_684_plats-complets [La composition d'une assiette complète et équilibrée]
+
+    cui_685_plats-traditionnels [La présentation des plats traditionnels]
+
+    cui_686_plats-gastronomiques [Le dressage des plats gastronomiques]
+
+    cui_687_plats-vegetariens [La présentation des plats végétariens]
+
+    cui_688_plats-vegan [La présentation des plats végétaliens]
+
+    cui_689_dressage-fromages [La présentation des fromages]
+
+    cui_690_dressage-desserts [Le dressage des desserts à l'assiette]
+
+    cui_691_dressage-patisseries [La présentation des pâtisseries individuelles]
+
+    cui_692_dressage-buffets [La présentation des plats sur buffet]

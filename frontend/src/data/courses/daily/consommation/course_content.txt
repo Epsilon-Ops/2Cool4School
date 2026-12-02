@@ -1,0 +1,587 @@
+Module 1 – Les fondamentaux de la consommation et de la vie quotidienne
+
+Objectif du module : Découvrir les principes fondamentaux de la consommation, comprendre le fonctionnement de la vie quotidienne et apprendre à gérer ses besoins, ses achats et ses ressources. Acquérir les premières connaissances indispensables pour devenir un consommateur autonome, responsable et organisé.
+Thème 1 : Introduction à la consommation et à la vie quotidienne
+
+    cvq_001_introduction [Introduction à la consommation : comprendre notre société de consommation]
+
+    cvq_002_evolution [Histoire de la consommation et évolution des modes de vie]
+
+    cvq_003_besoins [Comprendre les besoins fondamentaux et les besoins secondaires]
+
+    cvq_004_habitudes [Les habitudes de consommation et leur influence sur notre quotidien]
+
+    cvq_005_autonomie [Développer son autonomie dans la gestion de la vie quotidienne]
+
+Thème 2 : Comprendre l'argent et les notions financières de base
+
+    cvq_006_monnaie [Comprendre la monnaie, son rôle et son fonctionnement]
+
+    cvq_007_revenus [Découvrir les différentes sources de revenus : salaire, aides et allocations]
+
+    cvq_008_depenses [Comprendre les dépenses quotidiennes et leur répartition]
+
+    cvq_009_prix [Apprendre à lire, comprendre et comparer les prix]
+
+    cvq_010_pouvoir_achat [Comprendre le pouvoir d'achat et l'évolution du coût de la vie]
+
+Thème 3 : Les achats et les habitudes de consommation
+
+    cvq_011_types_achats [Les différents types d'achats : alimentaires, vestimentaires, domestiques et personnels]
+
+    cvq_012_commerces [Découvrir les différents lieux d'achat : commerces, supermarchés, marchés et magasins spécialisés]
+
+    cvq_013_modes_achat [Comprendre les différents modes d'achat : magasin, internet, livraison et retrait]
+
+    cvq_014_acte_achat [Les étapes d'un achat : besoin, recherche, comparaison, décision et paiement]
+
+    cvq_015_achat_reflechi [Apprendre à distinguer un achat nécessaire d'un achat impulsif]
+
+Thème 4 : L'organisation de la vie quotidienne
+
+    cvq_016_organisation [Les fondamentaux de l'organisation personnelle et domestique]
+
+    cvq_017_gestion_temps [Apprendre à gérer son temps et organiser ses journées]
+
+    cvq_018_taches_quotidiennes [Organiser les tâches quotidiennes : courses, ménage, repas et démarches]
+
+    cvq_019_planning [Créer et utiliser un planning hebdomadaire]
+
+    cvq_020_priorites [Définir ses priorités et gérer les imprévus du quotidien]
+
+Thème 5 : Le consommateur et son environnement
+
+    cvq_021_consommateur [Comprendre les droits et les responsabilités du consommateur]
+
+    cvq_022_influence [Comprendre l'influence de la publicité et du marketing sur nos achats]
+
+    cvq_023_labels [Découvrir les labels, les certifications et les informations présentes sur les produits]
+
+    cvq_024_consommation_responsable [Introduction à la consommation responsable et durable]
+
+    cvq_025_esprit_critique [Développer son esprit critique face aux offres commerciales et aux pratiques de consommation]
+
+Module 2 – Les courses alimentaires et la gestion des achats
+
+Objectif du module : Apprendre à organiser ses courses, comprendre les produits alimentaires, comparer les prix et faire des achats intelligents. Savoir préparer une liste de courses, choisir les bons produits, gérer ses dépenses alimentaires et éviter le gaspillage.
+Thème 1 : Comprendre les courses alimentaires
+
+    cvq_026_types_commerces [Découvrir les différents commerces alimentaires : supermarchés, hypermarchés, épiceries, marchés et magasins spécialisés]
+
+    cvq_027_rayons_alimentaires [Comprendre l'organisation des rayons dans un magasin alimentaire]
+
+    cvq_028_familles_aliments [Découvrir les grandes familles de produits alimentaires]
+
+    cvq_029_produits_frais [Comprendre les produits frais, surgelés, secs et en conserve]
+
+    cvq_030_saisonnalite [Découvrir les produits de saison et leur disponibilité]
+
+Thème 2 : Préparer et organiser ses courses
+
+    cvq_031_liste_courses [Apprendre à établir une liste de courses efficace]
+
+    cvq_032_planification_repas [Planifier ses repas avant de faire les courses]
+
+    cvq_033_quantites [Déterminer les quantités nécessaires selon le nombre de personnes]
+
+    cvq_034_frequence_courses [Organiser la fréquence des courses : quotidiennes, hebdomadaires et mensuelles]
+
+    cvq_035_budget_courses [Définir un budget et respecter ses limites pendant les achats]
+
+Thème 3 : Choisir et comparer les produits
+
+    cvq_036_comparer_prix [Comparer les prix et comprendre les différences entre les produits]
+
+    cvq_037_prix_kilo [Comprendre le prix au kilo, au litre et le prix à l'unité]
+
+    cvq_038_marques [Comprendre les différences entre marques nationales, marques distributeurs et premiers prix]
+
+    cvq_039_composition [Lire et comprendre la composition des produits alimentaires]
+
+    cvq_040_labels_alimentaires [Reconnaître les labels, certifications et origines des produits alimentaires]
+
+Thème 4 : Les dates, la conservation et la sécurité alimentaire
+
+    cvq_041_dates_peremption [Comprendre les dates limites de consommation (DLC) et les dates de durabilité minimale (DDM)]
+
+    cvq_042_conservation [Apprendre les principes de conservation des aliments]
+
+    cvq_043_chaine_froid [Comprendre la chaîne du froid et le transport des produits réfrigérés et surgelés]
+
+    cvq_044_hygiene_courses [Adopter les bonnes pratiques d'hygiène pendant les courses et au retour à la maison]
+
+    cvq_045_gaspillage [Éviter le gaspillage alimentaire et mieux gérer les produits achetés]
+
+Thème 5 : Les stratégies d'achat et la consommation intelligente
+
+    cvq_046_promotions [Comprendre les promotions, réductions et offres commerciales]
+
+    cvq_047_achats_impulsifs [Éviter les achats impulsifs et les pièges marketing en magasin]
+
+    cvq_048_formats_economiques [Comparer les formats familiaux, lots et achats en vrac]
+
+    cvq_049_programmes_fidelite [Comprendre les cartes de fidélité, cagnottes et programmes de récompenses]
+
+    cvq_050_optimisation_courses [Développer des stratégies pour faire des courses économiques, efficaces et responsables]
+
+Module 3 – L'alimentation, la nutrition et l'équilibre alimentaire
+
+Objectif du module : Comprendre les principes fondamentaux de l'alimentation et de la nutrition, apprendre à composer des repas équilibrés et découvrir les besoins nutritionnels du corps humain. Savoir choisir les bons aliments, organiser son alimentation au quotidien et adopter de bonnes habitudes alimentaires.
+Thème 1 : Comprendre les bases de l'alimentation et de la nutrition
+
+    cvq_051_introduction_nutrition [Introduction à la nutrition : comprendre le rôle de l'alimentation sur le corps humain]
+
+    cvq_052_familles_aliments [Les grandes familles d'aliments et leurs caractéristiques]
+
+    cvq_053_nutriments [Comprendre les nutriments : protéines, glucides, lipides, vitamines et minéraux]
+
+    cvq_054_besoins_energetiques [Les besoins énergétiques du corps humain et les dépenses quotidiennes]
+
+    cvq_055_hydratation [L'importance de l'eau et les besoins en hydratation]
+
+Thème 2 : Composer une alimentation équilibrée
+
+    cvq_056_equilibre_alimentaire [Les principes fondamentaux d'une alimentation équilibrée]
+
+    cvq_057_portions [Comprendre les portions alimentaires et adapter les quantités]
+
+    cvq_058_repartition_repas [Organiser les repas de la journée : petit-déjeuner, déjeuner, dîner et collations]
+
+    cvq_059_fruits_legumes [La place des fruits et légumes dans l'alimentation quotidienne]
+
+    cvq_060_diversite_alimentaire [La diversité alimentaire et l'importance de varier les aliments]
+
+Thème 3 : Les aliments et leurs propriétés nutritionnelles
+
+    cvq_061_proteines [Les protéines animales et végétales : rôles et sources alimentaires]
+
+    cvq_062_glucides [Les glucides : sucres, féculents et sources d'énergie]
+
+    cvq_063_lipides [Les matières grasses : comprendre les différents types de lipides]
+
+    cvq_064_vitamines_mineraux [Les vitamines et les minéraux essentiels au fonctionnement du corps]
+
+    cvq_065_fibres [Les fibres alimentaires et leur rôle dans la digestion]
+
+Thème 4 : Les habitudes alimentaires et les modes d'alimentation
+
+    cvq_066_habitudes_alimentaires [Comprendre les habitudes alimentaires et leur influence sur la santé]
+
+    cvq_067_alimentation_saisonniere [Adapter son alimentation aux saisons et aux produits disponibles]
+
+    cvq_068_regimes_alimentaires [Découvrir les différents modes alimentaires : végétarien, végétalien et flexitarien]
+
+    cvq_069_alimentation_transformee [Comprendre les aliments bruts, transformés et ultra-transformés]
+
+    cvq_070_comportement_alimentaire [Comprendre la faim, la satiété et les comportements alimentaires]
+
+Thème 5 : La santé, l'hygiène et la prévention alimentaire
+
+    cvq_071_hygiene_alimentaire [Les règles fondamentales d'hygiène alimentaire à la maison]
+
+    cvq_072_securite_alimentaire [Prévenir les contaminations et les intoxications alimentaires]
+
+    cvq_073_conservation_aliments [Les bonnes pratiques de conservation et de préparation des aliments]
+
+    cvq_074_sel_sucre_graisses [Comprendre les effets d'une consommation excessive de sel, de sucre et de matières grasses]
+
+    cvq_075_alimentation_sante [Adopter durablement de bonnes habitudes alimentaires pour préserver sa santé]
+
+Module 4 – La cuisine quotidienne et la préparation des repas
+
+Objectif du module : Apprendre à cuisiner au quotidien, maîtriser les techniques culinaires de base et savoir préparer des repas simples, variés et équilibrés. Développer son autonomie en cuisine, comprendre les modes de cuisson, utiliser correctement les ustensiles et organiser efficacement la préparation des repas à la maison.
+Thème 1 : Découvrir l'univers de la cuisine quotidienne
+
+    cvq_076_introduction_cuisine [Introduction à la cuisine familiale et à la préparation des repas]
+
+    cvq_077_equipement_cuisine [Découvrir les équipements, ustensiles et appareils indispensables en cuisine]
+
+    cvq_078_organisation_cuisine [Organiser son espace de travail et préparer son matériel avant de cuisiner]
+
+    cvq_079_ingredients [Reconnaître, choisir et préparer les ingrédients de base]
+
+    cvq_080_vocabulaire_culinaire [Comprendre le vocabulaire culinaire et les termes utilisés dans les recettes]
+
+Thème 2 : Les techniques fondamentales de préparation
+
+    cvq_081_decoupe [Apprendre les techniques de découpe des fruits, légumes et autres aliments]
+
+    cvq_082_epluchage [Maîtriser les techniques d'épluchage, de lavage et de préparation des aliments]
+
+    cvq_083_assaisonnement [Utiliser correctement le sel, le poivre, les épices, les herbes et les aromates]
+
+    cvq_084_preparations_base [Réaliser les préparations de base : pâtes, sauces, marinades et mélanges]
+
+    cvq_085_dosages [Comprendre les mesures, les dosages et les conversions en cuisine]
+
+Thème 3 : Les modes de cuisson et les techniques culinaires
+
+    cvq_086_cuisson_eau [Maîtriser les cuissons à l'eau : bouillir, pocher et cuire à la vapeur]
+
+    cvq_087_cuisson_poele [Apprendre les cuissons à la poêle : saisir, faire revenir et sauter]
+
+    cvq_088_cuisson_four [Comprendre et maîtriser la cuisson au four]
+
+    cvq_089_cuisson_mijoter [Découvrir les cuissons lentes : mijoter, braiser et étuver]
+
+    cvq_090_cuisson_grill [Découvrir les cuissons au gril, au barbecue et à la plancha]
+
+Thème 4 : Préparer les repas du quotidien
+
+    cvq_091_entrees [Préparer des entrées simples : salades, crudités, soupes et potages]
+
+    cvq_092_plats_principaux [Réaliser des plats principaux simples et équilibrés]
+
+    cvq_093_accompagnements [Préparer des accompagnements : légumes, riz, pâtes, pommes de terre et légumineuses]
+
+    cvq_094_desserts [Découvrir la préparation des desserts et des goûters faits maison]
+
+    cvq_095_repas_complets [Composer et préparer un repas complet : entrée, plat et dessert]
+
+Thème 5 : L'organisation et l'autonomie en cuisine
+
+    cvq_096_lecture_recettes [Lire, comprendre et suivre une recette étape par étape]
+
+    cvq_097_gestion_temps_cuisine [Organiser son temps et synchroniser les différentes préparations]
+
+    cvq_098_batch_cooking [Découvrir le batch cooking et préparer plusieurs repas à l'avance]
+
+    cvq_099_conservation_plats [Conserver, refroidir et réchauffer correctement les plats préparés]
+
+    cvq_100_autonomie_cuisine [Développer son autonomie culinaire et apprendre à improviser avec les ingrédients disponibles]
+
+Module 5 – La gestion du budget personnel et des finances quotidiennes
+
+Objectif du module : Apprendre à gérer son argent, organiser ses revenus et ses dépenses, construire un budget réaliste et maîtriser ses finances au quotidien. Comprendre les mécanismes bancaires, anticiper les factures, éviter les difficultés financières et développer de bonnes habitudes de gestion de l'argent.
+Thème 1 : Comprendre et organiser son budget personnel
+
+    cvq_101_introduction_budget [Introduction à la gestion budgétaire : comprendre l'importance d'un budget personnel]
+
+    cvq_102_revenus [Identifier et organiser ses différentes sources de revenus]
+
+    cvq_103_depenses_fixes [Comprendre les dépenses fixes : loyer, assurances, abonnements et factures]
+
+    cvq_104_depenses_variables [Identifier les dépenses variables : alimentation, loisirs, transport et achats personnels]
+
+    cvq_105_budget_mensuel [Construire un budget mensuel et répartir ses ressources financières]
+
+Thème 2 : La gestion des dépenses et des paiements
+
+    cvq_106_moyens_paiement [Découvrir les différents moyens de paiement : espèces, carte bancaire, chèque et virement]
+
+    cvq_107_carte_bancaire [Comprendre le fonctionnement d'une carte bancaire]
+
+    cvq_108_prelevements_virements [Comprendre les prélèvements automatiques et les virements bancaires]
+
+    cvq_109_factures [Lire, comprendre et gérer ses factures du quotidien]
+
+    cvq_110_suivi_depenses [Suivre ses dépenses et tenir un journal de ses opérations financières]
+
+Thème 3 : La banque et les services financiers
+
+    cvq_111_compte_bancaire [Comprendre le fonctionnement d'un compte bancaire]
+
+    cvq_112_ouverture_compte [Découvrir les démarches pour ouvrir un compte bancaire]
+
+    cvq_113_releves_bancaires [Lire et comprendre un relevé de compte bancaire]
+
+    cvq_114_decouvert_bancaire [Comprendre le découvert bancaire, ses frais et ses conséquences]
+
+    cvq_115_epargne [Découvrir les bases de l'épargne et les principaux produits d'épargne]
+
+Thème 4 : Les économies et l'optimisation du budget
+
+    cvq_116_reduire_depenses [Identifier les dépenses inutiles et réduire ses charges quotidiennes]
+
+    cvq_117_comparer_offres [Comparer les offres commerciales, les tarifs et les contrats de services]
+
+    cvq_118_economies_quotidiennes [Développer des habitudes pour économiser au quotidien]
+
+    cvq_119_objectifs_epargne [Définir des objectifs d'épargne et organiser ses économies]
+
+    cvq_120_fonds_urgence [Constituer une réserve financière pour faire face aux imprévus]
+
+Thème 5 : Prévenir les difficultés financières et protéger son argent
+
+    cvq_121_endettement [Comprendre les crédits, les dettes et les engagements financiers]
+
+    cvq_122_surendettement [Comprendre le surendettement et identifier les premiers signes de difficulté]
+
+    cvq_123_arnaques_financieres [Reconnaître les arnaques financières, les faux paiements et les fraudes bancaires]
+
+    cvq_124_securite_bancaire [Protéger ses comptes, ses moyens de paiement et ses informations bancaires]
+
+    cvq_125_gestion_imprevus [Gérer les dépenses imprévues et retrouver un équilibre financier]
+
+Module 6 – Le logement, l'habitat et la gestion de la maison
+
+Objectif du module : Apprendre à gérer un logement de manière autonome, comprendre les démarches liées à la location ou à l'achat d'un bien immobilier et maîtriser les tâches essentielles de l'entretien domestique. Savoir organiser son espace de vie, gérer les charges du logement, utiliser correctement les équipements et maintenir un environnement propre, fonctionnel et sécurisé.
+Thème 1 : Comprendre le logement et les différents types d'habitat
+
+    cvq_126_types_logements [Découvrir les différents types de logements : appartement, maison, studio et habitat collectif]
+
+    cvq_127_choix_logement [Comprendre les critères pour choisir un logement adapté à ses besoins]
+
+    cvq_128_pieces_logement [Comprendre l'organisation et la fonction des différentes pièces d'un logement]
+
+    cvq_129_equipements_maison [Découvrir les équipements et installations indispensables dans une habitation]
+
+    cvq_130_confort_habitat [Comprendre les notions de confort, d'isolation, de luminosité et de ventilation]
+
+Thème 2 : La location et les démarches liées au logement
+
+    cvq_131_location [Comprendre le fonctionnement de la location immobilière]
+
+    cvq_132_recherche_logement [Rechercher un logement et constituer un dossier de location]
+
+    cvq_133_bail_location [Lire et comprendre un contrat de location et ses clauses principales]
+
+    cvq_134_etat_lieux [Comprendre l'état des lieux d'entrée et de sortie]
+
+    cvq_135_droits_obligations_locataire [Connaître les droits et obligations du locataire et du propriétaire]
+
+Thème 3 : L'entretien et le nettoyage du logement
+
+    cvq_136_menage [Organiser et réaliser les tâches ménagères quotidiennes et hebdomadaires]
+
+    cvq_137_produits_entretien [Découvrir les produits d'entretien et savoir les utiliser correctement]
+
+    cvq_138_nettoyage_pieces [Nettoyer et entretenir les différentes pièces : cuisine, salle de bain, chambres et séjour]
+
+    cvq_139_linge [Laver, sécher, repasser et entretenir son linge]
+
+    cvq_140_rangement [Organiser les rangements et maintenir un logement propre et ordonné]
+
+Thème 4 : Les charges et les équipements domestiques
+
+    cvq_141_electricite [Comprendre sa consommation électrique et apprendre à maîtriser ses dépenses]
+
+    cvq_142_eau [Gérer sa consommation d'eau et éviter le gaspillage]
+
+    cvq_143_chauffage [Comprendre les différents systèmes de chauffage et leur utilisation]
+
+    cvq_144_electromenager [Utiliser et entretenir les appareils électroménagers du quotidien]
+
+    cvq_145_charges_logement [Comprendre les charges locatives, les factures et les dépenses liées au logement]
+
+Thème 5 : La sécurité et la prévention des risques domestiques
+
+    cvq_146_securite_domestique [Identifier les principaux risques domestiques et sécuriser son logement]
+
+    cvq_147_incendie [Prévenir les incendies et connaître les équipements de protection]
+
+    cvq_148_gaz_electricite [Adopter les bons réflexes face aux risques liés au gaz et à l'électricité]
+
+    cvq_149_accidents_domestiques [Prévenir les chutes, brûlures, coupures et autres accidents domestiques]
+
+    cvq_150_urgences_maison [Savoir réagir face à une fuite d'eau, une panne ou une urgence domestique]
+
+Module 7 – Les démarches administratives et la vie citoyenne
+
+Objectif du module : Apprendre à gérer les principales démarches administratives de la vie quotidienne, comprendre le fonctionnement des services publics et savoir utiliser les documents officiels. Développer son autonomie face aux administrations, aux organismes sociaux et aux différentes obligations citoyennes.
+Thème 1 : Comprendre l'administration française
+
+    cvq_151_administration [Introduction à l'administration française et à son fonctionnement]
+
+    cvq_152_services_publics [Découvrir les différents services publics : mairie, préfecture, département et organismes nationaux]
+
+    cvq_153_service_public_en_ligne [Comprendre le fonctionnement des services administratifs en ligne]
+
+    cvq_154_droits_citoyen [Connaître ses droits et ses obligations en tant que citoyen]
+
+    cvq_155_demarches_administratives [Comprendre les principales démarches administratives selon les étapes de la vie]
+
+Thème 2 : Les documents administratifs et officiels
+
+    cvq_156_carte_identite [Comprendre la carte nationale d'identité et les démarches liées à son obtention]
+
+    cvq_157_passeport [Comprendre le passeport, son utilisation et son renouvellement]
+
+    cvq_158_justificatifs [Connaître les différents justificatifs de domicile et documents personnels]
+
+    cvq_159_documents_officiels [Lire, comprendre et conserver ses documents administratifs]
+
+    cvq_160_etat_civil [Comprendre les actes d'état civil : naissance, mariage, décès et livret de famille]
+
+Thème 3 : Les organismes sociaux et les aides
+
+    cvq_161_securite_sociale [Comprendre le fonctionnement de la Sécurité sociale]
+
+    cvq_162_carte_vitale [Découvrir la carte Vitale, son fonctionnement et son utilisation]
+
+    cvq_163_mutuelle [Comprendre le rôle d'une complémentaire santé et les remboursements]
+
+    cvq_164_caf [Découvrir la CAF et les principales prestations sociales]
+
+    cvq_165_aides_sociales [Identifier les principales aides sociales et les conditions pour en bénéficier]
+
+Thème 4 : Les démarches administratives du quotidien
+
+    cvq_166_impots [Comprendre les impôts et les principales obligations fiscales]
+
+    cvq_167_declaration_revenus [Découvrir la déclaration annuelle des revenus]
+
+    cvq_168_inscription_administrative [Effectuer une inscription auprès d'un organisme ou d'un service public]
+
+    cvq_169_courriers_administratifs [Lire, rédiger et répondre à un courrier administratif]
+
+    cvq_170_rendez_vous_administratifs [Préparer et gérer un rendez-vous avec une administration]
+
+Thème 5 : La citoyenneté et la protection des droits
+
+    cvq_171_droits_consommateur [Connaître les droits fondamentaux du consommateur et les recours possibles]
+
+    cvq_172_contrats_engagements [Comprendre les contrats, les engagements et les documents à valeur juridique]
+
+    cvq_173_donnees_personnelles [Protéger ses données personnelles et comprendre le respect de la vie privée]
+
+    cvq_174_reclamations_litiges [Effectuer une réclamation et résoudre un litige avec une administration ou une entreprise]
+
+    cvq_175_participation_citoyenne [Comprendre la participation citoyenne, le vote et le fonctionnement de la vie démocratique]
+
+Module 8 – La santé, l'hygiène et le bien-être au quotidien
+
+Objectif du module : Apprendre à prendre soin de sa santé physique et mentale, comprendre le fonctionnement des services de santé et adopter de bonnes habitudes d'hygiène et de prévention. Savoir gérer les petits problèmes de santé du quotidien, connaître les professionnels de santé et développer une routine de vie favorable au bien-être.
+Thème 1 : Comprendre la santé et le fonctionnement du corps humain
+
+    cvq_176_introduction_sante [Introduction à la santé : comprendre les bases du fonctionnement du corps humain]
+
+    cvq_177_systemes_corps [Découvrir les principaux systèmes du corps humain : respiratoire, digestif, cardiovasculaire et nerveux]
+
+    cvq_178_sante_physique [Comprendre la santé physique et les facteurs qui influencent notre condition]
+
+    cvq_179_sante_mentale [Découvrir la santé mentale et comprendre son importance dans la vie quotidienne]
+
+    cvq_180_prevention_sante [Comprendre les principes de prévention et de protection de la santé]
+
+Thème 2 : L'hygiène personnelle et domestique
+
+    cvq_181_hygiene_corporelle [Les bases de l'hygiène corporelle quotidienne]
+
+    cvq_182_hygiene_buccodentaire [Prendre soin de ses dents, de ses gencives et de sa santé bucco-dentaire]
+
+    cvq_183_hygiene_mains [L'hygiène des mains et la prévention des infections]
+
+    cvq_184_hygiene_vestimentaire [L'hygiène vestimentaire et l'entretien des vêtements personnels]
+
+    cvq_185_hygiene_environnement [Maintenir un environnement propre et limiter les risques sanitaires à la maison]
+
+Thème 3 : Le sommeil, l'activité physique et les habitudes de vie
+
+    cvq_186_sommeil [Comprendre le sommeil, ses cycles et son importance pour la santé]
+
+    cvq_187_routine_sommeil [Développer une routine de sommeil et améliorer la qualité de ses nuits]
+
+    cvq_188_activite_physique [Découvrir les bienfaits de l'activité physique et du mouvement quotidien]
+
+    cvq_189_sedentarite [Comprendre les risques de la sédentarité et apprendre à bouger davantage]
+
+    cvq_190_equilibre_vie [Trouver un équilibre entre travail, repos, activité physique et vie personnelle]
+
+Thème 4 : Les soins, les professionnels et les services de santé
+
+    cvq_191_professionnels_sante [Identifier les différents professionnels de santé : médecin, infirmier, pharmacien et spécialistes]
+
+    cvq_192_medecin_traitant [Comprendre le rôle du médecin traitant et le parcours de soins]
+
+    cvq_193_pharmacie [Comprendre le rôle du pharmacien et le bon usage des médicaments]
+
+    cvq_194_rendez_vous_medicaux [Prendre un rendez-vous médical et préparer une consultation]
+
+    cvq_195_examens_prevention [Découvrir les examens de prévention, les dépistages et les vaccinations]
+
+Thème 5 : Le bien-être, la prévention et les premiers secours
+
+    cvq_196_gestion_stress [Comprendre le stress et découvrir les méthodes de gestion au quotidien]
+
+    cvq_197_emotions [Identifier ses émotions et développer son équilibre émotionnel]
+
+    cvq_198_habitudes_saines [Construire des habitudes quotidiennes favorables à la santé]
+
+    cvq_199_premiers_secours [Découvrir les principes fondamentaux des premiers secours]
+
+    cvq_200_urgences_sante [Reconnaître une urgence médicale et savoir alerter les services de secours]
+
+Module 9 – Les achats, les services et la consommation numérique
+
+Objectif du module : Apprendre à effectuer des achats en toute sécurité, comprendre le fonctionnement des services commerciaux et maîtriser les outils numériques utilisés dans la vie quotidienne. Savoir comparer les offres, souscrire des contrats, gérer ses abonnements et protéger ses intérêts en tant que consommateur, aussi bien en magasin que sur Internet.
+Thème 1 : Les achats et les relations commerciales
+
+    cvq_201_achats_magasin [Comprendre le fonctionnement des achats en magasin et les relations entre clients et commerçants]
+
+    cvq_202_achats_en_ligne [Découvrir les achats sur Internet et les différentes plateformes de commerce en ligne]
+
+    cvq_203_comparateurs [Utiliser les comparateurs de prix et identifier les meilleures offres]
+
+    cvq_204_commandes_livraisons [Comprendre les commandes, les modes de livraison, les retards et les colis perdus]
+
+    cvq_205_retours_remboursements [Connaître les règles de retour, d'échange, de remboursement et de rétractation]
+
+Thème 2 : Les contrats, abonnements et services du quotidien
+
+    cvq_206_contrats_commerciaux [Comprendre les contrats commerciaux et les conditions générales de vente]
+
+    cvq_207_telephonie [Choisir et gérer un abonnement de téléphonie mobile]
+
+    cvq_208_internet [Comprendre les offres Internet, les box et les abonnements numériques]
+    cvq_209_assurances [Découvrir les assurances du quotidien : habitation, automobile, responsabilité civile et garanties complémentaires]
+    cvq_210_resiliation [Comprendre les procédures de résiliation et les conditions de fin d'engagement]
+
+Thème 3 : Les outils numériques de la vie quotidienne
+    cvq_211_informatique_base [Découvrir les bases de l'informatique : ordinateur, smartphone, tablette et systèmes d'exploitation]
+    cvq_212_applications [Utiliser les applications mobiles indispensables à la vie quotidienne]
+    cvq_213_services_numeriques [Découvrir les services numériques : achats, banques, administrations et santé]
+    cvq_214_documents_numeriques [Créer, télécharger, scanner, envoyer et classer des documents numériques]
+    cvq_215_communication_numerique [Maîtriser les outils de communication : e-mails, messageries et visioconférences]
+
+Thème 4 : La sécurité numérique et la protection du consommateur
+    cvq_216_securite_internet [Comprendre les risques liés à l'utilisation d'Internet]
+    cvq_217_mots_de_passe [Créer et gérer des mots de passe sécurisés]
+    cvq_218_phishing [Reconnaître les tentatives de phishing, les faux sites et les messages frauduleux]
+    cvq_219_donnees_numeriques [Protéger ses données personnelles et comprendre les paramètres de confidentialité]
+    cvq_220_paiements_securises [Effectuer des paiements en ligne et sécuriser ses transactions numériques]
+
+Thème 5 : Les nouveaux modes de consommation et les services modernes
+    cvq_221_plateformes [Comprendre le fonctionnement des plateformes de vente et de mise en relation]
+    cvq_222_seconde_main [Acheter et vendre des produits d'occasion en toute sécurité]
+    cvq_223_economie_partage [Découvrir l'économie collaborative : location, partage et échanges entre particuliers]
+    cvq_224_abonnements_numeriques [Gérer les abonnements numériques : streaming, musique, logiciels et services en ligne]
+    cvq_225_ia_quotidien [Découvrir l'intelligence artificielle et ses usages dans la consommation et la vie quotidienne]
+
+Module 10 – L'autonomie personnelle, l'organisation et la vie sociale
+
+Objectif du module : Développer son autonomie dans tous les aspects de la vie quotidienne, apprendre à gérer son temps, organiser ses activités, entretenir ses relations sociales et faire face aux imprévus. Acquérir les compétences pratiques et relationnelles nécessaires pour vivre de manière indépendante, responsable et équilibrée.
+Thème 1 : L'organisation personnelle et la gestion du quotidien
+    cvq_226_organisation_personnelle [Développer son organisation personnelle et structurer son quotidien]
+    cvq_227_gestion_temps [Maîtriser son temps et organiser ses journées efficacement]
+    cvq_228_planning_hebdomadaire [Construire un planning hebdomadaire adapté à ses obligations et activités]
+    cvq_229_gestion_priorites [Identifier ses priorités et apprendre à prendre des décisions]
+    cvq_230_gestion_imprevus [Anticiper les imprévus et adapter son organisation aux changements]
+
+Thème 2 : Les déplacements et la mobilité quotidienne
+    cvq_231_transports_publics [Utiliser les transports en commun : bus, métro, tramway et train]
+    cvq_232_deplacements [Organiser ses déplacements et préparer ses itinéraires]
+    cvq_233_billets_abonnements [Comprendre les billets, abonnements et tarifs des transports]
+    cvq_234_mobilite_alternative [Découvrir les alternatives à la voiture : vélo, marche, covoiturage et autopartage]
+    cvq_235_voyages [Préparer un voyage : réservation, bagages, documents et organisation du séjour]
+
+Thème 3 : La vie sociale, familiale et les relations humaines
+    cvq_236_communication [Développer une communication claire et adaptée aux différentes situations]
+    cvq_237_relations_sociales [Comprendre les relations sociales et entretenir son réseau personnel]
+    cvq_238_vie_familiale [Organiser la vie familiale et gérer les responsabilités du foyer]
+    cvq_239_vie_collective [Comprendre les règles de vie collective, le voisinage et le respect des autres]
+    cvq_240_conflits [Apprendre à gérer les désaccords et résoudre les conflits du quotidien]
+
+Thème 4 : Les loisirs, les activités et l'épanouissement personnel
+    cvq_241_loisirs [Découvrir les différentes activités de loisirs et de divertissement]
+    cvq_242_culture [Accéder à la culture : bibliothèques, musées, cinéma, spectacles et événements]
+    cvq_243_sport_loisirs [Organiser ses activités sportives et de détente]
+    cvq_244_vacances [Préparer ses vacances et organiser un séjour selon son budget]
+    cvq_245_developpement_personnel [Développer ses compétences, ses passions et ses projets personnels]
+
+Thème 5 : L'autonomie et la gestion des situations de la vie courante
+    cvq_246_vie_independante [Acquérir les compétences nécessaires pour vivre de manière indépendante]
+    cvq_247_responsabilites_quotidiennes [Assumer ses responsabilités personnelles, familiales et domestiques]
+    cvq_248_decisions_quotidiennes [Prendre des décisions réfléchies et résoudre les problèmes courants]
+    cvq_249_situations_urgence [Faire face aux imprévus et aux situations d'urgence de la vie quotidienne]
+    cvq_250_projet_vie [Construire son projet de vie et développer son autonomie sur le long terme]

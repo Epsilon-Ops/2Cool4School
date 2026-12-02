@@ -1,0 +1,53 @@
+{
+    "id": "reseaux-outils-2",
+    "subject": "reseaux",
+    "subjectName": "Réseaux",
+    "skill": "reseaux.outils",
+    "title": "Utilisation du terminal",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "res_129_presentation-outils",
+        "title": "I. Présentation générale du terminal"
+      },
+      {
+        "id": "res_130_terminaux-systemes ",
+        "title": "II. Les terminaux sous Linux, macOS et Windows"
+      },
+      {
+        "id": "res_131_sgf-unix ",
+        "title": "III. Le système de gestion de fichiers Unix"
+      },
+      {
+        "id": "res_132_droits-acces",
+        "title": "IV. Les droits d'accès aux fichiers et répertoires"
+      },
+      { 
+        "id": "res_133_repertoires",
+        "title": "V. Les répertoires et les chemins particuliers"
+      },
+      {
+        "id": "res_134_noms-fichiers ",
+        "title": "VI. Les noms et extensions de fichiers"
+      },
+      { 
+        "id": "res_135_chemins",
+        "title": "VII. Les chemins relatifs et absolus"
+      },
+      { 
+        "id": "res_136_commandes-fichiers",
+        "title": "VIII. Les principales commandes de manipulation des fichiers et répertoires"
+      },
+      { 
+        "id": "res_137_man",
+        "title": "IIX. L'utilisation de la commande man et de l'aide en ligne"
+      },
+      { 
+        "id": "res_138_exercice-terminal",
+        "title": "XI. Exemple pratique : manipulation d'une arborescence et compression de fichiers"
+      }
+    ],
+    "chapter": "Outils (Wireshark + Filius)",
+    "chapterOrder": 4,
+    "order": 2
+  }

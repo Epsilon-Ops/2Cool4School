@@ -1,0 +1,624 @@
+Module 1 – Les fondamentaux de la conduite et de la sécurité routière
+
+Objectif du module : Découvrir l'univers de la conduite automobile, comprendre les bases de la circulation routière, connaître les acteurs de la route et acquérir les premières notions indispensables avant d'apprendre à conduire.
+Thème 1 : Introduction à la conduite et à la sécurité routière
+
+    per_001_introduction [Introduction au permis de conduire et à l'univers de la conduite]
+
+    per_002_histoire [Histoire de l'automobile et évolution de la sécurité routière]
+
+    per_003_circulation [Comprendre le fonctionnement de la circulation routière]
+
+    per_004_responsabilite [Le rôle et les responsabilités du conducteur]
+
+    per_005_securite [Les principes fondamentaux de la sécurité routière]
+
+Thème 2 : Découvrir la route et son environnement
+
+    per_006_types_routes [Les différents types de routes : ville, route, voie rapide et autoroute]
+
+    per_007_infrastructures [Comprendre les infrastructures routières : chaussée, trottoir, accotement et carrefour]
+
+    per_008_usagers [Les différents usagers de la route : automobilistes, piétons, cyclistes et motards]
+
+    per_009_environnement [L'environnement routier : circulation, météo, visibilité et obstacles]
+
+    per_010_zones [Les différentes zones de circulation : agglomération, hors agglomération et zones spécifiques]
+
+Thème 3 : Découvrir le véhicule et ses équipements
+
+    per_011_automobile [Comprendre le fonctionnement général d'une automobile]
+
+    per_012_commandes [Découvrir les commandes du véhicule : volant, pédales, levier de vitesse et tableau de bord]
+
+    per_013_equipements [Les équipements obligatoires et de sécurité d'un véhicule]
+
+    per_014_voyants [Comprendre les principaux voyants et indicateurs du tableau de bord]
+
+    per_015_entretien [Les vérifications essentielles avant de prendre la route]
+
+Thème 4 : Les premiers repères du Code de la route
+
+    per_016_regles [Pourquoi existe-t-il un Code de la route ?]
+
+    per_017_signalisation [Introduction à la signalisation routière]
+
+    per_018_panneaux [Découvrir les grandes familles de panneaux de signalisation]
+
+    per_019_marquages [Comprendre les marquages au sol et les lignes de circulation]
+
+    per_020_priorites [Introduction aux règles de priorité et aux intersections]
+
+Thème 5 : Le conducteur et les bases du comportement routier
+
+    per_021_conducteur [Le rôle du conducteur et les qualités nécessaires à la conduite]
+
+    per_022_attention [L'attention, la concentration et l'observation au volant]
+
+    per_023_comportement [Les bons comportements à adopter sur la route]
+
+    per_024_dangers [Identifier les premiers dangers et les situations à risque]
+
+    per_025_erreurs [Les erreurs courantes des débutants et comment les éviter]
+
+Module 2 – La signalisation routière et les règles de circulation
+
+Objectif du module : Apprendre à reconnaître, comprendre et interpréter les différents éléments de signalisation routière afin de circuler correctement, anticiper les situations et respecter les règles imposées aux usagers de la route.
+Thème 1 : Les panneaux de signalisation routière
+
+    per_026_danger [Les panneaux de danger : reconnaître les risques et anticiper]
+
+    per_027_interdiction [Les panneaux d'interdiction : comprendre les restrictions de circulation]
+
+    per_028_obligation [Les panneaux d'obligation : connaître les comportements imposés]
+
+    per_029_indication [Les panneaux d'indication : comprendre les informations utiles à la conduite]
+
+    per_030_direction [Les panneaux de direction, de localisation et de destination]
+
+Thème 2 : Les feux de circulation et les signaux lumineux
+
+    per_031_feux_tricolores [Les feux tricolores : fonctionnement et règles à respecter]
+
+    per_032_feux_speciaux [Les feux spécifiques : flèches directionnelles et feux réservés à certains usagers]
+
+    per_033_feux_clignotants [Les feux clignotants : comprendre leur signification]
+
+    per_034_signaux_agents [Les gestes et signaux des agents de circulation]
+
+    per_035_signaux_passages [Les signaux lumineux aux passages à niveau et aux passages piétons]
+
+Thème 3 : Les marquages au sol et la signalisation horizontale
+
+    per_036_lignes [Les lignes continues, discontinues et mixtes]
+
+    per_037_fleches [Les flèches directionnelles et les voies de circulation]
+
+    per_038_passages [Les passages piétons, les lignes d'arrêt et les zones réservées]
+
+    per_039_marques_specifiques [Les marquages spécifiques : voies de bus, pistes cyclables et zébras]
+
+    per_040_stationnement_sol [Les marquages au sol liés au stationnement et aux interdictions]
+
+Thème 4 : Les règles générales de circulation
+
+    per_041_positionnement [Le positionnement du véhicule sur la chaussée]
+
+    per_042_voies [Les règles d'utilisation des différentes voies de circulation]
+
+    per_043_changements_direction [Les changements de direction et l'utilisation des clignotants]
+
+    per_044_depassement [Les premières règles de dépassement et de croisement]
+
+    per_045_distance [Les distances de sécurité et les intervalles entre véhicules]
+
+Thème 5 : Les limitations et restrictions de circulation
+
+    per_046_vitesse [Les limitations de vitesse selon les types de routes]
+
+    per_047_restrictions [Les restrictions de circulation et les panneaux de limitation]
+
+    per_048_voies_reservees [Les voies réservées et les restrictions d'accès]
+
+    per_049_gabarit [Les limitations de hauteur, de largeur, de longueur et de poids]
+
+    per_050_zones_reglementees [Les zones réglementées : zones 30, zones de rencontre et zones piétonnes]
+
+Module 3 – Les priorités, les intersections et les règles de passage
+
+Objectif du module : Comprendre et maîtriser les règles de priorité afin de savoir qui doit passer en premier dans chaque situation. Apprendre à aborder les intersections, les ronds-points et les différents points de rencontre entre usagers en toute sécurité.
+Thème 1 : Les règles fondamentales de priorité
+
+    per_051_priorite_droite [La priorité à droite : principe, fonctionnement et exceptions]
+
+    per_052_priorite_gauche [Les situations où la priorité est accordée aux véhicules venant de gauche]
+
+    per_053_signalisation_priorite [Les panneaux de priorité : cédez le passage, stop et route prioritaire]
+
+    per_054_priorite_absolue [Les règles de priorité absolue et les situations particulières]
+
+    per_055_perte_priorite [Les situations entraînant une perte de priorité]
+
+Thème 2 : Les intersections et leur fonctionnement
+
+    per_056_intersections [Comprendre les différents types d'intersections]
+
+    per_057_aborder_intersection [Comment aborder une intersection en toute sécurité]
+
+    per_058_intersection_sans_signalisation [Les intersections sans signalisation : règles et comportements]
+
+    per_059_intersection_signalisation [Les intersections avec panneaux, feux et marquages au sol]
+
+    per_060_franchissement [Franchir une intersection : observation, décision et engagement]
+
+Thème 3 : Les ronds-points et carrefours à sens giratoire
+
+    per_061_ronds_points [Différence entre rond-point et carrefour à sens giratoire]
+
+    per_062_entree_rond_point [Les règles de priorité à l'entrée d'un rond-point]
+
+    per_063_circulation_anneau [Circuler correctement sur l'anneau]
+
+    per_064_sortie_rond_point [Préparer et effectuer sa sortie en toute sécurité]
+
+    per_065_erreurs_rond_point [Les erreurs fréquentes et les situations dangereuses dans les ronds-points]
+
+Thème 4 : Les priorités accordées aux autres usagers
+
+    per_066_priorite_pietons [Les règles de priorité envers les piétons]
+
+    per_067_priorite_cyclistes [Les règles de circulation et de priorité concernant les cyclistes]
+
+    per_068_priorite_transports [Les priorités des bus, tramways et transports en commun]
+
+    per_069_vehicules_prioritaires [Les véhicules prioritaires et les véhicules bénéficiant de facilités de passage]
+
+    per_070_passages_niveau [Les passages à niveau : règles de franchissement et comportements à adopter]
+
+Thème 5 : Les situations particulières de passage
+
+    per_071_vehicules_stationnes [Les règles de passage face aux véhicules stationnés et aux obstacles]
+
+    per_072_retrecissements [Les rétrécissements de chaussée et les passages difficiles]
+
+    per_073_routes_etroit [Les croisements sur les routes étroites et les fortes pentes]
+
+    per_074_chantiers [Les priorités et règles de circulation à proximité des chantiers]
+
+    per_075_blocages [Les intersections encombrées, les embouteillages et les situations de blocage]
+
+Module 4 – La maîtrise du véhicule et les techniques fondamentales de conduite
+
+Objectif du module : Découvrir les techniques essentielles pour conduire une voiture, comprendre le fonctionnement des commandes et apprendre à maîtriser progressivement le véhicule. Acquérir les bons réflexes pour démarrer, accélérer, ralentir, changer de vitesse et s'arrêter en toute sécurité.
+Thème 1 : La découverte du poste de conduite
+
+    per_076_poste_conduite [Découvrir le poste de conduite et ses différents éléments]
+
+    per_077_reglages [Régler correctement son siège, son volant et ses appuie-têtes]
+
+    per_078_retroviseurs [Régler et utiliser les rétroviseurs intérieurs et extérieurs]
+
+    per_079_commandes [Identifier et maîtriser les commandes principales du véhicule]
+
+    per_080_installation [Adopter une bonne position de conduite et s'installer correctement]
+
+Thème 2 : Les premières manipulations du véhicule
+
+    per_081_demarrage [Mettre le moteur en marche et préparer le véhicule au démarrage]
+
+    per_082_embrayage [Comprendre le fonctionnement de l'embrayage]
+
+    per_083_accelerateur [Utiliser correctement la pédale d'accélérateur]
+
+    per_084_frein [Maîtriser la pédale de frein et les premières techniques de ralentissement]
+
+    per_085_volant [Tenir et manipuler correctement le volant]
+
+Thème 3 : Les vitesses et la transmission
+
+    per_086_boite_vitesses [Comprendre le fonctionnement d'une boîte de vitesses manuelle]
+
+    per_087_passage_vitesses [Apprendre à passer les vitesses et à rétrograder]
+
+    per_088_regime_moteur [Comprendre le régime moteur et adapter les rapports de vitesse]
+
+    per_089_demarrage_cote [Démarrer en côte et maîtriser les démarrages en pente]
+
+    per_090_boite_automatique [Découvrir le fonctionnement et l'utilisation d'une boîte automatique]
+
+Thème 4 : Les déplacements et les manœuvres fondamentales
+
+    per_091_demarrer_arreter [Démarrer, avancer et arrêter le véhicule en douceur]
+
+    per_092_maintien_trajectoire [Maintenir une trajectoire stable et contrôler son véhicule]
+
+    per_093_changement_direction [Tourner à droite, tourner à gauche et effectuer des changements de direction]
+
+    per_094_marche_arriere [Maîtriser les déplacements en marche arrière]
+
+    per_095_stationnement [Découvrir les techniques fondamentales de stationnement]
+
+Thème 5 : Le contrôle et la maîtrise du véhicule
+
+    per_096_freinage [Les différentes techniques de freinage et l'arrêt du véhicule]
+
+    per_097_virages [Aborder et négocier les virages en toute sécurité]
+
+    per_098_trajectoires [Comprendre les trajectoires et adapter sa position sur la chaussée]
+
+    per_099_adherence [Comprendre l'adhérence des pneus et les limites du véhicule]
+
+    per_100_perte_controle [Identifier les situations de perte de contrôle et apprendre à les prévenir]
+
+Module 5 – La circulation en conditions réelles et les situations de conduite
+
+Objectif du module : Apprendre à circuler dans différents environnements routiers, adapter sa conduite aux conditions de circulation et développer les bons réflexes face aux situations rencontrées quotidiennement. Savoir observer, anticiper et prendre les bonnes décisions au volant.
+Thème 1 : La conduite en agglomération
+
+    per_101_conduite_ville [Les fondamentaux de la conduite en ville]
+
+    per_102_traffic [Circuler dans une circulation dense et gérer les embouteillages]
+
+    per_103_intersections_pratiques [Aborder les intersections et les carrefours en conditions réelles]
+
+    per_104_zones_pietonnes [Circuler à proximité des piétons, des écoles et des zones fréquentées]
+
+    per_105_transport_urbain [Partager la chaussée avec les bus, tramways, vélos et deux-roues]
+
+Thème 2 : La conduite hors agglomération
+
+    per_106_routes_campagne [Conduire sur les routes de campagne et les routes départementales]
+
+    per_107_routes_sinueuses [Aborder les routes sinueuses et les successions de virages]
+
+    per_108_routes_etroit [Circuler sur les routes étroites et adapter son positionnement]
+
+    per_109_croisements_depassements [Effectuer des croisements et des dépassements en conditions réelles]
+
+    per_110_zones_dangereuses [Identifier les zones dangereuses et les particularités des routes rurales]
+
+Thème 3 : La conduite sur voies rapides et autoroutes
+
+    per_111_voies_rapides [Découvrir les voies rapides et leurs règles de circulation]
+
+    per_112_insertion [S'insérer sur une voie rapide et utiliser une voie d'accélération]
+
+    per_113_circulation_autoroute [Circuler sur autoroute et maintenir les distances de sécurité]
+
+    per_114_depassement_autoroute [Effectuer un dépassement sur autoroute en toute sécurité]
+
+    per_115_sortie_autoroute [Préparer et effectuer une sortie d'autoroute]
+
+Thème 4 : Les conditions particulières de conduite
+
+    per_116_conduite_pluie [Conduire sous la pluie et sur chaussée mouillée]
+
+    per_117_conduite_nuit [Conduire de nuit et adapter son éclairage]
+
+    per_118_conduite_brouillard [Conduire par brouillard et visibilité réduite]
+
+    per_119_conduite_neige [Conduire sur neige, verglas et chaussée glissante]
+
+    per_120_conduite_vent [Adapter sa conduite en cas de vent fort et de conditions météorologiques difficiles]
+
+Thème 5 : Les manœuvres et les situations pratiques du quotidien
+
+    per_121_stationnement_bataille [Réaliser un stationnement en bataille]
+
+    per_122_stationnement_creneau [Réaliser un stationnement en créneau]
+
+    per_123_stationnement_epi [Réaliser un stationnement en épi]
+
+    per_124_demi_tour [Effectuer un demi-tour et un changement de direction complexe]
+
+    per_125_arret_stationnement [S'arrêter et stationner correctement selon les situations et la réglementation]
+
+Module 6 – La sécurité routière, les risques et la prévention des accidents
+
+Objectif du module : Comprendre les principaux dangers de la route, identifier les comportements à risque et apprendre à les anticiper. Développer une conduite responsable en maîtrisant les facteurs humains, les distances de sécurité et les principes de prévention des accidents.
+Thème 1 : Les facteurs humains et les capacités du conducteur
+
+    per_126_fatigue [La fatigue au volant : causes, conséquences et prévention]
+
+    per_127_somnolence [La somnolence et les risques d'endormissement au volant]
+
+    per_128_attention [L'attention, la concentration et les capacités de perception]
+
+    per_129_stress [Le stress, les émotions et la gestion des situations difficiles]
+
+    per_130_reflexes [Les temps de réaction, les réflexes et les capacités de décision]
+
+Thème 2 : Les comportements dangereux et les infractions
+
+    per_131_alcool [L'alcool au volant : effets, risques et réglementation]
+
+    per_132_stupefiants [Les stupéfiants et les substances psychoactives au volant]
+
+    per_133_medicaments [Les médicaments et leurs effets sur la conduite]
+
+    per_134_telephone [Le téléphone, les écrans et les distractions au volant]
+
+    per_135_comportements_dangereux [Les comportements dangereux : agressivité, vitesse excessive et imprudence]
+
+Thème 3 : Les distances, les risques et l'anticipation
+
+    per_136_distance_arret [Comprendre la distance de réaction, la distance de freinage et la distance d'arrêt]
+
+    per_137_distance_securite [Respecter les distances de sécurité et les intervalles réglementaires]
+
+    per_138_vitesse_danger [Les dangers liés à la vitesse et ses conséquences sur la conduite]
+
+    per_139_anticipation [Développer son anticipation et détecter les dangers potentiels]
+
+    per_140_zones_risque [Identifier les zones à risque et les situations accidentogènes]
+
+Thème 4 : La prévention des accidents et la protection des usagers
+
+    per_141_usagers_vulnerables [Protéger les usagers vulnérables : piétons, cyclistes et motards]
+
+    per_142_angles_morts [Comprendre les angles morts et les risques liés au manque de visibilité]
+
+    per_143_ceinture_securite [La ceinture de sécurité et les systèmes de retenue pour enfants]
+
+    per_144_equipements_securite [Les équipements de sécurité active et passive des véhicules]
+
+    per_145_conduite_defensive [Adopter une conduite défensive et préventive]
+
+Thème 5 : Les accidents et les situations d'urgence
+
+    per_146_accident_route [Comprendre les différents types d'accidents de la route]
+
+    per_147_reagir_accident [Savoir réagir face à un accident de la circulation]
+
+    per_148_proteger_alerter_secourir [Appliquer les principes : protéger, alerter et secourir]
+
+    per_149_panne_urgence [Gérer une panne ou un arrêt d'urgence sur la route]
+
+    per_150_urgence_vehicule [Réagir face aux situations d'urgence : freinage d'urgence, obstacle soudain et danger immédiat]
+
+Module 7 – La réglementation, les obligations et les responsabilités du conducteur
+
+Objectif du module : Maîtriser les principales obligations légales liées à la conduite automobile en France. Comprendre les règles administratives, les documents obligatoires, les sanctions applicables aux infractions et les responsabilités juridiques et financières du conducteur.
+Thème 1 : Le permis de conduire et son fonctionnement
+
+    per_151_categories_permis [Les différentes catégories de permis de conduire]
+
+    per_152_obtention_permis [Les conditions et les étapes pour obtenir le permis B]
+
+    per_153_permis_probatoire [Le permis probatoire : fonctionnement, durée et obligations]
+
+    per_154_points_permis [Le système du permis à points et son fonctionnement]
+
+    per_155_recuperation_points [La récupération des points et les stages de sensibilisation à la sécurité routière]
+
+Thème 2 : Les documents et obligations administratives
+
+    per_156_documents_bord [Les documents obligatoires et nécessaires pour circuler]
+
+    per_157_assurance [L'assurance automobile : garanties, obligations et responsabilités]
+
+    per_158_certificat_immatriculation [La carte grise et les règles d'immatriculation d'un véhicule]
+
+    per_159_controle_technique [Le contrôle technique : périodicité, obligations et vérifications]
+
+    per_160_obligations_vehicule [Les équipements obligatoires et les obligations réglementaires du véhicule]
+
+Thème 3 : Les infractions et les sanctions routières
+
+    per_161_contraventions [Les différentes catégories de contraventions routières]
+
+    per_162_delits_routiers [Les délits routiers et leurs conséquences juridiques]
+
+    per_163_exces_vitesse [Les excès de vitesse : infractions, sanctions et conséquences]
+
+    per_164_feux_priorites_infractions [Les infractions liées aux feux, aux priorités et aux règles de circulation]
+
+    per_165_sanctions [Les amendes, retraits de points, suspensions et annulations du permis]
+
+Thème 4 : Les responsabilités du conducteur
+
+    per_166_responsabilite_civile [La responsabilité civile du conducteur en cas d'accident]
+
+    per_167_responsabilite_penale [La responsabilité pénale et les conséquences des infractions]
+
+    per_168_accident_responsabilite [Déterminer les responsabilités lors d'un accident de la route]
+
+    per_169_delit_fuite [Le délit de fuite : définition, obligations et sanctions]
+
+    per_170_obligations_accident [Les obligations du conducteur après un accident]
+
+Thème 5 : La réglementation et les situations particulières
+
+    per_171_reglementation_etranger [Les règles de circulation et le permis de conduire à l'étranger]
+
+    per_172_conduite_accompagnee [L'apprentissage anticipé de la conduite et la conduite accompagnée]
+
+    per_173_conduite_supervisee [La conduite supervisée et ses conditions]
+
+    per_174_location_pret [Les règles relatives au prêt et à la location d'un véhicule]
+
+    per_175_environnement_reglementation [Les obligations environnementales : zones à faibles émissions, Crit'Air et restrictions de circulation]
+
+Module 8 – La mécanique automobile et l'entretien du véhicule
+
+Objectif du module : Comprendre le fonctionnement mécanique et technique d'une automobile, apprendre à identifier les principaux organes du véhicule et savoir effectuer les contrôles et opérations d'entretien courants. Être capable de détecter les anomalies et de réagir face aux problèmes mécaniques.
+Thème 1 : Comprendre le fonctionnement du moteur
+
+    per_176_moteur [Découvrir le fonctionnement général d'un moteur automobile]
+
+    per_177_moteur_thermique [Comprendre le fonctionnement des moteurs essence et diesel]
+
+    per_178_moteur_electrique [Découvrir le fonctionnement des moteurs électriques et hybrides]
+
+    per_179_transmission [Comprendre le fonctionnement de la transmission et de la boîte de vitesses]
+
+    per_180_refroidissement [Le système de refroidissement et la gestion de la température du moteur]
+
+Thème 2 : Les principaux organes mécaniques du véhicule
+
+    per_181_freinage_mecanique [Comprendre le fonctionnement du système de freinage]
+
+    per_182_direction [Le système de direction et ses différents composants]
+
+    per_183_suspension [Les suspensions, les amortisseurs et leur rôle dans la tenue de route]
+
+    per_184_pneumatiques [Les pneus : structure, dimensions, usure et fonctionnement]
+
+    per_185_batterie [La batterie, l'alternateur et le circuit électrique du véhicule]
+
+Thème 3 : Les contrôles et vérifications du véhicule
+
+    per_186_niveaux [Vérifier les niveaux : huile moteur, liquide de refroidissement et autres fluides]
+
+    per_187_pression_pneus [Contrôler la pression et l'état des pneumatiques]
+
+    per_188_eclairage [Vérifier les feux, les clignotants et les dispositifs d'éclairage]
+
+    per_189_freinage_controle [Identifier les signes d'usure et les anomalies du système de freinage]
+
+    per_190_tableau_bord [Interpréter les alertes et les voyants du tableau de bord]
+
+Thème 4 : L'entretien courant et les réparations
+
+    per_191_entretien_periodique [Comprendre le calendrier d'entretien et les révisions périodiques]
+
+    per_192_vidange [Comprendre la vidange et le remplacement des filtres]
+
+    per_193_changement_roue [Découvrir les principes du changement d'une roue et les équipements nécessaires]
+
+    per_194_batterie_panne [Identifier les problèmes de batterie et les pannes de démarrage]
+
+    per_195_entretien_habitacle [Entretenir l'habitacle, les vitres, les essuie-glaces et les équipements de visibilité]
+
+Thème 5 : Les pannes et les anomalies mécaniques
+
+    per_196_panne_moteur [Reconnaître les symptômes d'une panne moteur]
+
+    per_197_surchauffe [Comprendre les risques de surchauffe du moteur et les réactions adaptées]
+
+    per_198_panne_freinage [Identifier les anomalies et les défaillances du système de freinage]
+
+    per_199_panne_electrique [Comprendre les pannes électriques et électroniques courantes]
+
+    per_200_diagnostic [Apprendre à identifier une anomalie et savoir quand faire appel à un professionnel]
+
+Module 9 – L'éco-conduite, l'environnement et la mobilité responsable
+
+Objectif du module : Comprendre l'impact de la circulation automobile sur l'environnement, apprendre à adopter une conduite économique et écologique et découvrir les nouvelles formes de mobilité. Développer des habitudes de conduite permettant de réduire la consommation de carburant, les émissions polluantes et les nuisances liées aux déplacements.
+Thème 1 : Comprendre l'impact de l'automobile sur l'environnement
+
+    per_201_impact_automobile [L'impact de l'automobile sur l'environnement et la qualité de l'air]
+
+    per_202_pollution_air [Les émissions polluantes des véhicules : CO₂, oxydes d'azote et particules fines]
+
+    per_203_effet_serre [Comprendre les gaz à effet de serre et le changement climatique]
+
+    per_204_nuisances_sonores [Les nuisances sonores et leur impact sur l'environnement]
+
+    per_205_empreinte_carbone [Comprendre l'empreinte carbone des déplacements automobiles]
+
+Thème 2 : Les principes fondamentaux de l'éco-conduite
+
+    per_206_eco_conduite [Introduction à l'éco-conduite et à ses principes fondamentaux]
+
+    per_207_acceleration [Adopter une accélération progressive et éviter les accélérations inutiles]
+
+    per_208_freinage_anticipation [Anticiper les ralentissements et privilégier un freinage progressif]
+
+    per_209_vitesse_economique [Adapter sa vitesse pour réduire sa consommation de carburant]
+
+    per_210_regime_moteur [Utiliser correctement les rapports de vitesse pour optimiser la consommation]
+
+Thème 3 : La consommation et la gestion de l'énergie
+
+    per_211_consommation_carburant [Comprendre la consommation de carburant et les facteurs qui l'influencent]
+
+    per_212_carburants [Découvrir les différents carburants automobiles et leurs caractéristiques]
+
+    per_213_vehicules_hybrides [Comprendre le fonctionnement et l'utilisation des véhicules hybrides]
+
+    per_214_vehicules_electriques [Découvrir les véhicules électriques et leurs spécificités]
+
+    per_215_recharge_electrique [Comprendre la recharge des véhicules électriques et les infrastructures disponibles]
+
+Thème 4 : Les nouvelles mobilités et les alternatives à la voiture
+
+    per_216_transports_collectifs [Découvrir les transports en commun et leur rôle dans la mobilité durable]
+
+    per_217_covoiturage [Le covoiturage : fonctionnement, avantages et bonnes pratiques]
+
+    per_218_autopartage [L'autopartage et les nouvelles solutions de mobilité]
+
+    per_219_mobilites_douces [Les mobilités douces : marche, vélo et nouvelles mobilités individuelles]
+
+    per_220_intermodalite [Comprendre l'intermodalité et organiser des déplacements multimodaux]
+
+Thème 5 : La conduite responsable et les réglementations environnementales
+
+    per_221_zfe [Les zones à faibles émissions mobilité (ZFE-m) et leurs restrictions]
+
+    per_222_vignettes_critair [Les vignettes Crit'Air et les catégories de véhicules]
+
+    per_223_restrictions_environnementales [Les restrictions de circulation liées à la pollution atmosphérique]
+
+    per_224_entretien_ecologique [L'entretien du véhicule pour limiter la consommation et les émissions polluantes]
+
+    per_225_comportement_responsable [Adopter un comportement responsable et durable dans ses déplacements]
+
+Module 10 – La préparation aux examens du Code de la route et du permis B
+
+Objectif du module : Préparer efficacement l'apprenant aux épreuves théorique et pratique du permis de conduire. Consolider les connaissances acquises dans les modules précédents, apprendre à analyser les situations de circulation, maîtriser les attentes des examinateurs et développer la confiance nécessaire pour réussir les examens.
+Thème 1 : La préparation à l'examen théorique du Code de la route
+
+    per_226_examen_code [Comprendre le déroulement et les modalités de l'examen du Code de la route]
+
+    per_227_revision_code [Organiser ses révisions et maîtriser les grandes thématiques du Code]
+
+    per_228_analyse_images [Apprendre à observer et analyser les images et vidéos de l'examen]
+
+    per_229_questions_code [Comprendre les différents types de questions et éviter les pièges]
+
+    per_230_simulation_code [S'entraîner avec des examens blancs et des séries de questions]
+
+Thème 2 : La préparation à l'épreuve pratique du permis B
+
+    per_231_examen_pratique [Comprendre le déroulement et les conditions de l'examen pratique]
+
+    per_232_criteres_evaluation [Connaître les critères d'évaluation et les attentes de l'inspecteur]
+
+    per_233_controles_avant_depart [Maîtriser les vérifications intérieures et extérieures du véhicule]
+
+    per_234_conduite_autonome [Se préparer à la conduite autonome et au suivi d'un itinéraire]
+
+    per_235_attitude_examen [Adopter la bonne attitude et gérer son comportement pendant l'examen]
+
+Thème 3 : La maîtrise des compétences évaluées à l'examen
+
+    per_236_maitrise_vehicule [Démontrer une maîtrise technique et sécurisée du véhicule]
+
+    per_237_circulation_examen [Circuler correctement en ville, hors agglomération et sur voies rapides]
+
+    per_238_observation_examen [Démontrer une observation efficace et une bonne prise d'information]
+
+    per_239_anticipation_examen [Anticiper les dangers et adapter ses décisions aux situations rencontrées]
+
+    per_240_autonomie_decision [Prendre des décisions adaptées et conduire de manière autonome]
+
+Thème 4 : Les manœuvres, les vérifications et les questions de sécurité
+
+    per_241_manoeuvres_examen [Maîtriser les manœuvres susceptibles d'être demandées à l'examen]
+
+    per_242_marche_arriere_examen [Réaliser une marche arrière en toute sécurité]
+
+    per_243_stationnement_examen [Maîtriser les différentes techniques de stationnement]
+
+    per_244_verifications_vehicule [Répondre aux questions de vérification intérieure et extérieure du véhicule]
+
+    per_245_questions_securite [Répondre aux questions liées à la sécurité routière et aux premiers secours]
+
+Thème 5 : La gestion du stress, les erreurs et la réussite aux examens
+    per_246_stress_examen [Comprendre et gérer le stress avant et pendant les examens]
+    per_247_erreurs_eliminatoires [Identifier les erreurs graves et les comportements pouvant entraîner un échec]
+    per_248_concentration_examen [Développer sa concentration et maintenir son attention pendant toute l'épreuve]
+    per_249_examens_blancs [Réaliser des examens blancs complets dans des conditions réelles]
+    per_250_plan_reussite [Construire un programme de révision et établir une stratégie de réussite]
