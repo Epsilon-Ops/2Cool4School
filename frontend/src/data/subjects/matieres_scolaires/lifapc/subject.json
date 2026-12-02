@@ -2,7 +2,7 @@
   "id": "lifapc",
   "code": "LIFAPC",
   "name": "Algorithmique, Programmation et Complexité",
-  "emoji": "⚙️",
+  "emoji": "",
   "color": "#1cb0f6",
   "description": "Complexité, tris, recherche, listes chaînées et templates en C++.",
   "category": "scolaire"

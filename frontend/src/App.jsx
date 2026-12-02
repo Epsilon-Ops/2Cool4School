@@ -169,17 +169,26 @@ export default function App() {
 
           <div className="stats">
             <span className="chip xp" title="Points d'expérience : plus de points sur les exercices que tu maîtrises encore peu">
+<<<<<<< HEAD
               <span className="ico" aria-hidden="true">âš¡</span>
+=======
+>>>>>>> 48e7859 (OO)
               <span key={progress.xp} className="pop">{progress.xp}</span>
               <span className="unit-label">XP</span>
             </span>
             <button className="chip streak" onClick={() => setView({ name: 'streaks' })} title="Série de jours et semaines régulières : voir la rubrique Streaks">
+<<<<<<< HEAD
               <span className="ico" aria-hidden="true">ðŸ”¥</span>
+=======
+>>>>>>> 48e7859 (OO)
               <span key={streakDays} className="pop">{streakDays}</span>
               <span className="unit-label">j · {regular} sem.</span>
             </button>
             <span className="chip lvl" title={`Niveau logarithmique : encore ${lvl.toNext} XP avant le niveau ${lvl.level + 1} (${lvl.pct} % du niveau actuel)`}>
+<<<<<<< HEAD
               <span className="ico" aria-hidden="true">ðŸ †</span>
+=======
+>>>>>>> 48e7859 (OO)
               <span>Niv. {lvl.level} · {lvl.pct} %</span>
               <span className="lvl-bar" aria-hidden="true"><i style={{ width: `${lvl.pct}%` }} /></span>
               <small className="to-next">{lvl.toNext} XP</small>
@@ -261,12 +270,20 @@ export default function App() {
           <div className="toast">
             {toasts[0].reward !== undefined ? (
               <>
+<<<<<<< HEAD
                 <span aria-hidden="true">ðŸ …</span> Succès : <b>{toasts[0].text}</b>
+=======
+                Succès : <b>{toasts[0].text}</b>
+>>>>>>> 48e7859 (OO)
                 {toasts[0].reward > 0 && <em> +{toasts[0].reward} XP</em>}
               </>
             ) : (
               <>
+<<<<<<< HEAD
                 <span aria-hidden="true">ðŸ …</span> <b>{toasts[0].text}</b>
+=======
+                <b>{toasts[0].text}</b>
+>>>>>>> 48e7859 (OO)
               </>
             )}
             {toasts.length > 1 && <small> · +{toasts.length - 1} autre{toasts.length > 2 ? 's' : ''}</small>}

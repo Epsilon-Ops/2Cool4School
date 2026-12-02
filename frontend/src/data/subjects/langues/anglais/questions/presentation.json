@@ -712,7 +712,7 @@
       "I am cook",
       "I have cook"
     ],
-    "explanation": "I can cook signifie « Je sais cuisiner ». Après can, le verbe reste à sa forme de base, sans ajouter to. On écrit donc I can cook et non I can to cook.",
+    "explanation": "I can cook signifie « Je sais cuisiner ». Après can, le verbe reste à sa Base Form, sans ajouter to. On écrit donc I can cook et non I can to cook.",
     "tags": ["competences", "grammaire", "can"],
     "formats": ["single_choice", "true_false", "flashcard", "fill_blank"],
     "cloze": "Pour dire « Je sais cuisiner », on écrit {{blank}}."
@@ -729,7 +729,7 @@
       "I don't can drive",
       "I can't to drive"
     ],
-    "explanation": "Can't est la forme contractée de cannot. I can't drive signifie « Je ne sais pas conduire » ou « Je ne peux pas conduire ». Après can't, le verbe reste à sa forme de base.",
+    "explanation": "Can't est la forme contractée de cannot. I can't drive signifie « Je ne sais pas conduire » ou « Je ne peux pas conduire ». Après can't, le verbe reste à sa Base Form.",
     "tags": ["competences", "grammaire", "negation"],
     "formats": ["single_choice", "true_false", "flashcard", "fill_blank"],
     "cloze": "Pour dire « Je ne sais pas conduire », on utilise {{blank}}."

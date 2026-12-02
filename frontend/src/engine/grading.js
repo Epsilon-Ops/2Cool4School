@@ -425,7 +425,7 @@ export function tokenize(s) {
     .filter(Boolean);
 }
 
-/** Forme de base d'un mot : retire le pluriel et les terminaisons usuelles (vitesse ~ vitesses). */
+/** Base Form d'un mot : retire le pluriel et les terminaisons usuelles (vitesse ~ vitesses). */
 const baseWord = (w) => (w.length > 3 ? w.replace(/(es|s|e|x)$/, '') : w);
 const tokenEq = (a, b) => a === b || (baseWord(a) === baseWord(b) && baseWord(a).length >= 3);
 

@@ -73,7 +73,7 @@ export default function Passport({ subjects, stats, progress, courses = [], bank
         if (!list.length) return null;
         return (
           <section key={cat.id} className="passport-cat">
-            <h2 className="cat-title passport-cat-title">{cat.emoji} {cat.label}</h2>
+            <h2 className="cat-title passport-cat-title">{cat.label}</h2>
             {list.map((sub) => {
               const ids = sub.skills.map((k) => k.id).filter((id) => st(id).qCount > 0);
               const avg = avgOf(ids);
@@ -83,10 +83,10 @@ export default function Passport({ subjects, stats, progress, courses = [], bank
               return (
                 <details key={sub.id} className="panel subject-fold" style={{ '--c': sub.color }} open={hasEvents}>
                   <summary>
-                    <h3>{sub.emoji} {sub.name}</h3>
+                    <h3>{sub.name}</h3>
                     <span className="unit-code">{sub.code}</span>
                     <span className="muted small">moyenne {avg} %</span>
-                    <span className="chev" aria-hidden="true">▾</span>
+                    <span className="chev" aria-hidden="true" />
                   </summary>
                   <div className="fold-body">
             <div className="table-wrap">
@@ -153,7 +153,7 @@ export default function Passport({ subjects, stats, progress, courses = [], bank
           <ul className="cert-list">
             {certified.map((id) => (
               <li key={id}>
-                <span>★</span> {nameOf(id)}
+                <span className="mark on" aria-hidden="true" /> {nameOf(id)}
                 <em>{new Date(st(id).certified).toLocaleDateString('fr-FR')}</em>
               </li>
             ))}

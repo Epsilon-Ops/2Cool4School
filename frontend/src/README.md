@@ -418,7 +418,9 @@ Libellés corrigés par rapport à la liste de départ : « Trace executive » d
 
 - Une réponse **vérifiée** par le système compte selon sa qualité (`valueOfAnswer`).
 - Une **auto-évaluation** est plafonnée : « Compris » vaut 0,6 et « Presque » 0,3. Elle ne compte ni pour un jour réussi (certification) ni pour un cours, et rapporte 40 % des XP.
-- Un **cours** est acquis à hauteur de ses questions : une question est acquise après deux réussites vérifiées récentes (score ≥ 80 %). Le pourcentage est « questions acquises / questions du cours ».
+- Chaque **question** a une maîtrise de 0 à 100 %, visible pendant l'exercice. Une bonne réponse vérifiée rapporte un crédit, au plus une par jour (8 jours minimum pour 100 %). Une erreur fait perdre 40 % de la maîtrise.
+- Une **compétence** est maîtrisée et certifiable seulement si toutes ses questions sont à 100 %.
+- Un **cours** est maîtrisé à fond si toutes ses questions indexées sont à 100 %. Son pourcentage est la moyenne des maîtrises de ses questions.
 - Les notions consultées (« Lue ») ne changent plus le pourcentage.
 - Les données antérieures sont migrées une fois (`migrateIntegrity`) : notions lues effacées, auto-évaluations passées plafonnées. Les réponses vérifiées sont conservées.
 

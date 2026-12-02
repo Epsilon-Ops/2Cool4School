@@ -96,7 +96,7 @@ export default function Trophies({ subjects, bank, courses, progress, onUpdate }
               title={c.available ? c.name : `Se débloque avec ${c.need} succès`}
               onClick={() => setProfile({ color: c.color })}
             >
-              {!c.available && '🔒'}
+              {!c.available && ' (verrouillée)'}
             </button>
           ))}
         </div>
@@ -148,7 +148,7 @@ export default function Trophies({ subjects, bank, courses, progress, onUpdate }
           if (!rows.length) return null;
           return (
             <div key={sub.id} className="skill-succ" style={{ '--c': sub.color }}>
-              <h4>{sub.emoji} {sub.name}</h4>
+              <h4>{sub.name}</h4>
               {sub.skills.filter((s) => rows.some((r) => r.id.endsWith(`:${s.id}`))).map((s) => {
                 const tiers = rows.filter((r) => r.id.endsWith(`:${s.id}`));
                 return (
@@ -156,7 +156,7 @@ export default function Trophies({ subjects, bank, courses, progress, onUpdate }
                     <span className="skill-name">{s.short ?? s.name}</span>
                     {tiers.map((t) => (
                       <span key={t.id} className={`tier${t.unlocked ? ' on' : ''}`} title={`${t.label} : ${t.desc}`}>
-                        {t.unlocked ? '★' : '☆'} {t.label.split(' : ')[0]}
+                        <span className={`mark ${t.unlocked ? 'on' : ''}`} aria-hidden="true" /> {t.label.split(' : ')[0]}
                       </span>
                     ))}
                   </div>
@@ -172,7 +172,7 @@ export default function Trophies({ subjects, bank, courses, progress, onUpdate }
         <ul className="project-list">
           {byGroup('projet').map((i) => (
             <li key={i.id} className={i.unlocked ? 'done' : ''}>
-              <span>{i.unlocked ? '✓' : '○'}</span>
+              <span className={`mark ${i.unlocked ? 'on' : ''}`} aria-hidden="true" />
               <span className="project-name">{i.label.replace('Projet réalisé : ', '')}</span>
               <div className="mini-bar"><i style={{ width: `${i.pct}%` }} /></div>
               <b>{i.pct} %</b>
@@ -186,7 +186,7 @@ export default function Trophies({ subjects, bank, courses, progress, onUpdate }
           {byGroup('collection').map((i) => (
             <li key={i.id} className={i.unlocked ? 'done' : ''}>
               <div className="collection-head">
-                <span>{i.unlocked ? '🏅' : '○'} {i.label.replace('Collection complète : ', '')}</span>
+                <span><span className={`mark ${i.unlocked ? 'on' : ''}`} aria-hidden="true" /> {i.label.replace('Collection complète : ', '')}</span>
                 <b>{i.value} / {i.target}</b>
               </div>
               <div className="progress-line"><div style={{ width: `${i.pct}%` }} /></div>
@@ -225,7 +225,7 @@ function Details({ title, count, children }) {
 function BadgeCard({ item }) {
   return (
     <li className={`badge-card${item.unlocked ? ' on' : ''}`} title={item.desc}>
-      <span className="badge-ico" aria-hidden="true">{item.unlocked ? '🏅' : '🔒'}</span>
+      <span className="badge-ico" aria-hidden="true"><span className={`mark ${item.unlocked ? 'on' : ''}`} /></span>
       <div className="badge-txt">
         <b>{item.label}</b>
         <span className="muted small">{item.desc}</span>
@@ -278,7 +278,7 @@ function WeeklyGoal({ progress, onUpdate }) {
       </div>
       {target ? (
         <>
-          <p className="muted">Cette semaine : <b>{done} / {target}</b>{met ? ' · objectif atteint ✓' : ''}</p>
+          <p className="muted">Cette semaine : <b>{done} / {target}</b>{met ? ' · objectif atteint' : ''}</p>
           <div className="progress-line"><div style={{ width: `${Math.min(100, (done / target) * 100)}%` }} /></div>
           <p className="muted small">Sans objectif, rien ne change. Manquer une semaine ne fait rien perdre.</p>
         </>
@@ -329,7 +329,7 @@ function ChallengeList({ progress, ctx, onUpdate }) {
           return (
             <li key={c.id} className={state}>
               <div className="challenge-head">
-                <span>{st.done ? '🏅' : st.expired ? '⌛' : '🎯'} {c.title}</span>
+                <span>{st.done ? 'Terminé · ' : st.expired ? 'Expiré · ' : ''}{c.title}</span>
                 <button className="link small" onClick={() => remove(c.id)} aria-label={`Supprimer le défi ${c.title}`}>Supprimer</button>
               </div>
               <div className="progress-line"><div style={{ width: `${st.pct}%` }} /></div>

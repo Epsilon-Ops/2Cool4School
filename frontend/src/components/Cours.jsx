@@ -105,7 +105,11 @@ function Section({ course, section, index, open, onToggle, onPractice, progress,
         <span className="num">{index + 1}</span>
         <span className="lesson-title">{section.title}</span>
         <Bar pct={pct} />
+<<<<<<< HEAD
         <span className="chev" aria-hidden="true">â–¾</span>
+=======
+        <span className="chev" aria-hidden="true" />
+>>>>>>> 48e7859 (OO)
       </button>
 
       {open && (
@@ -198,6 +202,7 @@ function CourseItem({ course, progress, onPractice, onSeen, playable, qById }) {
   const [openSection, setOpenSection] = useState(null);
   const mastered = courseMastered(course, progress, playable);
   return (
+<<<<<<< HEAD
     <li className={`course-item${open ? ' open' : ''}`}>
       <button className="course-card" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
         <b>{course.title}</b>
@@ -225,6 +230,16 @@ function CourseItem({ course, progress, onPractice, onSeen, playable, qById }) {
               />
             ))}
           </div>
+=======
+    <div className="cours">
+      <button className="pill back" onClick={onBack}>Tous les cours</button>
+      <section className="hero">
+        <div className="hero-main">
+          <span className="eyebrow">{course.subjectName} · {course.chapter}</span>
+          <h1>{course.title}</h1>
+          <p className="muted">{course.intro}</p>
+          <Bar pct={coursePct(course, progress, playable)} />
+>>>>>>> 48e7859 (OO)
         </div>
       )}
     </li>
@@ -253,6 +268,7 @@ export default function Cours({ subjects, progress, onSeen, onPractice, playable
         <section key={cat.cat} className="cours-cat">
           <h2 className="cat-title">{cat.label}</h2>
           {cat.subjects.map((sub) => (
+<<<<<<< HEAD
             <details key={sub.id} className="subject-block" open={openSubs.has(sub.id)} style={{ '--c': sub.color }}>
               <summary
                 onClick={(e) => {
@@ -261,6 +277,11 @@ export default function Cours({ subjects, progress, onSeen, onPractice, playable
                 }}
               >
                 <span>{sub.emoji} {sub.name}</span>
+=======
+            <details key={sub.id} className="subject-block" open style={{ '--c': sub.color }}>
+              <summary>
+                <span>{sub.name}</span>
+>>>>>>> 48e7859 (OO)
                 <Bar pct={groupPct(sub.courses, progress, playable)} />
               </summary>
               {openSubs.has(sub.id) &&

@@ -1,6 +1,7 @@
 /**
  * MaÃ®trise, confiance, certification et lacunes.
  *
+<<<<<<< HEAD
  * RÃ¨gles (v3) :
  * - Chaque question a une maÃ®trise de 0 Ã  100 %, calculÃ©e par relecture de son journal (progress.qlog).
  * - Une bonne rÃ©ponse vÃ©rifiÃ©e ajoute un crÃ©dit ; une erreur fait perdre 40 % de la maÃ®trise acquise.
@@ -10,6 +11,17 @@
  * - Une question n'est maÃ®trisÃ©e qu'Ã  100 %.
  * - Une compÃ©tence est maÃ®trisÃ©e (et certifiable) seulement si toutes ses questions sont Ã  100 %.
  * - Un cours est maÃ®trisÃ© Ã  fond si toutes ses questions indexÃ©es sont Ã  100 % (voir courseProgress.js).
+=======
+ * Règles (v3) :
+ * - Chaque question a une maîtrise de 0 à 100 %, calculée par relecture de son journal (progress.qlog).
+ * - Une bonne réponse vérifiée ajoute un crédit ; une erreur fait perdre 40 % de la maîtrise acquise.
+ * - Au plus DAY_CAP bonne réponse par jour compte pour une même question : la maîtrise demande
+ *   des révisions réparties sur plusieurs jours (8 jours minimum pour 100 %), pas une série d'essais.
+ * - L'auto-évaluation peut faire progresser, mais plafonnée à SELF_CAP : elle ne valide jamais seule.
+ * - Une question n'est maîtrisée qu'à 100 %.
+ * - Une compétence est maîtrisée (et certifiable) seulement si toutes ses questions sont à 100 %.
+ * - Un cours est maîtrisé à fond si toutes ses questions indexées sont à 100 % (voir courseProgress.js).
+>>>>>>> 48e7859 (OO)
  */
 import { nextCard } from './srs.js';
 import { PRACTICE_FORMATS } from './formats.js';
@@ -67,6 +79,7 @@ export const LEVELS = [
 export { PRACTICE_FORMATS };
 export const kindOf = (format) => (PRACTICE_FORMATS.includes(format) ? 'practice' : 'theory');
 
+<<<<<<< HEAD
 // ConservÃ©s pour compatibilitÃ© avec les anciens imports (non utilisÃ©s par le calcul v3).
 export const REFERENCE_COUNT = 8;
 export const EVIDENCE_FULL = 2;
@@ -75,6 +88,16 @@ export const GAP_BELOW = 50;      // lacune : maÃ®trise sous ce seuil...
 export const GAP_MIN_EVENTS = 3;  // ...aprÃ¨s au moins 3 rÃ©ponses
 export const UNLOCK = 50;         // seuil de dÃ©blocage des compÃ©tences suivantes
 // Certification : toutes les questions de la compÃ©tence Ã  100 %, rÃ©parties sur plusieurs jours.
+=======
+// Conservés pour compatibilité avec les anciens imports (non utilisés par le calcul v3).
+export const REFERENCE_COUNT = 8;
+export const EVIDENCE_FULL = 2;
+
+export const GAP_BELOW = 50;      // lacune : maîtrise sous ce seuil...
+export const GAP_MIN_EVENTS = 3;  // ...après au moins 3 réponses
+export const UNLOCK = 50;         // seuil de déblocage des compétences suivantes
+// Certification : toutes les questions de la compétence à 100 %, réparties sur plusieurs jours.
+>>>>>>> 48e7859 (OO)
 export const CERT = { mastery: 100, goodDays: 3, practice: 60 };
 export const MAX_LOG = 20;
 export const MAX_HISTORY = 40;
@@ -88,12 +111,25 @@ export const DAY_CAP = 2;         // bonnes rÃ©ponses comptÃ©es au plus par 
 export const SELF_CAP = 0.5;      // plafond de la part auto-Ã©valuÃ©e
 export const WRONG_KEEP = 0.6;    // une erreur conserve 60 % de la maÃ®trise
 
+/** Crédits de maîtrise par bonne réponse. */
+export const CREDIT = { strong: 0.125, ok: 0.075, selfStrong: 0.04, selfOk: 0.02 };
+// 8 bonnes réponses « très bien » sont nécessaires pour 100 % : une seule compte par jour,
+// donc au moins 8 jours distincts pour maîtriser une question à fond.
+export const DAY_CAP = 1;         // bonnes réponses comptées au plus par jour et par question
+export const SELF_CAP = 0.5;      // plafond de la part auto-évaluée
+export const WRONG_KEEP = 0.6;    // une erreur conserve 60 % de la maîtrise
+
 const DAY = 86400000;
 const addDay = (arr = [], day) => (arr.includes(day) ? arr : [...arr, day].slice(-MAX_DAYS));
 
 /**
+<<<<<<< HEAD
  * Valeur d'une rÃ©ponse, entre 0 et 1.
  * Une auto-Ã©valuation est plafonnÃ©e : Â« Compris Â» vaut 0,6 et Â« Presque Â» 0,3.
+=======
+ * Valeur d'une réponse, entre 0 et 1.
+ * Une auto-évaluation est plafonnée : « Compris » vaut 0,6 et « Presque » 0,3.
+>>>>>>> 48e7859 (OO)
  */
 export const SELF_VALUE = { compris: 0.6, presque: 0.3 };
 export function valueOfAnswer(ok, quality, verified = true) {
@@ -105,8 +141,13 @@ export function valueOfAnswer(ok, quality, verified = true) {
 }
 
 /**
+<<<<<<< HEAD
  * MaÃ®trise d'une question (0 Ã  1) Ã  partir de son journal, relu dans l'ordre chronologique.
  * Retourne null si la question n'a jamais Ã©tÃ© travaillÃ©e.
+=======
+ * Maîtrise d'une question (0 à 1) à partir de son journal, relu dans l'ordre chronologique.
+ * Retourne null si la question n'a jamais été travaillée.
+>>>>>>> 48e7859 (OO)
  */
 export function scoreOf(events = []) {
   if (!events.length) return null;
@@ -133,22 +174,38 @@ export function scoreOf(events = []) {
   return Math.min(1, verified + Math.min(self, SELF_CAP));
 }
 
+<<<<<<< HEAD
 /** MaÃ®trise d'une question, de 0 Ã  1 (0 si jamais travaillÃ©e). */
+=======
+/** Maîtrise d'une question, de 0 à 1 (0 si jamais travaillée). */
+>>>>>>> 48e7859 (OO)
 export function questionFraction(qlog = {}, qid) {
   return scoreOf(qlog[qid] ?? []) ?? 0;
 }
 
+<<<<<<< HEAD
 /** MaÃ®trise d'une question en pourcentage entier (100 seulement si elle est vraiment Ã  100 %). */
+=======
+/** Maîtrise d'une question en pourcentage entier (100 seulement si elle est vraiment à 100 %). */
+>>>>>>> 48e7859 (OO)
 export function questionPct(progress, qid) {
   return Math.floor(100 * questionFraction(progress.qlog, qid));
 }
 
+<<<<<<< HEAD
 /** Vrai si la question est maÃ®trisÃ©e Ã  100 %. */
+=======
+/** Vrai si la question est maîtrisée à 100 %. */
+>>>>>>> 48e7859 (OO)
 export function isQuestionMastered(progress, qid) {
   return questionFraction(progress.qlog, qid) >= 1;
 }
 
+<<<<<<< HEAD
 /** Moyenne des maÃ®trises d'une liste de questions (0 Ã  1), Ã©ventuellement filtrÃ©e par nature. */
+=======
+/** Moyenne des maîtrises d'une liste de questions (0 à 1), éventuellement filtrée par nature. */
+>>>>>>> 48e7859 (OO)
 function meanFraction(questionIds, qlog, kind) {
   if (!questionIds.length) return 0;
   let sum = 0;
@@ -267,8 +324,13 @@ export function buildStats(skills, bank, progress) {
 }
 
 /**
+<<<<<<< HEAD
  * XP d'une rÃ©ponse, selon la maÃ®trise de la question avant la rÃ©ponse.
  * Question nouvelle : Ã—1,5 ; question dÃ©jÃ  maÃ®trisÃ©e : Ã—0,5. Une erreur rapporte XP_WRONG.
+=======
+ * XP d'une réponse, selon la maîtrise de la question avant la réponse.
+ * Question nouvelle : ×1,5 ; question déjà maîtrisée : ×0,5. Une erreur rapporte XP_WRONG.
+>>>>>>> 48e7859 (OO)
  */
 export function xpForAnswer(q, ok, events = [], verified = true) {
   if (!ok) return XP_WRONG;
@@ -319,7 +381,11 @@ export function recordAnswer(progress, bank, q, ok, quality, format, verified = 
 
   rec.history = [...(rec.history ?? []), { t: now, m: s.mastery }].slice(-MAX_HISTORY);
   const practiceOk = !s.hasPractice || s.practice >= CERT.practice;
+<<<<<<< HEAD
   // Certification : toutes les questions Ã  100 %, sur au moins CERT.goodDays jours diffÃ©rents.
+=======
+  // Certification : toutes les questions à 100 %, sur au moins CERT.goodDays jours différents.
+>>>>>>> 48e7859 (OO)
   if (!rec.certified && s.allMastered && (rec.goodDays?.length ?? 0) >= CERT.goodDays && practiceOk) {
     rec.certified = now;
   }

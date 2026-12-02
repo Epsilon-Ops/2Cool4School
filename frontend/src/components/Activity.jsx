@@ -168,7 +168,7 @@ export function speak(text, lang = 'fr-FR') {
   window.speechSynthesis.speak(u);
 }
 
-function AudioButton({ audio, label = '🔊 Écouter' }) {
+function AudioButton({ audio, label = 'Écouter' }) {
   if (!audio) return null;
   return (
     <button type="button" className="audio-btn" onClick={() => speak(audio.text, audio.lang)}>
@@ -918,9 +918,9 @@ function SpeakRecognized({ ex, done, onResult, Rec }) {
       <Block label="À dire">{ex.target}</Block>
       <div className="speak-row">
         <button type="button" className={`mic ${listening ? 'on' : ''}`} disabled={done} onClick={listening ? stop : start}>
-          {listening ? '⏹ Arrêter' : '🎤 Parler'}
+          {listening ? 'Arrêter' : 'Parler'}
         </button>
-        <AudioButton audio={{ text: ex.target, lang: ex.lang }} label="🔊 Écouter le modèle" />
+        <AudioButton audio={{ text: ex.target, lang: ex.lang }} label="Écouter le modèle" />
       </div>
       <input
         className="text-answer"

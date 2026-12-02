@@ -171,8 +171,8 @@ function Mistakes({ lens }) {
     <ul className="lens-cards mistakes">
       {items.map((m, i) => (
         <li key={i}>
-          <p><span className="fb-bad">✗ {m.wrong}</span></p>
-          <p><span className="fb-ok">✓ {m.right}</span></p>
+          <p><span className="fb-bad">Faux : {m.wrong}</span></p>
+          <p><span className="fb-ok">Juste : {m.right}</span></p>
           {m.why && <p className="muted small">{m.why}</p>}
         </li>
       ))}

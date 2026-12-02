@@ -123,8 +123,8 @@ export default function SkillTree({
             <span className="unit-code">{sub.code}</span>
             <h2>
               <button type="button" className="unit-toggle" aria-expanded={isOpen} aria-controls={bodyId}>
-                <span>{locked ? '🔒 ' : ''}{sub.emoji} {sub.name}</span>
-                <span className="chev" aria-hidden="true">▾</span>
+                <span>{sub.name}</span>
+                <span className="chev" aria-hidden="true" />
               </button>
             </h2>
             <p>{sub.description}</p>
@@ -187,7 +187,7 @@ export default function SkillTree({
       <nav className="unit-nav" aria-label="Catégories">
         {categories.map((cat) => (
           <a key={cat.id} href={`#cat-${cat.id}`} style={{ '--c': cat.color }} onClick={() => openCat(cat.id)}>
-            {cat.emoji} {cat.label}
+            {cat.label}
           </a>
         ))}
       </nav>
@@ -207,9 +207,9 @@ export default function SkillTree({
                 aria-controls={`cat-body-${cat.id}`}
                 onClick={() => toggleCat(cat.id)}
               >
-                <span>{cat.emoji} {cat.label}</span>
+                <span>{cat.label}</span>
                 <span className="cat-count">{withContent}/{list.length} avec contenu</span>
-                <span className="chev" aria-hidden="true">▾</span>
+                <span className="chev" aria-hidden="true" />
               </button>
             </h2>
             <div id={`cat-body-${cat.id}`} className="cat-body" hidden={!isCatOpen}>
@@ -225,6 +225,7 @@ export default function SkillTree({
           subjectName={selected.subjectName}
           status={statusOf(selected)}
           stats={st(selected.id)}
+          questions={bank.filter((q) => q.skill === selected.id)}
           guided={guided}
           prereqs={(selected.prereq ?? []).map((p) => ({
             id: p,
@@ -324,10 +325,10 @@ function PathBlock({ group, st, statusOf, nextId, selectedId, onSelect, color })
                 </svg>
               )}
               <span className="node-icon">
-                {status === 'paused' ? '⏸' : status === 'locked' ? '🔒'
-                  : status === 'acquired' ? '★'
+                {status === 'paused' ? 'Pause' : status === 'locked' ? ''
+                  : status === 'acquired' ? 'OK'
                   : status === 'soon' ? '…'
-                  : m > 0 ? `${m}%` : '▶'}
+                  : m > 0 ? `${m}%` : 'Go'}
               </span>
               {isNext && <span className="bubble">{m > 0 ? 'Continuer' : 'Commencer'}</span>}
               <span className="node-label">{s.short ?? s.name}</span>

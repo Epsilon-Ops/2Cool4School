@@ -7,7 +7,11 @@ import { shuffle } from '../engine/random.js';
 import { availableFormats, buildExercise, FORMAT_LABELS, explainOf } from '../engine/formats.js';
 import { xpForAnswer, questionPct } from '../engine/mastery.js';
 
+<<<<<<< HEAD
 /** Exercice pour la question q. En répétition, `pref` impose le format s'il existe pour cette question. */
+=======
+/** Exercice pour la question q. `pref` impose le format s'il existe pour cette question, sinon tirage au sort. */
+>>>>>>> 48e7859 (OO)
 function makeExercise(q, pref = null) {
   if (!q) return null;
   const formats = availableFormats(q);
@@ -23,6 +27,7 @@ function revealOf(ex, q) {
 const EMPTY_MESSAGE = {
   reprise: 'Aucune erreur à reprendre pour lâ€™instant, bravo !',
   assimilation: 'Aucune lacune détectée pour le moment.',
+  repeat: 'Aucune question sélectionnée.',
 };
 
 /**
@@ -32,10 +37,17 @@ const EMPTY_MESSAGE = {
  * skill = { id, name, color, review?, mix? } ; review pour les révisions dues, mix pour le mélange.
  */
 export default function Session({ skill, bank, config, progress, stats, onAnswer, onExit }) {
+<<<<<<< HEAD
   // Mode répétition : format imposé et ordre choisi. Entraînement : format tiré au sort, ordre aléatoire.
   const repeat = Boolean(config.repeat);
   const prefFormat = repeat ? config.format ?? null : null;
+=======
+  // Mode répétition : questions choisies par l'élève, chacune avec son format (ou aléatoire).
+  const picks = config.picks ?? null;
+  const formatFor = (q) => picks?.find((p) => p.id === q.id)?.format ?? null;
+>>>>>>> 48e7859 (OO)
   const [queue, setQueue] = useState(() => {
+    if (picks) return picks.map((p) => bank.find((q) => q.id === p.id)).filter(Boolean);
     const isGlobal = Boolean(skill.review || skill.mix);
     const due = skill.review ? dueQuestions(bank, progress) : [];
     const base = skill.questionIds ? bank.filter((q) => skill.questionIds.includes(q.id)) : bank;
@@ -71,7 +83,11 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
     });
   });
   const [idx, setIdx] = useState(0);
+<<<<<<< HEAD
   const [ex, setEx] = useState(() => makeExercise(queue[0], prefFormat));
+=======
+  const [ex, setEx] = useState(() => makeExercise(queue[0], formatFor(queue[0])));
+>>>>>>> 48e7859 (OO)
   const [feedback, setFeedback] = useState(null);
   const [results, setResults] = useState([]); // premières tentatives : { ok }
   const [xp, setXp] = useState(0);
@@ -126,7 +142,11 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
       return;
     }
     setIdx(idx + 1);
+<<<<<<< HEAD
     setEx(makeExercise(queue[idx + 1], prefFormat));
+=======
+    setEx(makeExercise(queue[idx + 1], formatFor(queue[idx + 1])));
+>>>>>>> 48e7859 (OO)
     setFeedback(null);
   }
 
@@ -191,7 +211,11 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
               <ol className="correction">
                 {log.map((l, i) => (
                   <li key={i} className={l.ok ? 'good' : 'bad'}>
+<<<<<<< HEAD
                     <b>{l.ok ? 'âœ“' : 'âœ—'} <MathText text={l.ex.prompt} /></b>
+=======
+                    <b>{l.ok ? 'Juste · ' : 'Faux · '}<MathText text={l.ex.prompt} /></b>
+>>>>>>> 48e7859 (OO)
                     <span>Réponse : <MathText text={revealOf(l.ex, l.q)} /></span>
                     <p><MathText text={explainOf(l.ex, config.explain)} /></p>
                   </li>
@@ -211,11 +235,19 @@ export default function Session({ skill, bank, config, progress, stats, onAnswer
   return (
     <div className={`session ${feedback ? 'has-feedback' : ''}`} style={{ '--c': skill.color }}>
       <div className="session-top">
+<<<<<<< HEAD
         <button className="close" onClick={onExit} aria-label="Quitter">âœ•</button>
         <div className="bar" role="progressbar" aria-valuenow={Math.round(pct)} aria-valuemin={0} aria-valuemax={100}>
           <div style={{ width: `${pct}%` }} />
         </div>
         {combo >= 2 && <span key={combo} className="combo">ðŸ”¥ {combo}</span>}
+=======
+        <button className="close" onClick={onExit} aria-label="Quitter"><span className="cross" aria-hidden="true" /></button>
+        <div className="bar" role="progressbar" aria-valuenow={Math.round(pct)} aria-valuemin={0} aria-valuemax={100}>
+          <div style={{ width: `${pct}%` }} />
+        </div>
+        {combo >= 2 && <span key={combo} className="combo">Série {combo}</span>}
+>>>>>>> 48e7859 (OO)
         {left !== null && (
           <span className="timer">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span>
         )}
