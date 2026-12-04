@@ -1,0 +1,95 @@
+{
+    "id": "lifapc-intro-2",
+    "subject": "lifapc",
+    "subjectName": "Algorithmique, Programmation et Complexité",
+    "skill": "lifapc.intro",
+    "title": "Conception et analyse des algorithmes",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "lifapc_015_conception",
+        "title": "I. Étapes de conception et de résolution d'un problème"
+      },
+      {
+        "id": "lifapc_016_specification",
+        "title": "II. Modélisation, formalisation et spécification d'un problème"
+      },
+      {
+        "id": "lifapc_017_algorithme",
+        "title": "III. Définition d'un algorithme et construction d'une solution"
+      },
+      {
+        "id": "lifapc_018_correction",
+        "title": "IV. Correction d'un algorithme et preuve de terminaison"
+      },
+      {
+        "id": "lifapc_019_preuve_tri",
+        "title": "V. Preuve de correction d'un algorithme de tri par diminution des inversions"
+      },
+      {
+        "id": "lifapc_020_calculabilite",
+        "title": "VI. Problème de l'arrêt et limites de la calculabilité"
+      },
+      {
+        "id": "lifapc_021_complexite",
+        "title": "VII. Analyse de la complexité et mesure des ressources"
+      },
+      {
+        "id": "lifapc_022_modele_ram",
+        "title": "VIII. Modèle RAM et calcul du temps d'exécution"
+      },
+      {
+        "id": "lifapc_023_taille_entree",
+        "title": "IX. Notion de taille des données en entrée"
+      },
+      {
+        "id": "lifapc_024_cas_complexite",
+        "title": "X. Complexité au pire, au mieux et en moyenne"
+      },
+      {
+        "id": "lifapc_025_asymptotique",
+        "title": "XI. Comportement et efficacité asymptotiques des algorithmes"
+      },
+      {
+        "id": "lifapc_026_notations",
+        "title": "XII. Notations asymptotiques : O, Ω, Θ et o"
+      },
+      {
+        "id": "lifapc_027_ordres_grandeur",
+        "title": "XIII. Ordres de grandeur et classes de complexité"
+      },
+      {
+        "id": "lifapc_028_classification",
+        "title": "XIV. Classification des algorithmes : complexités polynomiales et exponentielles"
+      },
+      {
+        "id": "lifapc_029_problemes",
+        "title": "XIV. Problèmes d'extraction et problèmes d'existence"
+      },
+      {
+        "id": "lifapc_030_classes_p_np",
+        "title": "XIV. Classes de complexité P et NP"
+      },
+      {
+        "id": "lifapc_031_verification",
+        "title": "XIV. Certificats et vérification polynomiale des solutions"
+      },
+      {
+        "id": "lifapc_032_np_complet",
+        "title": "XIV. NP-complétude, réductions polynomiales et problème SAT"
+      },
+      {
+        "id": "lifapc_033_difficulte",
+        "title": "XIV. Problèmes difficiles et stratégies alternatives de résolution"
+      },
+      {
+        "id": "lifapc_034_heuristiques",
+        "title": "XIV. Heuristiques, méthodes approchées et réduction de la combinatoire"
+      }
+    ],
+    "chapter": "Module Général",
+    "chapterOrder": 1,
+    "order": 2,
+    "sublist":[
+    ]
+  }

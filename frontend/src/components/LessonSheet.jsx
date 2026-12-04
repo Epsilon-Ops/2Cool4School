@@ -84,7 +84,7 @@ export default function LessonSheet({
           <div><span>Théorie</span><b>{events ? `${theory} %` : '? %'}</b></div>
           <div><span>Pratique</span><b>{hasPractice && events ? `${practice} %` : '? %'}</b></div>
           <div><span>Confiance</span><b>{confidenceLabel} · {confidence} %</b></div>
-          <div><span>Fraîcheur</span><b>{staleDays === null ? '? %' : staleDays === 0 ? 'aujourd\'hui' : `${staleDays} j`}</b></div>
+          <div><span>Fraîcheur</span><b>{staleDays === null ? '? %' : staleDays === 0 ? 'Aujourd\'hui' : `${staleDays} j`}</b></div>
           <div><span>Risque d'oubli</span><b>{risk ?? '? %'}</b></div>
         </div>
         <p className="insight">{insight}</p>

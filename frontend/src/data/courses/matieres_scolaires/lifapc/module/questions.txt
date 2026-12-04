@@ -1,0 +1,745 @@
+PARTIE I — Connaissances, définitions et notions fondamentales
+Thème 1 : Outils de preuve des algorithmes
+
+Objectif : maîtriser le vocabulaire et les principes fondamentaux de la preuve de correction.
+
+1. [+] Facile Définir ce qu'est une assertion dans un algorithme.
+
+2. [+] Facile Quel est le rôle d'une instruction assert dans un programme ?
+
+3. [+] Facile Définir une précondition et expliquer à quel moment elle doit être vérifiée.
+
+4. Facile Définir une postcondition et expliquer ce qu'elle permet de garantir.
+
+5. Intermédiaire Quelle différence existe-t-il entre une assertion, une précondition et une postcondition ?
+
+6. Facile Qu'appelle-t-on un invariant de boucle ?
+
+7. Intermédiaire Citer les principales propriétés qu'un invariant de boucle doit respecter pour permettre une preuve de correction.
+
+8. Intermédiaire Qu'est-ce qu'un raisonnement par récurrence ? Présenter ses différentes étapes.
+
+9. Intermédiaire Pourquoi le raisonnement par récurrence est-il particulièrement adapté à la preuve des algorithmes récursifs ?
+
+10. Intermédiaire Qu'appelle-t-on la correction d'un algorithme ?
+
+11. Difficile Distinguer la correction partielle de la terminaison d'un algorithme.
+
+12. Intermédiaire Pourquoi faut-il vérifier que les instructions de branchement couvrent tous les cas possibles ?
+
+13. Intermédiaire Quelles sont les deux grandes familles de techniques de preuve présentées dans le cours ?
+
+14. Difficile Expliquer le lien entre invariant de boucle et raisonnement par récurrence.
+
+15. Difficile Pourquoi une preuve de correction doit-elle prendre en compte aussi bien le résultat produit que la terminaison du programme ?
+Thème 2 : Algorithmes itératifs et récursifs
+
+16. Facile Définir un algorithme itératif.
+
+17. Facile Définir un algorithme récursif.
+
+18. Intermédiaire Identifier les principales caractéristiques d'une boucle tantque.
+
+19. Intermédiaire Quel est le rôle d'une condition d'arrêt dans un algorithme itératif ?
+
+20. Intermédiaire Quel est le rôle du cas d'arrêt dans un algorithme récursif ?
+
+21. Intermédiaire Comparer le mécanisme de répétition d'un algorithme itératif à celui d'un algorithme récursif.
+
+22. Difficile Expliquer pourquoi un algorithme récursif nécessite généralement une démonstration de correction fondée sur la récurrence.
+
+23. Difficile Quelles sont les conséquences possibles de l'absence d'une condition d'arrêt dans un algorithme récursif ?
+
+24. Difficile Expliquer pourquoi une boucle dont la condition d'arrêt ne peut jamais être satisfaite est incorrecte du point de vue de la terminaison.
+
+25. Difficile Peut-on démontrer la correction d'un algorithme récursif sans vérifier la correction de ses appels récursifs ? Justifier.
+PARTIE II — Compréhension et démonstration des algorithmes itératifs
+Thème 3 : Étude de la procédure rechercheDansSequence
+
+On considère l'algorithme suivant :
+text
+
+procédure rechercheDansSequence(s, e)
+
+i ← 1
+b ← faux
+
+tantque (i ≤ taille(s)) et (e ≠ s[i]) faire
+    i++
+fintantque
+
+si i ≤ taille(s) alors
+    b ← vrai
+finsi
+
+26. Facile Quel est l'objectif de cette procédure ?
+
+27. Facile Quel est le rôle de la variable i ?
+
+28. Facile Quel est le rôle de la variable booléenne b ?
+
+29. Intermédiaire Pourquoi initialise-t-on i à 1 ?
+
+30. Intermédiaire Pourquoi initialise-t-on b à faux ?
+
+31. Intermédiaire Expliquer le fonctionnement de la condition composée de la boucle.
+
+32. Intermédiaire Dans quelles circonstances la boucle s'arrête-t-elle ?
+
+33. Intermédiaire Pourquoi l'ordre des deux conditions dans le tantque est-il important pour éviter un accès invalide à la séquence ?
+
+34. Intermédiaire Expliquer ce qui se produit lorsque l'élément recherché se trouve à la première position.
+
+35. Intermédiaire Expliquer ce qui se produit lorsque l'élément recherché se trouve à la dernière position.
+
+36. Intermédiaire Que se passe-t-il lorsque l'élément recherché n'existe pas dans la séquence ?
+
+37. Difficile Pourquoi la variable i peut-elle prendre une valeur supérieure à la taille de la séquence ?
+
+38. Difficile Montrer pourquoi la postcondition de cet algorithme est respectée.
+
+39. Difficile Déterminer si la procédure fonctionne correctement lorsque la séquence est vide. Justifier.
+
+40. Difficile Quelle modification faudrait-il apporter si les positions de la séquence commençaient à 0 plutôt qu'à 1 ?
+Thème 4 : Invariant et preuve de correction
+
+L'invariant étudié dans le cours est :
+
+    Au k-ième passage éventuel dans la boucle, k = i et pour tout j tel que 1 ≤ j inférieur à k, on a s[j] ≠ e.
+
+41. Intermédiaire Reformuler cet invariant avec vos propres mots.
+
+42. Intermédiaire Pourquoi l'invariant ne porte-t-il que sur les positions strictement inférieures à k ?
+
+43. Difficile Démontrer que l'invariant est vrai lors de la première entrée dans la boucle.
+
+44. Difficile Démontrer que si l'invariant est vrai au passage K, il reste vrai au passage K+1.
+
+45. Difficile Quel rôle joue la condition e ≠ s[i] dans la démonstration de conservation de l'invariant ?
+
+46. Difficile Pourquoi la condition i ≤ taille(s) intervient-elle dans la preuve de l'invariant ?
+
+47. Difficile Expliquer comment l'invariant permet de démontrer que l'élément recherché n'existe pas lorsque la boucle s'arrête avec i > taille(s).
+
+48. Difficile Expliquer comment l'invariant et la condition d'arrêt permettent de démontrer que l'élément recherché se trouve bien à la position i lorsque i ≤ taille(s).
+
+49. Difficile Pourquoi la seule vérification de l'initialisation et de la conservation de l'invariant ne suffit-elle pas à démontrer la correction complète de la procédure ?
+
+50. Niveau examen universitaire Rédiger une preuve complète de correction de la procédure rechercheDansSequence, depuis la précondition jusqu'à la postcondition.
+Thème 5 : Terminaison des algorithmes itératifs
+
+51. Intermédiaire Pourquoi est-il nécessaire de démontrer qu'une boucle termine ?
+
+52. Intermédiaire Quel rôle joue l'incrémentation de i dans la terminaison de la recherche séquentielle ?
+
+53. Difficile Démontrer que la procédure de recherche ne peut pas exécuter une infinité d'itérations.
+
+54. Difficile Identifier une fonction de terminaison adaptée à cet algorithme et expliquer pourquoi elle convient.
+
+55. Difficile Que se passerait-il si l'instruction i++ était supprimée ?
+
+56. Difficile Que se passerait-il si i était décrémenté à chaque itération ?
+
+57. Niveau examen universitaire Expliquer pourquoi une preuve complète de correction d'une boucle comporte trois aspects : initialisation, conservation de l'invariant et sortie de boucle, auxquels s'ajoute la preuve de terminaison.
+PARTIE III — Algorithmes récursifs et tri fusion
+Thème 6 : Principes de correction récursive
+
+58. Facile Quel est le principe général du tri fusion ?
+
+59. Facile Quel est le rôle du paramètre p dans la procédure TriFusionRec ?
+
+60. Facile Quel est le rôle du paramètre r ?
+
+61. Intermédiaire Quel est le rôle de la variable q ?
+
+62. Intermédiaire Pourquoi le tri fusion divise-t-il le tableau en deux parties ?
+
+63. Intermédiaire Pourquoi les deux appels récursifs sont-ils effectués avant l'appel à Fusionner ?
+
+64. Intermédiaire Quel est le rôle de la procédure Fusionner(tab,p,q,r) ?
+
+65. Intermédiaire Pourquoi l'algorithme ne réalise-t-il aucun appel récursif lorsque p = r ?
+
+66. Intermédiaire Quel est le rôle du cas de base dans la preuve de correction du tri fusion ?
+
+67. Difficile Pourquoi les sous-tableaux obtenus par division doivent-ils être strictement plus petits que le tableau initial ?
+
+68. Difficile Expliquer pourquoi la correction du tri fusion dépend de la correction de la procédure de fusion.
+
+69. Difficile Que signifie démontrer la correction du tri fusion pour un tableau de taille m+1 en supposant qu'il est correct pour une taille m ?
+
+70. Niveau examen universitaire Présenter une preuve complète par récurrence de la correction du tri fusion, en précisant l'hypothèse nécessaire concernant la procédure de fusion.
+Thème 7 : Analyse détaillée de la récurrence du tri fusion
+
+On considère :
+T(1)=C1
+T(1)=C1​
+
+et, pour n≥2
+n≥2 :
+T(n)=2T(n/2)+Θ(n)
+T(n)=2T(n/2)+Θ(n)
+
+71. Facile Que représente la fonction T(n)
+T(n) ?
+
+72. Facile Pourquoi la complexité du cas de base est-elle considérée comme constante ?
+
+73. Intermédiaire Pourquoi retrouve-t-on deux occurrences de T(n/2)
+T(n/2) dans l'équation ?
+
+74. Intermédiaire Quel est le coût associé à la fusion de deux sous-tableaux de taille totale n ?
+
+75. Intermédiaire Identifier les différentes opérations qui contribuent au coût d'un appel de TriFusionRec.
+
+76. Difficile Pourquoi le coût de fusion est-il considéré comme linéaire en n ?
+
+77. Difficile Expliquer pourquoi les coûts constants liés aux initialisations et aux comparaisons d'indices ne changent pas la complexité asymptotique finale.
+
+78. Difficile Pourquoi la profondeur de récursion du tri fusion est-elle logarithmique ?
+
+79. Difficile Pourquoi le coût total du tri fusion peut-il être étudié en examinant les coûts associés à chaque niveau de récursion ?
+
+80. Niveau examen universitaire Démontrer que le tri fusion possède une complexité temporelle en Θ(nlog⁡2n)
+Θ(nlog2​n).
+PARTIE IV — Complexité et équations de récurrence
+Thème 8 : Fondements de l'analyse de complexité
+
+81. Facile Définir la complexité temporelle d'un algorithme.
+
+82. Facile Que représente la notation Θ(n)
+Θ(n) ?
+
+83. Intermédiaire Quelle différence existe-t-il entre un coût constant et un coût linéaire ?
+
+84. Intermédiaire Pourquoi la complexité d'un algorithme récursif est-elle généralement décrite par une équation de récurrence ?
+
+85. Intermédiaire Expliquer le principe de la décomposition d'un problème en sous-problèmes.
+
+86. Intermédiaire Quel est le rôle du paramètre a
+a dans la récurrence générale du cours ?
+
+87. Intermédiaire Quel est le rôle du paramètre b
+b ?
+
+88. Intermédiaire Que représente la fonction f(n)
+f(n) ?
+
+89. Difficile Pourquoi le coût de recomposition doit-il être pris en compte dans le calcul de la complexité ?
+
+90. Difficile Distinguer le coût total des appels récursifs du coût des opérations exécutées en dehors de ces appels.
+Thème 9 : Méthode de développement itératif
+
+91. Intermédiaire En quoi consiste la méthode de développement itératif d'une équation de récurrence ?
+
+92. Intermédiaire Pourquoi développe-t-on plusieurs fois la relation de récurrence avant d'obtenir une formule générale ?
+
+93. Difficile Pour la récurrence du tri fusion, calculer T(n)
+T(n) après une première substitution.
+
+94. Difficile Effectuer une deuxième substitution et identifier les termes obtenus.
+
+95. Difficile Déterminer l'expression générale de T(n)
+T(n) après k développements.
+
+96. Difficile Pourquoi pose-t-on k=log⁡2(n)
+k=log2​(n) lorsque n est une puissance de 2 ?
+
+97. Difficile Expliquer pourquoi 2k=n
+2k=n et n/2k=1
+n/2k=1 permettent d'atteindre le cas de base.
+
+98. Difficile Pourquoi obtient-on un coût de l'ordre de n
+n à chaque niveau du développement du tri fusion ?
+
+99. Niveau examen universitaire Résoudre intégralement la récurrence du tri fusion par développement itératif et justifier chaque transformation.
+Thème 10 : Théorème Master
+
+On considère la récurrence :
+T(n)=aT(n/b)+f(n)
+T(n)=aT(n/b)+f(n)
+
+avec a≥1
+a≥1 et b>1
+b>1.
+
+100. [+] Facile Énoncer le théorème Master.
+
+101. [+] Facile Quelle est la signification des paramètres a
+a, b
+b et f(n)
+f(n) ?
+
+102. Intermédiaire Quelle quantité doit-on calculer pour appliquer le théorème Master ?
+
+103. Intermédiaire Expliquer la signification de log⁡b(a)
+logb​(a).
+
+104. Intermédiaire Présenter les trois cas du théorème Master.
+
+105. Intermédiaire Dans quelles circonstances le coût extérieur à la récursion est-il négligeable devant le coût des appels récursifs ?
+
+106. Difficile Expliquer la différence entre le premier et le deuxième cas du théorème Master.
+
+107. Difficile Pourquoi le deuxième cas exige-t-il une condition de régularité sur f(n)
+f(n) ?
+
+108. Difficile Expliquer pourquoi le troisième cas correspond à une situation où le coût extérieur domine celui de la récursion.
+
+109. Difficile Pourquoi est-il important de vérifier toutes les conditions d'un cas avant d'appliquer le théorème Master ?
+
+110. Niveau examen universitaire Présenter une méthode rigoureuse permettant de déterminer le cas du théorème Master applicable à une récurrence donnée.
+PARTIE V — Questions pièges et affirmations à analyser
+
+Objectif : détecter les confusions classiques et les raisonnements incomplets.
+
+Pour chaque affirmation, dire si elle est vraie ou fausse et justifier précisément.
+
+111. Difficile « Si un algorithme possède un invariant de boucle, alors il est nécessairement correct. »
+
+112. Difficile « Il suffit de vérifier l'invariant au début et à la fin de la boucle pour prouver sa conservation. »
+
+113. Difficile « Un algorithme qui produit toujours le bon résultat est nécessairement correct, même s'il ne termine pas. »
+
+114. Difficile « Si la condition d'arrêt d'une boucle est fausse au départ, le corps de la boucle sera exécuté une fois. »
+
+115. Difficile « Dans la recherche séquentielle, si l'indice dépasse la taille du tableau, cela signifie que l'algorithme a rencontré une erreur. »
+
+116. Difficile « L'invariant de recherche affirme que l'élément recherché est absent de toute la séquence pendant l'exécution de la boucle. »
+
+117. Difficile « Pour prouver la correction du tri fusion, il suffit de démontrer que les deux appels récursifs sont corrects. »
+
+118. Difficile « Un tableau de taille 1 doit être divisé en deux sous-tableaux pour être trié. »
+
+119. Difficile « La complexité du tri fusion est Θ(n)
+Θ(n), car chaque fusion coûte un temps linéaire. »
+
+120. Difficile « Une récursion qui divise la taille du problème par deux possède toujours une complexité logarithmique. »
+
+121. Difficile « Dans une équation de récurrence, le paramètre a représente le nombre de divisions réalisées. »
+
+122. Difficile « Si f(n)=Θ(n)
+f(n)=Θ(n), alors la complexité de toute récurrence est nécessairement Θ(n)
+Θ(n). »
+
+123. Difficile « Le théorème Master peut être appliqué sans tenir compte de la valeur de a. »
+
+124. Difficile « Dans le premier cas du théorème Master, le coût de décomposition et de recomposition domine le coût récursif. »
+
+125. Niveau examen universitaire « Pour résoudre une récurrence, il est toujours possible d'utiliser directement le théorème Master, même si les sous-problèmes n'ont pas tous la même taille. » Justifier et préciser les limites de la méthode.
+PARTIE VI — Exercices de mise en situation
+Thème 11 : Situations autour des algorithmes itératifs
+
+126. Intermédiaire Un étudiant développe une fonction de recherche dans une séquence. Il initialise l'indice à 1 et parcourt les éléments jusqu'à trouver la valeur recherchée.
+
+    Identifier le type d'algorithme.
+
+    Proposer un invariant adapté.
+
+    Expliquer comment vérifier son initialisation.
+
+    Décrire sa conservation.
+
+    Justifier la terminaison.
+
+127. Difficile Une fonction de recherche renvoie faux alors que l'élément existe dans le tableau.
+
+    Identifier les causes possibles.
+
+    Expliquer quelles erreurs d'initialisation pourraient produire ce résultat.
+
+    Examiner l'importance de la condition du tantque.
+
+    Proposer une démarche de vérification de la correction.
+
+128. Difficile Un programmeur oublie d'incrémenter l'indice à l'intérieur d'une boucle.
+
+    Quelle propriété de l'algorithme est compromise ?
+
+    Pourquoi l'invariant peut-il rester vrai malgré cette erreur ?
+
+    Comment démontrer que la procédure ne termine pas dans certains cas ?
+
+    Quelle modification permettrait de corriger le problème ?
+
+129. Difficile On souhaite rechercher une valeur dans une séquence contenant plusieurs occurrences de cette valeur.
+
+    Quelle position l'algorithme présenté renvoie-t-il ?
+
+    Pourquoi ?
+
+    Faut-il modifier l'invariant pour rechercher la dernière occurrence ?
+
+    Quelles modifications apporter à la condition de boucle ?
+
+130. Niveau examen universitaire Un algorithme de recherche est modifié afin de compter le nombre d'occurrences d'un élément.
+
+    Proposer les variables nécessaires.
+
+    Construire un invariant.
+
+    Démontrer l'initialisation.
+
+    Démontrer la conservation.
+
+    Établir la postcondition.
+
+    Démontrer la terminaison.
+
+Thème 12 : Situations autour de la récursion
+
+131. Intermédiaire Une équipe de développement souhaite trier un tableau de plusieurs milliers d'éléments avec le tri fusion.
+
+    Décrire le fonctionnement de l'algorithme.
+
+    Identifier les appels récursifs.
+
+    Expliquer le rôle de la fusion.
+
+    Justifier la présence d'un cas de base.
+
+132. Difficile Un développeur inverse les deux appels récursifs du tri fusion et effectue la fusion avant leur exécution.
+
+    La procédure reste-t-elle correcte ?
+
+    Quelles propriétés doivent être respectées avant la fusion ?
+
+    Expliquer les conséquences de cette modification.
+
+133. Difficile Un tableau est divisé en deux parties dont les tailles ne sont pas exactement égales.
+
+    Est-il encore possible de démontrer la correction du tri fusion ?
+
+    Comment adapter le raisonnement par récurrence ?
+
+    Quelle incidence cette modification peut-elle avoir sur la récurrence de complexité ?
+
+134. Difficile Une procédure récursive fonctionne correctement pour les tableaux de taille 1, mais échoue pour les tableaux de taille 2.
+
+    Pourquoi la seule vérification du cas de base est-elle insuffisante ?
+
+    Quel rôle joue l'hypothèse de récurrence ?
+
+    Quelles étapes de la démonstration doivent être examinées ?
+
+135. Niveau examen universitaire Une application utilise une stratégie diviser pour régner pour résoudre un problème de grande taille. Elle divise chaque problème en plusieurs sous-problèmes et rassemble ensuite les résultats.
+
+    Identifier les paramètres de la récurrence.
+
+    Construire l'équation de complexité.
+
+    Expliquer le rôle de chaque terme.
+
+    Proposer une preuve de correction.
+
+    Déterminer les informations nécessaires pour analyser la terminaison.
+
+PARTIE VII — Exercices de calcul et applications numériques
+Partie particulièrement importante
+
+Les exercices suivants couvrent les calculs de profondeur récursive, les équations de récurrence, les coûts par niveau, le théorème Master et les applications numériques.
+Thème 13 : Calculs simples et conversions
+
+136. Facile Un algorithme divise un problème de taille 64 en deux sous-problèmes de même taille à chaque appel.
+
+    Calculer la taille des sous-problèmes après un appel.
+
+    Calculer la taille après deux appels successifs.
+
+    Déterminer le nombre de divisions nécessaires pour atteindre une taille de 1.
+
+    En déduire la profondeur de récursion.
+
+137. Facile Un algorithme divise un problème de taille 256 par un facteur 2 à chaque étape.
+
+    Combien d'étapes sont nécessaires pour atteindre une taille de 1 ?
+
+    Calculer log⁡2(256)
+    log2​(256).
+
+    Interpréter le résultat obtenu.
+
+138. Facile Un algorithme divise un problème de taille 729 par 3 à chaque appel.
+
+    Calculer la taille après trois divisions.
+
+    Déterminer le nombre d'étapes pour atteindre 1.
+
+    Calculer log⁡3(729)
+    log3​(729).
+
+139. Facile Calculer les valeurs suivantes :
+
+    log⁡2(32)
+    log2​(32)
+
+    log⁡2(128)
+    log2​(128)
+
+    log⁡2(1024)
+    log2​(1024)
+
+    log⁡3(81)
+    log3​(81)
+
+    log⁡3(243)
+    log3​(243)
+
+    log⁡4(256)
+    log4​(256)
+
+140. Intermédiaire Un algorithme récursif divise un problème de taille 4096 en deux parties égales.
+
+    Déterminer la profondeur de récursion.
+
+    Calculer le nombre de feuilles de l'arbre récursif.
+
+    Déterminer le nombre total de nœuds de l'arbre.
+
+    Expliquer le lien entre la profondeur et le nombre de feuilles.
+
+Thème 14 : Calculs de récurrences simples
+
+141. Intermédiaire On considère :
+T(n)=T(n/2)+1
+T(n)=T(n/2)+1
+
+avec T(1)=1
+T(1)=1 et n une puissance de 2.
+
+    Développer la récurrence sur trois niveaux.
+
+    Déterminer le nombre de niveaux.
+
+    Calculer la complexité asymptotique.
+
+    Interpréter le résultat.
+
+142. Intermédiaire On considère :
+T(n)=T(n/2)+n
+T(n)=T(n/2)+n
+
+avec T(1)=1
+T(1)=1.
+
+    Développer l'équation une première fois.
+
+    Effectuer une deuxième substitution.
+
+    Identifier la suite des coûts associés aux différents niveaux.
+
+    Calculer la complexité asymptotique.
+
+143. Intermédiaire On considère :
+T(n)=2T(n/2)+1
+T(n)=2T(n/2)+1
+
+avec T(1)=1
+T(1)=1.
+
+    Identifier a, b et f(n).
+
+    Calculer log⁡2(2)
+    log2​(2).
+
+    Identifier le cas du théorème Master.
+
+    Déterminer la complexité.
+
+144. Intermédiaire On considère :
+T(n)=4T(n/2)+n
+T(n)=4T(n/2)+n
+
+avec T(1)=1
+T(1)=1.
+
+    Identifier les paramètres de la récurrence.
+
+    Calculer log⁡2(4)
+    log2​(4).
+
+    Comparer f(n)
+    f(n) à nlog⁡2(4)
+    nlog2​(4).
+
+    Déterminer le cas du théorème Master.
+
+    En déduire la complexité.
+
+145. Intermédiaire On considère :
+T(n)=2T(n/2)+n2
+T(n)=2T(n/2)+n2
+
+    Identifier a et b.
+
+    Calculer la valeur de log⁡b(a)
+    logb​(a).
+
+    Comparer le coût extérieur au coût récursif.
+
+    Déterminer le cas du théorème Master.
+
+    Donner la complexité finale.
+
+Thème 15 : Application du théorème Master
+
+146. Difficile Résoudre les récurrences suivantes en précisant le cas du théorème Master :
+
+    T(n)=2T(n/2)+n
+    T(n)=2T(n/2)+n
+
+    T(n)=4T(n/2)+n
+    T(n)=4T(n/2)+n
+
+    T(n)=2T(n/2)+n2
+    T(n)=2T(n/2)+n2
+
+    T(n)=8T(n/2)+n2
+    T(n)=8T(n/2)+n2
+
+    T(n)=4T(n/2)+n2
+    T(n)=4T(n/2)+n2
+
+Pour chaque récurrence, identifier a
+a, b
+b, f(n)
+f(n) et log⁡b(a)
+logb​(a).
+
+147. Difficile On considère :
+T(n)=6T(n/3)+n
+T(n)=6T(n/3)+n
+
+    Identifier les paramètres de la récurrence.
+
+    Calculer log⁡3(6)
+    log3​(6).
+
+    Comparer n
+    n à nlog⁡3(6)
+    nlog3​(6).
+
+    Identifier le cas du théorème Master.
+
+    Déterminer la complexité asymptotique.
+
+148. Difficile On considère :
+T(n)=9T(n/3)+n2
+T(n)=9T(n/3)+n2
+
+    Calculer log⁡3(9)
+    log3​(9).
+
+    Comparer f(n)
+    f(n) à nlog⁡3(9)
+    nlog3​(9).
+
+    Identifier le cas du théorème Master.
+
+    Déterminer la complexité.
+
+    Expliquer pourquoi le coût extérieur et le coût récursif ont ici des ordres de grandeur comparables.
+
+149. Niveau examen universitaire On considère :
+T(n)=3T(n/2)+n2
+T(n)=3T(n/2)+n2
+
+    Identifier les paramètres a, b et f(n)
+    f(n).
+
+    Calculer log⁡2(3)
+    log2​(3).
+
+    Comparer n2
+    n2 à nlog⁡2(3)
+    nlog2​(3).
+
+    Vérifier la condition de régularité du troisième cas.
+
+    Déterminer la complexité asymptotique.
+
+    Interpréter le résultat en termes de coût de décomposition et de recomposition.
+
+Thème 16 : Problème numérique approfondi sur la procédure à six appels
+
+On considère la procédure suivante :
+c
+
+void proc(int n)
+{
+    if(n > 0)
+    {
+        for(int i = 0; i < 6; i++)
+            proc(n / 3);
+
+        for(int j = 0; j < n; j++)
+            affiche("coucou");
+    }
+}
+
+150. Niveau examen universitaire Étudier intégralement cette procédure.
+
+    Identifier la condition d'arrêt.
+
+    Identifier le nombre d'appels récursifs effectués par chaque appel non terminal.
+
+    Déterminer le facteur de division de la taille du problème.
+
+    Identifier la fonction f(n)
+    f(n) représentant le coût des affichages.
+
+    Écrire l'équation de récurrence.
+
+    Identifier les paramètres a
+    a, b
+    b et f(n)
+    f(n).
+
+    Calculer log⁡3(6)
+    log3​(6).
+
+    Comparer la fonction f(n)=n
+    f(n)=n à nlog⁡3(6)
+    nlog3​(6).
+
+    Identifier le cas du théorème Master.
+
+    Déterminer la complexité temporelle asymptotique.
+
+    Pour n=81
+    n=81, déterminer la profondeur maximale de récursion.
+
+    Pour n=81
+    n=81, déterminer le nombre de feuilles de l'arbre récursif.
+
+    Pour n=81
+    n=81, déterminer le nombre total d'appels à la procédure, en considérant la division entière des entiers positifs.
+
+    Expliquer pourquoi le nombre d'affichages réalisés au niveau d'un même niveau de récursion peut être étudié en additionnant les tailles des sous-problèmes.
+
+    Expliquer pourquoi le coût des affichages ne peut pas être ignoré dans l'analyse globale.
+
+PARTIE VIII — Questions longues de synthèse
+
+Ces questions correspondent à des sujets de développement de niveau L3. Une réponse complète doit comporter une introduction, un développement structuré et une conclusion.
+
+151. Niveau examen universitaire Présenter les outils mathématiques permettant de démontrer la correction d'un algorithme itératif. Illustrer votre explication avec la procédure de recherche séquentielle.
+
+152. Niveau examen universitaire Comparer les méthodes de preuve des algorithmes itératifs et récursifs. Expliquer les points communs, les différences et les situations dans lesquelles elles sont utilisées.
+
+153. Niveau examen universitaire Expliquer le rôle des invariants de boucle dans la vérification formelle des programmes. Développer les différentes étapes nécessaires à leur utilisation.
+
+154. Niveau examen universitaire Démontrer la correction du tri fusion en utilisant un raisonnement par récurrence. Présenter les cas de base, l'hypothèse de récurrence et l'étape d'hérédité.
+
+155. Niveau examen universitaire Expliquer pourquoi le tri fusion possède une complexité en Θ(nlog⁡n)
+Θ(nlogn). Comparer le coût de la récursion au coût de fusion.
+
+156. Niveau examen universitaire Présenter les différentes méthodes de résolution des équations de récurrence étudiées dans le cours. Comparer leurs avantages et leurs limites.
+
+157. Niveau examen universitaire Expliquer le fonctionnement du théorème Master. Décrire ses trois cas et donner pour chacun une interprétation en termes de coûts récursifs et non récursifs.
+
+158. Niveau examen universitaire Présenter le principe de la stratégie « diviser pour régner ». Expliquer comment construire une équation de récurrence et déterminer la complexité d'un algorithme utilisant cette stratégie.
+
+159. Niveau examen universitaire Expliquer les liens entre la taille d'un problème, le nombre de sous-problèmes, le facteur de division et la profondeur de récursion.
+
+160. Niveau examen universitaire Un algorithme peut être correct sans être efficace, et efficace sans être correctement démontré. Discuter cette affirmation en mobilisant les notions de preuve de correction, terminaison et complexité.

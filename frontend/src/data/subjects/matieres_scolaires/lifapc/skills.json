@@ -1,6 +1,15 @@
 {
   "skills": [
     {
+      "id": "lifapc._questions_generales_",
+      "name": "Structures C++",
+      "short": "C++",
+      "prereq": [
+        
+      ],
+      "description": "..."
+    },
+    {
       "id": "lifapc.classes_cpp",
       "name": "Classes et structures C++",
       "short": "Classes C++",

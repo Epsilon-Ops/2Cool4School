@@ -1,0 +1,75 @@
+{
+    "id": "lifapc-intro-3",
+    "subject": "lifapc",
+    "subjectName": "Algorithmique, Programmation et Complexité",
+    "skill": "lifapc.intro",
+    "title": "Preuve et analyse de complexité des algorithmes itératifs et récursifs",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "lifapc_035_preuve_iterative",
+        "title": "I. Outils de preuve des algorithmes itératifs : assertions et invariants"
+      },
+      {
+        "id": "lifapc_036_assertions",
+        "title": "II. Assertions, préconditions et postconditions"
+      },
+      {
+        "id": "lifapc_037_invariant",
+        "title": "III. Invariant de boucle et démonstration par récurrence"
+      },
+      {
+        "id": "lifapc_038_terminaison",
+        "title": "IV. Preuve de terminaison d'un algorithme itératif"
+      },
+      {
+        "id": "lifapc_039_correction_iterative",
+        "title": "V. Preuve de correction d'un algorithme itératif : exemple de recherche dans une séquence"
+      },
+      {
+        "id": "lifapc_040_preuve_recursive",
+        "title": "VI. Preuve de correction des algorithmes récursifs par récurrence"
+      },
+      {
+        "id": "lifapc_041_tri_fusion_preuve",
+        "title": "VII. Preuve de correction du tri fusion récursif"
+      },
+      {
+        "id": "lifapc_042_complexite_iterative",
+        "title": "VIII. Calcul de complexité des algorithmes itératifs"
+      },
+      {
+        "id": "lifapc_043_complexite_recursive",
+        "title": "IX. Calcul de complexité des algorithmes récursifs par équations de récurrence"
+      },
+      {
+        "id": "lifapc_044_diviser_regner",
+        "title": "X. Stratégie diviser pour régner : division et recomposition des sous-problèmes"
+      },
+      {
+        "id": "lifapc_045_recurrence_tri_fusion",
+        "title": "XI. Équation de récurrence et analyse de complexité du tri fusion"
+      },
+      {
+        "id": "lifapc_046_developpement",
+        "title": "XII. Résolution d'une équation de récurrence par développement itératif"
+      },
+      {
+        "id": "lifapc_047_master_theorem",
+        "title": "XIII. Théorème général de résolution des récurrences (Master Theorem)"
+      },
+      {
+        "id": "lifapc_048_master_cas",
+        "title": "XIV. Les trois cas du Master Theorem et comparaison des coûts"
+      },
+      {
+        "id": "lifapc_049_application_master",
+        "title": "XIV. Application du Master Theorem à des algorithmes récursifs"
+      }
+    ],
+    "chapter": "Module Général",
+    "chapterOrder": 1,
+    "order": 3,
+    "sublist":[ 
+    ]
+  }

@@ -1,0 +1,35 @@
+[
+    {
+      "id": "lifapc_q1",
+      "subject": "lifapc",
+      "skill": "lifapc._questions_generales_",
+      "difficulty": 1,
+      "prompt": "Définir ce qu'est une assertion dans un algorithme.",
+      "answer": "...",
+      "distractors": [],
+      "explanation": "À compléter",
+      "tags": [],
+      "formats": [
+        "single_choice",
+        "flashcard",
+        "true_false",
+        "short_answer"
+      ],
+      "evaluation": {
+        "type": "semantic",
+        "required": [
+          [],
+          []
+        ],
+        "labels": [],
+        "optional": [
+          [],
+          [],
+          []
+        ],
+        "forbidden": [],
+        "minWords": "?"
+      }
+    }
+  ]
+  

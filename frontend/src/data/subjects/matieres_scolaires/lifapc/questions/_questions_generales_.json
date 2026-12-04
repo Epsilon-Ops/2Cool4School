@@ -1,0 +1,367 @@
+[
+    {
+      "id": "lifapc_q1",
+      "subject": "lifapc",
+      "skill": "lifapc._questions_generales_",
+      "difficulty": 1,
+      "prompt": "Définir ce qu'est une assertion dans un algorithme.",
+      "answer": "Une condition logique qui doit être vraie à un endroit précis de l'algorithme.",
+      "distractors": [
+        "Une expression logique utilisée pour déterminer si une branche conditionnelle doit être exécutée.",
+        "Une propriété qui doit être vérifiée uniquement à la fin de l'exécution de l'algorithme.",
+        "Une condition qui garantit que l'algorithme se termine après un nombre fini d'itérations."
+      ],
+      "explanation": "Une assertion est une affirmation logique dont on attend qu'elle soit vraie à un moment donné de l'exécution d'un algorithme. Elle permet notamment de vérifier qu'une propriété est respectée. Par exemple, avant une recherche dichotomique, on peut affirmer que le tableau est trié. Si l'assertion est fausse, cela indique que l'algorithme ne respecte pas une propriété attendue.",
+      "tags": [
+        "algorithmique",
+        "logique",
+        "assertion",
+        "invariant",
+        "verification"
+      ],
+      "formats": [
+        "single_choice",
+        "flashcard",
+        "true_false",
+        "short_answer"
+      ],
+      "evaluation": {
+        "type": "semantic",
+        "required": [
+          [
+            "condition",
+            "affirmation",
+            "proposition"
+          ],
+          [
+            "vraie",
+            "vérifiée",
+            "respectée"
+          ]
+        ],
+        "labels": [
+          "Nature logique de l'assertion",
+          "Véracité attendue"
+        ],
+        "optional": [
+          [
+            "à un moment précis de l'algorithme",
+            "à un endroit donné de l'algorithme",
+            "pendant l'exécution"
+          ],
+          [
+            "vérifier une propriété",
+            "contrôler une propriété",
+            "garantir une propriété"
+          ],
+          [
+            "détecter une erreur",
+            "vérifier le bon fonctionnement"
+          ]
+        ],
+        "forbidden": [
+          "boucle",
+          "répétition",
+          "variable",
+          "fausse"
+        ],
+        "minWords": 8
+      }
+    },
+    {
+        "id": "lifapc_q2",
+        "subject": "lifapc",
+        "skill": "lifapc._questions_generales_",
+        "difficulty": 1,
+        "prompt": "Quel est le rôle d'une instruction assert dans un programme ?",
+        "answer": "L'instruction assert vérifie qu'une condition est vraie à un endroit donné du programme. Si elle est fausse, elle déclenche une erreur et interrompt normalement l'exécution.",
+        "distractors": [
+            "Elle vérifie une condition et exécute un bloc d'instructions uniquement si cette condition est vraie.",
+            "Elle garantit qu'une expression conserve la même valeur pendant toute l'exécution du programme.",
+            "Elle intercepte une erreur lorsqu'une condition n'est pas satisfaite et permet de poursuivre normalement l'exécution."
+          ],
+        "explanation": "L'instruction assert permet de vérifier qu'une condition attendue est respectée pendant l'exécution du programme. Si la condition est vraie, le programme continue normalement. Si elle est fausse, une erreur d'assertion est déclenchée (AssertionError en Python, par exemple). Elle sert principalement à détecter des erreurs de programmation et à vérifier des hypothèses sur l'état du programme. Attention : en C++, assert est une macro définie dans <cassert> et peut être désactivée lorsque NDEBUG est défini.",
+        "tags": [
+          "algorithmique",
+          "assert",
+          "assertion",
+          "verification",
+          "debug"
+        ],
+        "formats": [
+          "single_choice",
+          "flashcard",
+          "true_false",
+          "short_answer"
+        ],
+        "evaluation": {
+          "type": "semantic",
+          "required": [
+            [
+              "vérifier",
+              "tester",
+              "contrôler"
+            ],
+            [
+              "condition",
+              "expression logique",
+              "propriété"
+            ]
+          ],
+          "labels": [
+            "Action de vérification",
+            "Élément vérifié"
+          ],
+          "optional": [
+            [
+              "si la condition est fausse",
+              "en cas d'échec",
+              "si la condition n'est pas respectée"
+            ],
+            [
+              "déclencher une erreur",
+              "signaler une erreur",
+              "interrompre l'exécution"
+            ],
+            [
+              "détecter des erreurs de programmation",
+              "vérifier les hypothèses du programme",
+              "faciliter le débogage"
+            ]
+          ],
+          "forbidden": [
+            "répéter une instruction",
+            "créer une variable",
+            "boucle"
+          ],
+          "minWords": 8
+        }
+      },
+      {
+        "id": "lifapc_q3",
+        "subject": "lifapc",
+        "skill": "lifapc._questions_generales_",
+        "difficulty": 1,
+        "prompt": "Définir une précondition et expliquer à quel moment elle doit être vérifiée.",
+        "answer": "Une précondition est une condition qui doit être vraie avant l'exécution d'un algorithme ou d'une fonction pour garantir son bon fonctionnement. Elle doit être vérifiée avant l'appel ou le début de l'exécution.",
+        "distractors": [
+            "Une condition qui doit être satisfaite à la fin de l'exécution pour garantir que le résultat produit est correct.",
+            "Une propriété qui doit être préservée par chaque instruction de l'algorithme pendant toute son exécution.",
+            "Une condition qui doit être vérifiée après chaque itération afin de garantir la progression de l'algorithme.",
+            "Une condition qui doit être satisfaite simultanément par toutes les variables locales avant leur déclaration.",
+            "Une propriété qui garantit que l'algorithme termine son exécution en un nombre fini d'étapes."
+          ],
+        "explanation": "Une précondition décrit les conditions que doivent respecter les données d'entrée ou l'état du programme pour que l'algorithme puisse fonctionner correctement. Elle doit être satisfaite avant le début de son exécution. Par exemple, une fonction qui calcule la racine carrée d'un nombre réel peut imposer comme précondition que ce nombre soit positif ou nul. Si la précondition n'est pas respectée, le comportement attendu de l'algorithme n'est plus garanti.",
+        "tags": [
+          "algorithmique",
+          "precondition",
+          "assertion",
+          "verification",
+          "contrat"
+        ],
+        "formats": [
+          "single_choice",
+          "flashcard",
+          "true_false",
+          "short_answer"
+        ],
+        "evaluation": {
+          "type": "semantic",
+          "required": [
+            [
+              "condition",
+              "propriété",
+              "exigence"
+            ],
+            [
+              "avant l'exécution",
+              "avant le début de l'exécution",
+              "avant l'appel",
+              "au début de l'exécution"
+            ]
+          ],
+          "labels": [
+            "Définition d'une précondition",
+            "Moment de vérification"
+          ],
+          "optional": [
+            [
+              "données d'entrée",
+              "paramètres",
+              "état initial du programme"
+            ],
+            [
+              "garantir le bon fonctionnement",
+              "permettre une exécution correcte",
+              "respecter les conditions attendues"
+            ],
+            [
+              "fonction",
+              "algorithme",
+              "appel de fonction"
+            ]
+          ],
+          "forbidden": [
+            "après l'exécution",
+            "boucle",
+            "répétition"
+          ],
+          "minWords": 10
+        }
+      },
+      {
+        "id": "lifapc_q100",
+        "subject": "lifapc",
+        "skill": "lifapc._questions_generales_",
+        "difficulty": 1,
+        "prompt": "Énoncer le Master Theorem.",
+        "answer": "Pour une récurrence de la forme T(n) = aT(n/b) + f(n), avec a ≥ 1 et b > 1, on compare f(n) à n^(log_b(a)) pour déterminer la complexité asymptotique de T(n).",
+        "distractors": [
+            "Pour une récurrence de la forme T(n) = aT(n/b) + f(n), avec a ≥ 1 et b > 1, on compare f(n) à n^b pour déterminer la complexité asymptotique de T(n).",
+            "Pour une récurrence de la forme T(n) = aT(n/b) + f(n), avec a ≥ 1 et b > 1, on compare f(n) à n^a pour déterminer la complexité asymptotique de T(n).",
+            "Pour une récurrence de la forme T(n) = aT(n/b) + f(n), avec a ≥ 1 et b > 1, on compare f(n) à n^(log_a(b)) pour déterminer la complexité asymptotique de T(n).",
+            "Pour une récurrence de la forme T(n) = aT(n/b) + f(n), avec a ≥ 1 et b > 1, on compare f(n) à n^(log_b(a)) pour déterminer uniquement la complexité du terme récursif.",
+            "Pour une récurrence de la forme T(n) = aT(n/b) + f(n), avec a ≥ 1 et b > 1, on compare f(n) à n^(log_b(a)) pour déterminer la complexité asymptotique de f(n)."
+          ],
+        "explanation": "Le $\\textbf{Master Theorem}$ (théorème maître) permet de déterminer la complexité asymptotique de certaines récurrences issues d'algorithmes $\\textit{diviser pour régner}$. Pour une récurrence de la forme :\n\n$T(n) = aT\\left(\\frac{n}{b}\\right) + f(n)$\n\nOn pose :\n\n$c = \\log_b(a)$\n\nOn compare ensuite $f(n)$ à $n^c$ selon les trois cas suivants :\n\n$\\textbf{1. Premier cas :}$\n\nSi :\n\n$f(n) = O\\left(n^{c-\\varepsilon}\\right), \\quad \\varepsilon > 0$\n\nAlors :\n\n$\\boxed{T(n) = \\Theta(n^c)}$\n\n$\\textbf{2. Deuxième cas :}$\n\nSi :\n\n$f(n) = \\Theta\\left(n^c \\log^k(n)\\right), \\quad k \\geq 0$\n\nAlors :\n\n$\\boxed{T(n) = \\Theta\\left(n^c \\log^{k+1}(n)\\right)}$\n\n$\\textbf{3. Troisième cas :}$\n\nSi :\n\n$f(n) = \\Omega\\left(n^{c+\\varepsilon}\\right), \\quad \\varepsilon > 0$\n\nEt que la condition de régularité est satisfaite, alors :\n\n$\\boxed{T(n) = \\Theta(f(n))}$\n\nIl existe donc trois cas permettant de déterminer la complexité asymptotique sans développer toute la récurrence.",
+        "tags": [
+          "algorithmique",
+          "complexite",
+          "master-theorem",
+          "recurrence",
+          "diviser-pour-regner"
+        ],
+        "formats": [
+          "single_choice",
+          "flashcard",
+          "true_false",
+          "short_answer"
+        ],
+        "evaluation": {
+          "type": "semantic",
+          "required": [
+            [
+              "T(n) = aT(n/b) + f(n)",
+              "aT(n/b) + f(n)",
+              "récurrence"
+            ],
+            [
+              "comparer",
+              "comparaison"
+            ],
+            [
+                "c = log_b(a)",
+                "n^(log_b(a))",
+                "n puissance log base b de a",
+                "log_b(a)"
+            ],
+            [
+                "n^c"
+            ]
+          ],
+          "labels": [
+            "Forme générale de la récurrence",
+            "Principe de comparaison",
+            "Premier élement de comparaison",
+            "Second élément de comparaison"
+          ],
+          "optional": [
+            [
+              "a sous-problèmes",
+              "division par b",
+              "diviser pour régner"
+            ],
+            [
+              "déterminer la complexité",
+              "complexité asymptotique",
+              "ordre de grandeur"
+            ],
+            [
+              "trois cas",
+              "trois situations",
+              "trois branches"
+            ]
+          ],
+          "forbidden": [
+            "toute récurrence est O(n log n)",
+            "uniquement les algorithmes itératifs"
+          ],
+          "minWords": 12
+        }
+      },
+      {
+        "id": "lifapc_q101",
+        "subject": "lifapc",
+        "skill": "lifapc._questions_generales_",
+        "difficulty": 1,
+        "prompt": "Dans le Master Theorem, quelle est la signification des paramètres a, b et f(n) ?",
+        "answer": "Dans T(n) = aT(n/b) + f(n), a représente le nombre de sous-problèmes, b le facteur de réduction de la taille de chaque sous-problème, et f(n) le coût du travail effectué en dehors des appels récursifs.",
+        "distractors": [
+            "Dans T(n) = aT(n/b) + f(n), a représente le nombre de niveaux de récursion, b le facteur de réduction du nombre de sous-problèmes, et f(n) le coût du travail effectué à chaque niveau.",
+            "Dans T(n) = aT(n/b) + f(n), a représente le nombre de sous-problèmes, b le facteur d'augmentation de la taille de chaque sous-problème, et f(n) le coût total des appels récursifs.",
+            "Dans T(n) = aT(n/b) + f(n), a représente le facteur de réduction de la taille du problème, b le nombre de sous-problèmes, et f(n) le coût du travail effectué en dehors des appels récursifs.",
+            "Dans T(n) = aT(n/b) + f(n), a représente le nombre de sous-problèmes, b le facteur de réduction de la taille de chaque sous-problème, et f(n) le coût cumulé de tous les appels récursifs.",
+            "Dans T(n) = aT(n/b) + f(n), a représente le nombre d'appels récursifs successifs, b le nombre de divisions du problème, et f(n) le coût mémoire nécessaire au stockage des sous-problèmes."
+          ],
+        "explanation": "Dans la récurrence $T(n) = aT\\left(\\frac{n}{b}\\right) + f(n)$, chaque paramètre décrit un aspect de l'algorithme $\\textit{diviser pour régner}$ :\n\n- $a$ : nombre de sous-problèmes générés à chaque appel récursif.\n- $b$ : facteur par lequel la taille du problème est divisée. Chaque sous-problème possède une taille $\\frac{n}{b}$.\n- $f(n)$ : coût du travail effectué pour diviser le problème, combiner les résultats ou réaliser d'autres opérations hors appels récursifs.\n\nExemple : dans le tri fusion, on a $a = 2$, $b = 2$ et $f(n) = \\Theta(n)$.",
+        "tags": [
+          "algorithmique",
+          "complexite",
+          "master-theorem",
+          "recurrence",
+          "diviser-pour-regner"
+        ],
+        "formats": [
+          "single_choice",
+          "flashcard",
+          "true_false",
+          "short_answer"
+        ],
+        "evaluation": {
+          "type": "semantic",
+          "required": [
+            [
+              "nombre de sous-problèmes",
+              "nombre d'appels récursifs",
+              "nombre de problèmes"
+            ],
+            [
+              "facteur de réduction",
+              "division de la taille",
+              "taille divisée par b"
+            ],
+            [
+              "coût du travail hors récursion",
+              "travail non récursif",
+              "coût des opérations hors appels récursifs"
+            ]
+          ],
+          "labels": [
+            "Signification de a",
+            "Signification de b",
+            "Signification de f(n)"
+          ],
+          "optional": [
+            [
+              "sous-problèmes indépendants",
+              "problèmes générés"
+            ],
+            [
+              "taille n/b",
+              "taille de chaque sous-problème"
+            ],
+            [
+              "division du problème",
+              "combinaison des résultats",
+              "fusion des résultats"
+            ]
+          ],
+          "forbidden": [
+            "a représente la taille du problème",
+            "b représente le nombre de sous-problèmes",
+            "f(n) représente la profondeur de récursion"
+          ],
+          "minWords": 12
+        }
+      }
+  ]

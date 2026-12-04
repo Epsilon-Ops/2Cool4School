@@ -1,0 +1,70 @@
+{
+    "id": "lifapc-intro-1",
+    "subject": "lifapc",
+    "subjectName": "Algorithmique, Programmation et Complexité",
+    "skill": "lifapc.intro",
+    "title": "Introduction à l'algorithmique et prérequis C/C++",
+    "intro": "...",
+    "sections": [
+      {
+        "id": "lifapc_001_objectifs",
+        "title": "I. Objectifs de l'algorithmique et de l'analyse de complexité"
+      },
+      {
+        "id": "lifapc_002_memoire",
+        "title": "II. Organisation de la mémoire : pile, tas et segments"
+      },
+      {
+        "id": "lifapc_003_appels_fonctions",
+        "title": "III. Gestion de la pile et mécanisme des appels de fonctions"
+      },
+      {
+        "id": "lifapc_004_allocation",
+        "title": "IV. Allocation et désallocation dynamique de mémoire"
+      },
+      {
+        "id": "lifapc_005_pointeurs",
+        "title": "V. Pointeurs, adressage et déréférencement en C/C++"
+      },
+      {
+        "id": "lifapc_006_references",
+        "title": "VI. Références C++ et différences avec les pointeurs"
+      },
+      {
+        "id": "lifapc_007_parametres",
+        "title": "VII. Passage de paramètres : valeur, référence et pointeur"
+      },
+      {
+        "id": "lifapc_008_types_composites",
+        "title": "VIII. Types composites : classes, structures et fonctions membres"
+      },
+      {
+        "id": "lifapc_009_constructeurs",
+        "title": "IX. Constructeurs : défaut, copie et initialisation automatique"
+      },
+      {
+        "id": "lifapc_010_destructeurs",
+        "title": "X. Destructeurs et libération automatique des ressources"
+      },
+      {
+        "id": "lifapc_011_affectation",
+        "title": "XI. Surcharge de l'opérateur d'affectation et constructeur par copie"
+      },
+      {
+        "id": "lifapc_012_types_abstraits",
+        "title": "XII. Notion de type abstrait et séparation interface/implantation"
+      },
+      {
+        "id": "lifapc_013_modules",
+        "title": "XIII. Modularité, encapsulation et organisation des fichiers .hpp/.cpp"
+      },
+      {
+        "id": "lifapc_014_surcharge",
+        "title": "XIV. Surcharge des opérateurs et fonctions membres statiques"
+      }
+    ],
+    "chapter": "Module Général",
+    "chapterOrder": 1,
+    "order": 1,
+    "sublist":[]
+  }
