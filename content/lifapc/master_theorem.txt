@@ -1,0 +1,207 @@
+
+Partie 1 : Preuves d'algorithmes itératifs (40 questions)
+
+
+Questions de cours
+
+1. + [Débutant] Quels sont les quatre outils principaux permettant de prouver la correction d'un algorithme itératif ?
+2. + [Débutant] Qu'est-ce qu'une assertion dans le cadre de la preuve d'un programme ?
+3. + [Débutant] Quelle instruction utilise-t-on généralement dans un code pour vérifier une assertion à l'exécution ?
+4. + [Débutant] Quel raisonnement mathématique permet de prouver la validité d'un invariant de boucle ?
+5. + [Intermédiaire] Quelle est la différence entre la correction partielle et la correction totale d'une boucle ?
+6. [Intermédiaire] Que doit-on vérifier concernant les instructions de branchement (si ... alors ... sinon) lors d'une preuve ?
+7. [Intermédiaire] Quelles sont les trois étapes obligatoires d'une preuve par récurrence appliquée à un invariant de boucle ?
+8. [Intermédiaire] Pourquoi prouver un invariant de boucle ne suffit-il pas à garantir qu'un algorithme renvoie le bon résultat ?
+9. [Avancé] Comment choisit-on formellement un invariant de boucle pertinent à partir de la postcondition souhaitée ?
+10. [Avancé] Quel est le lien logique entre l'invariant de boucle, la négation de la condition d'arrêt et la postcondition en sortie de boucle ?
+
+Exercices pratiques
+
+1. [Débutant] Énoncez la précondition et la postcondition exactes de l'algorithme rechercheDansSequence.
+2. [Débutant] Dans rechercheDansSequence, que vaut l'invariant au tout premier passage (\(k=1\)) et pourquoi est-il trivialement vrai ?
+3. [Débutant] Que signifie concrètement la sortie de boucle de rechercheDansSequence lorsque \(i > \text{taille}(s)\) ?
+4. [Intermédiaire] Pourquoi l'opérateur etalors (et non un simple et logique) est-il indispensable dans tantque (i ≤ taille(s)) etalors (e ≠ s[i]) ?
+5. [Intermédiaire] Écrivez l'invariant de boucle exact au \(k\)-ième passage dans la boucle de rechercheDansSequence.
+6. [Intermédiaire] Rédigez l'étape d'initialisation et d'hérédité de la preuve de l'invariant de rechercheDansSequence.
+7. [Intermédiaire] Rédigez la preuve de terminaison de rechercheDansSequence (absence de boucle infinie).
+8. [Intermédiaire] Démontrez la validité de la postcondition de rechercheDansSequence dans le cas où \(i \le \text{taille}(s)\) en sortie de boucle.
+9. [Avancé] Soit un algorithme itératif calculant la somme des \(n\) premiers éléments d'un tableau \(T[1..n]\). Donnez son invariant de boucle et prouvez sa correction.
+10. [Avancé] Soit un algorithme itératif recherchant le maximum d'un tableau \(T[1..n]\) non vide. Rédigez sa précondition, sa postcondition et son invariant de boucle.
+11. [Avancé] Prouvez la terminaison et la correction totale de l'algorithme de recherche du maximum d'un tableau \(T[1..n]\).
+12. [Avancé] Soit un algorithme qui compte le nombre d'occurrences d'un élément \(e\) dans une séquence \(s\). Écrivez le code, l'invariant de boucle et la preuve de sortie de boucle.
+13. [Avancé] On modifie rechercheDansSequence en initialisant \(i \leftarrow 0\) et en incrémentant \(i\) au début de la boucle. Adaptez l'invariant et la preuve de sortie.
+14. [Avancé] On modifie rechercheDansSequence pour parcourir la séquence de la fin vers le début (de \(\text{taille}(s)\) à \(1\)). Écrivez le nouvel invariant et prouvez sa terminaison.
+
+Exercices difficiles
+
+1. [Avancé] Écrivez la recherche dichotomique itérative dans un tableau trié \(T[1..n]\), énoncez son invariant de boucle et prouvez sa terminaison via un variant de boucle.
+2. [Avancé] Soit un algorithme vérifiant si un tableau \(T[1..n]\) est trié par ordre croissant. Écrivez l'algorithme avec un tantque, son invariant et sa preuve complète.
+3. [Expert] Prouvez la correction totale de l'algorithme d'Euclide itératif pour le calcul du PGCD de deux entiers strictement positifs \(a\) et \(b\).
+4. [Expert] Écrivez l'algorithme itératif d'exponentiation rapide (calcul de \(x^{n}\) en \(O(\log n)\)) et rédigez sa preuve formelle complète (invariant + terminaison + postcondition).
+5. [Expert] Soit le tri par sélection itératif sur un tableau \(T[1..n]\). Énoncez les deux invariants imbriqués (boucle externe et boucle interne) et prouvez la correction de la boucle externe.
+6. [Expert] Soit le tri par insertion itératif sur \(T[1..n]\). Formalisez son invariant de boucle externe et démontrez que la postcondition est atteinte à l'arrêt.
+7. [Expert] Un étudiant propose l'invariant suivant pour rechercheDansSequence : « Au \(k\)-ième passage, \(e\) n'est pas dans \(s[1..i]\) ». Expliquez pourquoi cet invariant est faux et bloque la preuve.
+8. [Expert] Soit un algorithme de partitionnement (type Quicksort, schéma de Lomuto) sur \(T[p..r]\). Énoncez l'invariant de boucle décrivant les trois zones du tableau et prouvez la sortie de boucle.
+9. [Expert] Donnez un exemple d'algorithme itératif où l'invariant est vrai à chaque itération, mais où la postcondition échoue à cause d'une mauvaise condition d'arrêt, et corrigez-le.
+10. [Expert] Prouvez formellement qu'un algorithme calculant la partie entière de \(\sqrt{n}\) par incréments successifs (\(i^2 \le n\)) termine et renvoie le bon résultat.
+11. [Expert] Soit un tableau contenant uniquement des \(0\) et des \(1\). Écrivez un algorithme en un seul passage (drapeau bicolore) regroupant les \(0\) à gauche et les \(1\) à droite, et prouvez son invariant.
+12. [Expert] Démontrez la correction d'un algorithme itératif testant si un mot \(M[1..n]\) est un palindrome.
+13. [Expert] Soit une boucle tantque (x ≠ 1) appliquant la conjecture de Syracuse (\(x \leftarrow x/2\) si pair, \(3x+1\) si impair). Pourquoi peut-on prouver sa correction partielle mais pas sa correction totale ?
+14. [Expert] Formalisez la preuve de correction d'un algorithme de fusion itérative de deux sous-tableaux triés \(T[p..q]\) et \(T[q+1..r]\) dans un tableau auxiliaire.
+15. [Expert] Écrivez un algorithme itératif qui inverse sur place un tableau \(T[1..n]\), donnez son invariant de boucle et démontrez la terminaison.
+16. [Expert] Prouvez par invariant de boucle la correction de l'algorithme de Horner pour l'évaluation d'un polynôme de degré \(n\) en un point \(x_{0}\).
+
+Partie 2 : Preuves d'algorithmes récursifs & Récurrences (50 questions)
+
+Questions de cours
+
+1. + [Débutant] Quel raisonnement mathématique est systématiquement utilisé pour prouver la correction d'un algorithme récursif ?
+2. + [Débutant] Quels sont les cas de base (conditions d'arrêt) dans la preuve par récurrence de TriFusionRec(tab, p, r) ?
+3. + [Débutant] Quelle est la complexité asymptotique en temps de la procédure Fusionner(tab, p, q, r) sur un intervalle de taille \(n\) ?
+4. + [Débutant] Quelle est la profondeur de l'arbre d'exécution récursif de TriFusionRec pour un tableau de taille \(n\) ?
+5. + [Intermédiaire] Dans la preuve de TriFusionRec, pourquoi est-il crucial de vérifier que \(p \le q < r\) lorsque \(m+1 \ge 2\) ?
+6. + [Intermédiaire] Quelle hypothèse externe est nécessaire pour conclure la preuve de TriFusionRec ?
+7. + [Intermédiaire] Combien d'affectations d'éléments sont effectuées au total à chaque niveau de profondeur de l'arbre de récursion du Tri Fusion lors de la remontée ?
+8. + [Intermédiaire] Expliquez la différence entre la phase de descente (empilement des bornes) et la phase de remontée (fusion) dans TriFusionRec.
+9. + [Intermédiaire] Pourquoi les coûts constants \(C_{1}\) et \(C_{2}\) (initialisation des paramètres, tests d'indices) sont-ils absorbés dans le \(\Theta(n)\) de l'équation du Tri Fusion ?
+10. [Avancé] Expliquez le principe général de la méthode de résolution d'une équation de récurrence par développement itératif.
+11. + [Avancé] Dans l'équation générique \(T(n) = aT(n/b) + f(n)\), que représentent concrètement \(a\), \(b\) et \(f(n)\) ?
+12. + [Avancé] Pourquoi suppose-t-on souvent que \(n = b^k\) lors d'une résolution par développement itératif, et en quoi cela ne restreint-il pas la généralité asymptotique ?
+
+Exercices pratiques
+
+1. + [Débutant] Écrivez le pseudo-code complet de TriFusionRec(tab, p, r) avec sa précondition et sa postcondition.
+2. [Débutant] Tracez l'arbre des appels récursifs (bornes \(p\) et \(r\)) de TriFusionRec sur le tableau [24, 56, 2, 26, 10, 100, 45, 9].
+3. [Débutant] Écrivez l'équation de récurrence complète \(T_{TF}(n)\) du Tri Fusion en détaillant chaque terme (initialisation, tests, appels, fusion).
+4. [Intermédiaire] Rédigez intégralement la preuve par récurrence de la correction de TriFusionRec(tab, p, r).
+5. [Intermédiaire] Résolvez par développement itératif l'équation \(T(n) = 2T(n/2) + \Theta(n)\) avec \(T(1) = C_1\) en posant \(n = 2^k\).
+6. [Intermédiaire] Résolvez par développement itératif l'équation \(T(n) = T(n-1) + c\) avec \(T(1) = d\).
+7. [Intermédiaire] Résolvez par développement itératif l'équation \(T(n) = T(n-1) + n\) avec \(T(1) = 1\).
+8. [Intermédiaire] Résolvez par développement itératif l'équation \(T(n) = T(n/2) + c\) avec \(T(1) = d\) en posant \(n = 2^k\).
+9. [Intermédiaire] Résolvez par développement itératif l'équation \(T(n) = 2T(n/2) + c\) avec \(T(1) = d\) en posant \(n = 2^k\).
+10. [Avancé] Résolvez par développement itératif l'équation \(T(n) = 3T(n/3) + n\) avec \(T(1) = 1\) en posant \(n = 3^k\).
+11. [Avancé] Résolvez par développement itératif l'équation \(T(n) = 4T(n/2) + n\) avec \(T(1) = 1\) en posant \(n = 2^k\).
+12. [Avancé] Résolvez par développement itératif l'équation \(T(n) = 2T(n-1) + 1\) avec \(T(1) = 1\) (Tours de Hanoï).
+13. [Avancé] Écrivez une fonction récursive calculant la somme des éléments d'un tableau \(T[p..r]\) par dichotomie (diviser pour régner) et prouvez sa correction par récurrence.
+14. [Avancé] Établissez l'équation de récurrence de la fonction récursive précédente et résolvez-la par développement itératif.
+15. [Avancé] Soit une fonction récursive calculant \(x^{n}\) par exponentiation rapide récursive. Écrivez son équation de récurrence et résolvez-la par développement itératif.
+16. [Avancé] Prouvez par récurrence forte la correction de l'algorithme récursif de recherche dichotomique dans un tableau trié.
+17. [Avancé] Calculez le nombre exact de comparaisons effectuées par TriFusionRec dans le pire des cas pour \(n = 8\), puis généralisez pour \(n = 2^k\).
+18. [Avancé] Résolvez par développement itératif l'équation \(T(n) = T(n/3) + n\) avec \(T(1) = 1\) en posant \(n = 3^k\).
+
+Exercices difficiles
+
+1. [Avancé] Que se passe-t-il dans TriFusionRec si l'on remplace q ← (p+r)/2 par q ← (p+r)/2 + 1 ? La preuve de terminaison reste-t-elle valide ? Justifiez.
+2. [Expert] Résolvez par développement itératif l'équation \(T(n) = 2T(n/2) + n \log_2(n)\) avec \(T(1) = 1\) en posant \(n = 2^k\).
+3. [Expert] Résolvez par développement itératif l'équation \(T(n) = T(n-1) + \log_2(n)\) avec \(T(1) = 0\) et exprimez le résultat avec la formule de Stirling.
+4. [Expert] Résolvez par développement itératif l'équation \(T(n) = T(\sqrt{n}) + 1\) avec \(T(2) = 1\) en posant \(n = 2^{2^k}\).
+5. [Expert] Résolvez par développement itératif l'équation \(T(n) = 2T(\sqrt{n}) + \log_2(n)\) en effectuant un changement de variable \(m = \log_2(n)\).
+6. [Expert] Établissez l'équation de récurrence du Tri Rapide (Quicksort) dans le pire cas et dans le meilleur cas, puis résolvez chacune par développement itératif.
+7. [Expert] Soit un algorithme divisant un problème de taille \(n\) en deux sous-problèmes de tailles \(n/4\) et \(3n/4\) avec un coût de recombinaison en \(\Theta(n)\). Dessinez l'arbre de récursion, trouvez la profondeur minimale et maximale, et déduisez sa complexité asymptotique.
+8. [Expert] Résolvez par développement itératif l'équation \(T(n) = 3T(n/2) + n^2\) avec \(T(1) = 1\) en posant \(n = 2^k\).
+9. [Expert] Prouvez par récurrence la correction d'un algorithme récursif qui détermine la paire de points les plus proches dans un plan en \(\Theta(n \log n)\) (en supposant l'étape de fusion sur la bande centrale correcte).
+10. [Expert] Résolvez par développement itératif l'équation \(T(n) = T(n-2) + n^2\) avec \(T(0) = 0\) et \(T(1) = 1\).
+11. [Expert] Soit la récurrence \(T(n) = \sum_{i=1}^{n-1} T(i) + 1\) avec \(T(1) = 1\). Trouvez une forme close pour \(T(n)\) et prouvez-la par récurrence.
+12. [Expert] Écrivez un algorithme récursif qui génère toutes les permutations d'un tableau de taille \(n\), établissez son équation de récurrence et trouvez sa complexité.
+13. [Expert] Résolvez par développement itératif l'équation \(T(n) = \frac{1}{2}T(n/2) + n\) avec \(T(1) = 1\).
+14. [Expert] Prouvez par récurrence la correction de l'algorithme récursif de Karatsuba pour la multiplication de deux entiers de \(n\) chiffres.
+15. [Expert] Résolvez l'équation de récurrence de Karatsuba \(T(n) = 3T(n/2) + \Theta(n)\) par développement itératif (sans utiliser le Master Theorem).
+16. [Expert] Soit \(T(n) = 2T(n/2) + \frac{n}{\log_2(n)}\) avec \(T(2) = 1\). Résolvez cette équation par développement itératif en utilisant l'approximation de la série harmonique.
+17. [Expert] Démontrez par récurrence que la solution de \(T(n) = 2T(\lfloor n/2 \rfloor) + n\) est en \(O(n \log n)\) même lorsque \(n\) n'est pas une puissance de \(2\) (méthode de substitution).
+18. [Expert] Soit un algorithme récursif effectuant \(T(n) = T(n/2) + T(n/4) + n\). Prouvez par substitution que \(T(n) = \Theta(n)\).
+19. [Expert] Quelle est la complexité spatiale (occupation de la pile d'appels + mémoire auxiliaire) de TriFusionRec ? Prouvez-la par récurrence.
+20. [Expert] Comment modifier TriFusionRec pour éviter l'allocation répétée de tableaux auxiliaires à chaque appel récursif, et quel est l'impact sur l'équation de récurrence ?
+
+Partie 3 : Le Master Theorem (70 questions)
+
+
+Questions de cours
+
+1. [Débutant] Quelle forme exacte doit avoir une équation de récurrence pour relever du Master Theorem ?
+2. [Débutant] Quelles sont les contraintes strictes sur les paramètres \(a\) et \(b\) dans l'énoncé du Master Theorem ?
+3. [Débutant] Quel est l'exposant critique auquel on compare la fonction \(f(n)\) dans le Master Theorem ?
+4. [Intermédiaire] Énoncez le Cas 1 du Master Theorem (condition exacte avec \(\epsilon > 0\) et conclusion sur \(T(n)\)).
+5. [Intermédiaire] Énoncez le Cas 2 du Master Theorem (condition exacte et conclusion sur \(T(n)\)).
+6. [Intermédiaire] Énoncez le Cas 3 du Master Theorem (double condition avec \(\epsilon > 0\) et condition de régularité, puis conclusion sur \(T(n)\)).
+7. [Intermédiaire] Donnez l'intuition algorithmique du Cas 1 (rapport entre coût de division/recomposition et coût des appels récursifs).
+8. [Intermédiaire] Donnez l'intuition algorithmique du Cas 2 du Master Theorem.
+9. [Intermédiaire] Donnez l'intuition algorithmique du Cas 3 du Master Theorem.
+10. [Intermédiaire] Pourquoi les conditions des cas 1 et 3 exigent-elles un \(\epsilon > 0\) (différence polynomiale) plutôt qu'une simple dominance asymptotique ?
+11. [Avancé] Expliquez le rôle précis de la condition de régularité \(a \cdot f(n/b) \le c \cdot f(n)\) (avec \(c < 1\) pour \(n\) grand) dans le Cas 3.
+12. [Avancé] Dans l'arbre de récursion associé à \(T(n) = aT(n/b) + f(n)\), que représente la quantité \(n^{\log _{b}(a)}\) ?
+13. [Avancé] Quel niveau de l'arbre de récursion domine le coût total dans chacun des trois cas du Master Theorem (feuilles, tous les niveaux, ou racine) ?
+14. [Avancé] Le Master Theorem couvre-t-il toutes les équations de la forme \(T(n) = aT(n/b) + f(n)\) ? Justifiez votre réponse.
+
+Exercices pratiques
+
+1. + [Débutant] Appliquez le Master Theorem à \(T(n) = 2T(n/2) + \Theta(n)\) (Tri Fusion).
+2. + [Débutant] Appliquez le Master Theorem à \(T(n) = T(n/2) + \Theta(1)\) (Recherche dichotomique).
+3. + [Débutant] Appliquez le Master Theorem à \(T(n) = 2T(n/2) + \Theta(1)\) (Parcours d'un arbre binaire complet).
+4. + [Débutant] Appliquez le Master Theorem à \(T(n) = T(n/2) + \Theta(n)\).
+5. + [Débutant] Appliquez le Master Theorem à \(T(n) = 4T(n/2) + \Theta(n)\).
+6. + [Débutant] Appliquez le Master Theorem à \(T(n) = 4T(n/2) + \Theta(n^2)\).
+7. + [Débutant] Appliquez le Master Theorem à \(T(n) = 4T(n/2) + \Theta(n^3)\).
+8. + [Intermédiaire] Analysez la procédure proc(n) du cours (6 appels récursifs sur n/3 et affichage de n fois "coucou") à l'aide du Master Theorem.
+9. + [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 9T(n/3) + n\).
+10. + [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 9T(n/3) + n^2\).
+11. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 9T(n/3) + n^{2.5}\).
+12. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 3T(n/4) + n \log_2(n)\).
+13. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 7T(n/2) + \Theta(n^2)\) (Algorithme de Strassen).
+14. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 3T(n/2) + \Theta(n)\) (Algorithme de Karatsuba).
+15. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 8T(n/2) + \Theta(n^2)\) (Multiplication matricielle diviser pour régner naïve).
+16. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 16T(n/4) + n^2\).
+17. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 2T(n/4) + \sqrt{n}\).
+18. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 2T(n/4) + 1\).
+19. [Intermédiaire] Appliquez le Master Theorem à \(T(n) = 2T(n/4) + n\).
+20. [Avancé] Écrivez le code C/pseudo-code d'une procédure récursive f(int n) correspondant à \(T(n) = 3T(n/2) + \Theta(n^2)\) et donnez sa complexité.
+21. [Avancé] Écrivez une procédure récursive dont la complexité exacte via le Master Theorem est \(\Theta(n^3 \log_2(n))\).
+22. [Avancé] Écrivez une procédure récursive dont la complexité exacte via le Master Theorem est \(\Theta(n^{\log_2(5)})\).
+23. [Avancé] Appliquez le Master Theorem à \(T(n) = 5T(n/2) + \Theta(n^2)\).
+24. [Avancé] Appliquez le Master Theorem à \(T(n) = 27T(n/3) + \Theta(n^3 \log n)\) (attention, vérifiez si applicable !).
+25. [Avancé] Appliquez le Master Theorem à \(T(n) = 6T(n/3) + n^2 \log_2(n)\).
+26. [Avancé] Appliquez le Master Theorem à \(T(n) = 4T(n/2) + \frac{n^2}{\log_2(n)}\) (vérifiez l'applicabilité).
+27. [Avancé] Appliquez le Master Theorem à \(T(n) = 3T(n/3) + \sqrt{n}\).
+28. [Avancé] Appliquez le Master Theorem à \(T(n) = 8T(n/4) + n \sqrt{n}\).
+29. [Avancé] Appliquez le Master Theorem à \(T(n) = 2T(n/8) + \sqrt[3]{n}\).
+30. [Avancé] Appliquez le Master Theorem à \(T(n) = 7T(n/3) + n^2\).
+
+Exercices difficiles
+
+1. [Avancé] Soit la procédure proc(n) du cours (a=6, b=3, f(n)=n). Combien d'appels récursifs au minimum devrait-elle faire (en gardant n/3 et f(n)=n) pour basculer dans le Cas 2 ? Et dans le Cas 3 ?
+2. [Avancé] Soit un algorithme diviser pour régner avec \(b=2\) et \(f(n) = \Theta(n^2)\). Quelles sont toutes les valeurs entières de \(a \ge 1\) qui le placent dans le Cas 1 ? Dans le Cas 2 ? Dans le Cas 3 ?
+3. [Avancé] Un ingénieur optimise un algorithme passant de \(T_1(n) = 4T_1(n/2) + n\) à \(T_2(n) = 3T_2(n/2) + n^2\). A-t-il réellement amélioré la complexité asymptotique ? Démontrez-le avec le Master Theorem.
+4. [Avancé] Un autre ingénieur améliore un algorithme passant de \(T_1(n) = 9T_1(n/3) + n^2\) à \(T_2(n) = 8T_2(n/3) + n^2\). Quelle est la nouvelle complexité et quel est le gain asymptotique ?
+5. [Expert] Démontrez rigoureusement pourquoi le Master Theorem (version du cours) ne peut pas résoudre \(T(n) = 2T(n/2) + n \log_2(n)\) en prouvant qu'il n'existe aucun \(\epsilon > 0\) tel que \(n \log_2(n) = \Omega(n^{1+\epsilon})\).
+6. [Expert] Démontrez rigoureusement pourquoi le Master Theorem (version du cours) ne peut pas résoudre \(T(n) = 2T(n/2) + \frac{n}{\log_2(n)}\) en prouvant qu'il n'existe aucun \(\epsilon > 0\) tel que \(\frac{n}{\log_2(n)} = O(n^{1-\epsilon})\).
+7. [Expert] Pourquoi le Master Theorem ne s'applique-t-il pas à \(T(n) = 0.5 T(n/2) + n\) ?
+8. [Expert] Pourquoi le Master Theorem ne s'applique-t-il pas à \(T(n) = 2^n T(n/2) + n^n\) ?
+9. [Expert] Pourquoi le Master Theorem ne s'applique-t-il pas à \(T(n) = T(n) + n\) ?
+10. [Expert] Soit \(T(n) = T(n/2) + n(2 - \cos n)\). Montrez que \(f(n) = \Omega(n^{1+\epsilon})\) n'est pas vérifié ou que la condition de régularité \(a f(n/b) \le c f(n)\) échoue pour tout \(c < 1\), rendant le Cas 3 inapplicable.
+11. [Expert] Expliquez pourquoi le Master Theorem ne s'applique pas directement à \(T(n) = 2T(n/2) + n \log^2(n)\) (sans l'extension polylogarithmique du cas 2).
+12. [Expert] Rédigez la démonstration complète du Master Theorem dans le cas où \(n = b^k\) en évaluant la somme géométrique \(\sum_{j=0}^{\log_b(n)-1} a^j f(n/b^j)\).
+13. [Expert] Dans la preuve du Master Theorem, montrez que le coût total des feuilles de l'arbre de récursion est toujours en \(\Theta(n^{\log_b(a)})\).
+14. [Expert] Soit la récurrence \(T(n) = 2T(\sqrt{n}) + 1\). Par quel changement de variable peut-on la ramener à une forme compatible avec le Master Theorem, et quelle est sa complexité finale ?
+15. [Expert] Même question pour \(T(n) = 3T(\sqrt[3]{n}) + \log_3(n)\) : effectuez le changement de variable, appliquez le Master Theorem et concluez.
+16. [Expert] Soit \(T(n) = aT(n/b) + f(n)\) avec \(f(n) = \Theta(n^k)\). Donnez une formule fermée directe de \(T(n)\) en fonction de \(a\), \(b\) et \(k\) selon les trois régimes possibles (\(a < b^k\), \(a = b^k\), \(a > b^k\)).
+17. [Expert] On considère un algorithme récursif mystere(n) :
+c
+void mystere(int n) {
+    if (n > 1) {
+        for (int i = 0; i < n; i++)
+            for (int j = 0; j < i; j++)
+                printf("*");
+        for (int k = 0; k < 4; k++)
+            mystere(n / 2);
+    }
+}
+Utilisez le code avec précaution.
+Établissez \(T(n)\) et trouvez sa complexité via le Master Theorem.
+18. [Expert] On modifie mystere(n) en remplaçant n / 2 par n / 4 et k < 4 par k < 16. Quelle est la nouvelle complexité ?
+19. [Expert] On modifie mystere(n) en gardant n / 2, k < 4, mais la deuxième boucle interne devient for (int j = 0; j < n*n; j++). Calculez la nouvelle complexité.
+20. [Expert] Comparez deux algorithmes résolvant le même problème : Algo A donne \(T_A(n) = 3T_A(n/2) + \Theta(n)\) et Algo B donne \(T_B(n) = 2T_B(n/2) + \Theta(n \log n)\). Lequel est asymptotiquement le plus rapide ? Justifiez rigoureusement.
+21. [Expert] Un algorithme divise une matrice \(n \times n\) en sous-matrices \((n/2) \times (n/2)\) en effectuant 7 multiplications récursives et 18 additions de matrices \((n/2) \times (n/2)\). Écrivez l'équation de récurrence complète et trouvez sa complexité.
+22. [Expert] Peut-on concevoir un algorithme de multiplication de matrices \(n \times n\) par blocs \((n/3) \times (n/3)\) qui soit asymptotiquement plus rapide que Strassen (\(\Theta(n^{\log_2 7})\)) ? Quel nombre maximal d'appels récursifs \(a\) faut-il atteindre pour battre Strassen ?
+23. [Expert] Soit \(T(n) = aT(n/2) + n^3\). Pour quelle valeur de \(a\) l'algorithme a-t-il exactement la même complexité asymptotique qu'un algorithme cubique suivi d'un facteur logarithmique ?
+24. [Expert] Soit un algorithme récursif où le nombre d'appels récursifs dépend de \(n\) : \(T(n) = n T(n/2) + n^2\). Expliquez pourquoi le Master Theorem est invalide et bornez \(T(n)\).
+25. [Expert] Démontrez que si \(f(n) = \Theta(n^{\log_b(a)})\), alors la condition de régularité du Cas 3 (\(a f(n/b) \le c f(n)\) avec \(c < 1\)) est nécessairement violée, prouvant l'exclusivité mutuelle des Cas 2 et 3.
+26. [Expert] Soit \(T(n) = 4T(n/2) + n^2 \sqrt{n}\). Vérifiez explicitement la condition de régularité en exhibant une constante \(c < 1\) valide pour tout \(n \ge 1\)

@@ -1,0 +1,63 @@
+Lundi 14 Décembre :
+    - LIFAPC :
+        -> [+] Complexité Récursive
+        -> [+] Master Theorem
+        -> [+] Justifier la complexité du tri fusion
+        -> Justifier la complexité du tri par partition
+        -> [+] Complexité Itérative
+        -> Boucles imbriquées et tris
+        -> Exercices de TD sur complexité
+
+    - Réseaux :
+        -> 3B : + Adressage IP
+        -> 3A : Internet et Architecture TCP/IP
+        -> 1B : Architecture en Couches
+
+________________________________________
+
+Mardi 15 Décembre :
+    - LIFAPC :
+        -> Arbres AVL
+        -> Rotations et Équilibrage
+        -> Arbres 2-3-4
+        -> Arbres binaires de recherche
+
+    - Réseaux :
+        -> 3A : TCP/UDP
+        -> 1C : Fiabilité des protocoles
+        -> 2A : Analyse de trames
+        -> 2B : Débit
+
+Mercredi 16 Décembre :
+    - LIFAPC :
+        -> Master Theorem
+        -> Complexité Récursive
+        -> AVL
+        -> Rotations
+        -> Arbres 2-3-4
+        -> Complexité Itérative et Tris
+        -> Récapitulatif
+
+    - Réseaux :
+        -> 3B : Exercices d'adressage IP
+        -> 3B : Sous-réseaux
+        -> 3A : Architecture TCP/IP
+        -> 1C : Fiabilité des protocoles
+        -> 1D : Filius
+        -> 1D : Wireshark
+        -> 2A : Ethernet
+        -> 2B : Commutateurs et répéteurs
+
+Jeudi 17 Décembre :
+    - Réseaux :
+        -> Exercices de sous-réseaux
+        -> Exercices d'adressage IP
+        -> TCP/IP
+        -> Architecture en couches
+        -> Fiabilité des protocoles
+        -> Ethernet
+        -> Commutateurs et répéteurs
+        -> Notions de base
+        -> Filius
+        -> Wireshark
+        -> Récapitulatif

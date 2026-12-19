@@ -1,0 +1,208 @@
+
+PARTIE 1 : Généralités, Topologies & Conversions
+
+
+Questions de cours
+
+• [Débutant] Quelle est la différence fondamentale entre une adresse IP et une adresse MAC ?
+• [Débutant] Quel équipement permet d'interconnecter plusieurs réseaux physiques distincts et de sortir d'un réseau local ?
+• [Débutant] À quoi sert le masque de sous-réseau (netmask) associé à une adresse IP ?
+• [Débutant] Combien de bits composent un chiffre hexadécimal, et combien d'octets faut-il pour coder une adresse IPv4 ?
+• [Intermédiaire] Quelle est la différence entre une topologie physique et une topologie logique ?
+• [Intermédiaire] Comment un routeur utilise-t-il les deux parties d'une adresse IPv4 lors de l'acheminement d'un paquet vers sa destination finale ?
+• [Avancé] Expliquez pourquoi deux équipements situés sur un même réseau physique (reliés par un commutateur) peuvent appartenir à deux réseaux logiques différents.
+
+Exercices pratiques
+
+• + [Débutant] Convertissez en binaire et en décimal les octets hexadécimaux suivants : 0A, 10, 40 et FF.
+• + [Débutant] Convertissez en hexadécimal l'adresse IPv4 suivante : 192.168.10.255.
+• + [Intermédiaire] Convertissez en décimal pointé l'adresse IPv4 codée en hexadécimal : 86.D6.5C.08.
+• + [Intermédiaire] Donnez l'équivalent binaire complet de l'adresse 134.214.0.15.
+
+Exercices difficiles
+
+• + [Avancé] Soit une topologie physique comprenant un commutateur central reliant 10 postes et un routeur. Si les postes 1 à 5 sont dans un sous-réseau logique et les postes 6 à 10 dans un autre, quel chemin logique emprunte un message envoyé du poste 1 au poste 6 ?
+• + [Expert] Écrivez en binaire pur (32 bits) puis en hexadécimal complet (8 caractères) l'adresse IPv4 223.255.128.1.
+
+PARTIE 2 : Format IPv4, Classes & Adresses Particulières
+
+
+Questions de cours
+
+• [Débutant] Combien d'adresses IPv4 théoriques existent au total, et quelle est leur plage complète ?
+• [Débutant] Quels sont les rôles respectifs des classes d'adresses D et E ?
+• [Débutant] Quelle est l'adresse de bouclage interne (localhost) en IPv4 et à quoi sert-elle ?
+• [Débutant] Quelles sont les trois plages d'adresses privées définies par la norme RFC 1918 ?
+• [Intermédiaire] Comment détermine-t-on la classe d'une adresse IPv4 (A, B ou C) en observant uniquement les premiers bits de son premier octet ?
+• [Intermédiaire] Pourquoi les adresses privées ne sont-elles pas routées sur Internet et quel est leur principal intérêt ?
+• [Intermédiaire] Quelle est la signification de l'adresse 0.0.0.0 dans une table de routage ?
+• [Intermédiaire] Pourquoi l'adresse 255.255.255.255 ne provoque-t-elle pas une inondation de tout Internet lors d'un envoi ?
+• [Avancé] Comparez le nombre de réseaux disponibles et le nombre de machines par réseau entre les classes A, B et C (en justifiant par les bits fixés).
+• [Avancé] Pourquoi l'adressage par classes (A, B, C) a-t-il rapidement montré ses limites sur Internet ?
+
+Exercices pratiques
+
+• + [Débutant] Identifiez la classe (A, B, C, D ou E) des adresses suivantes : 14.52.8.1, 191.255.0.1, 224.0.0.5, 192.168.1.1.
+• + [Débutant] Indiquez si chacune des adresses suivantes est publique ou privée : 10.254.12.3, 172.32.0.1, 172.16.255.254, 192.169.1.1.
+• + [Intermédiaire] Pour l'adresse de classe B 132.227.45.12, donnez l'adresse du réseau et l'adresse de diffusion (broadcast) dirigée vers ce réseau.
+• [Intermédiaire] Calculez le nombre exact de réseaux possibles en classe B et en classe C.
+• [Avancé] Retrouvez par le calcul binaire les bornes minimale et maximale du premier octet d'une adresse de classe C (192 à 223).
+
+Exercices difficiles
+
+• + [Avancé] Une machine possède l'adresse 172.31.128.45 en adressage par classe. Est-elle sur Internet ? Quelle est son adresse de réseau et son adresse de diffusion ?
+• [Expert] Démontrez mathématiquement pourquoi une adresse de classe A contient 2²⁴ adresses théoriques mais seulement 127 réseaux (en tenant compte de 0.0.0.0 et 127.0.0.0).
+
+PARTIE 3 : Le mécanisme NAT (Network Address Translation)
+
+
+Questions de cours
+
+• [Débutant] Que signifie l'acronyme NAT et quel est son objectif principal ?
+• [Débutant] Quelle adresse IP est modifiée par le routeur NAT lorsqu'un paquet quitte le réseau local vers Internet ?
+• [Intermédiaire] Pourquoi le routeur NAT modifie-t-il parfois le numéro de port source d'un paquet sortant ?
+• [Intermédiaire] Comment la réponse d'un serveur web extérieur parvient-elle à retrouver la bonne machine locale derrière une box NAT ?
+• [Avancé] Expliquez le fonctionnement du NAT port forwarding pour un serveur hébergé dans un réseau privé.
+• [Expert] Quelles informations minimales doivent être enregistrées dans une table NAT dynamique pour gérer simultanément les requêtes web de plusieurs postes locaux ?
+
+Exercices pratiques
+
+• [Débutant] Un poste local (10.0.0.5, port 4321) envoie une requête HTTP (port 80) vers le serveur 93.184.216.34 via une box d'adresse publique 82.64.10.2. Donnez les 4 champs d'en-tête (IP src, IP dst, Port src, Port dst) à la sortie de la box (en supposant que le port source n'est pas modifié).
+• [Intermédiaire] Reprenez l'exercice précédent et donnez les 4 champs d'en-tête du paquet de réponse du serveur web avant, puis après avoir traversé la box NAT au retour.
+• [Intermédiaire] Deux postes (192.168.1.10 et 192.168.1.11) envoient simultanément une requête HTTPS (port 443) vers 1.1.1.1 en utilisant tous deux le port source 50000. Décrivez les transformations effectuées par la box (203.0.113.5).
+• [Avancé] Un administrateur configure un port forwarding sur la box 198.51.100.1 pour rediriger le port Telnet (23) vers le serveur interne 10.0.0.2 (port 23). Un client externe 45.12.3.4 (port source 61000) s'y connecte. Donnez l'en-tête du paquet à l'entrée et à la sortie de la box.
+
+Exercices difficiles
+
+• [Avancé] Analysez un extrait de table NAT et déterminez, pour un paquet entrant donné, s'il sera accepté et routé vers une machine locale ou rejeté par le routeur.
+• [Expert] Deux machines internes communiquent avec deux serveurs web externes distincts en utilisant exactement le même port source local (12345). Expliquez pas à pas comment la table NAT évite toute collision lors des réponses entrantes.
+
+PARTIE 4 : Sous-réseaux IPv4 & Masques (Netmask)
+
+
+Questions de cours
+
+• [Débutant] Quelles sont les deux notations possibles pour écrire un masque de sous-réseau ?
+• [Débutant] Comment obtient-on l'adresse d'un sous-réseau et l'adresse de diffusion à partir des bits de la partie machine (HOST_ID) ?
+• [Débutant] Quelle opération logique permet de retrouver l'adresse de sous-réseau à partir de l'adresse IP d'une machine et de son masque ?
+• [Intermédiaire] Quelles sont les trois parties d'une adresse IPv4 lors d'un découpage en sous-réseaux (NET_ID, SUBNET_ID, HOST_ID) ?
+• [Intermédiaire] Pourquoi retire-t-on toujours 2 au nombre théorique d'adresses (\(2^n - 2\)) pour calculer le nombre de machines utilisables dans un sous-réseau ?
+• [Intermédiaire] Quelle est la règle structurelle en binaire qui définit si une suite de 32 bits est un masque de sous-réseau valide ?
+• [Avancé] Expliquez la particularité des masques /31 (cas limite) et /32 en termes de nombre d'adresses et de diffusion.
+• [Avancé] Comment vérifie-t-on mathématiquement si deux machines appartiennent au même sous-réseau ?
+
+Exercices pratiques
+
+• + [Débutant] Convertissez les masques CIDR suivants en notation décimale pointée : /8, /16, /24, /22, /27, /30.
+• + [Débutant] Convertissez les masques suivants en notation CIDR : 255.255.128.0, 255.255.255.192, 255.255.248.0, 255.0.0.0.
+• + [Débutant] Parmi ces propositions, lesquelles sont des masques valides : 255.255.244.0, 255.255.254.0, 255.192.255.0, 255.255.255.252 ? Justifiez.
+• + [Intermédiaire] Combien de machines utilisables peut contenir un sous-réseau avec un masque /25 ? Et avec un masque /20 ?
+• + [Intermédiaire] Pour le réseau 192.168.8.64/27, déterminez : l'adresse du réseau précédent, l'adresse du réseau suivant, la première machine, la dernière machine et l'adresse de diffusion.
+• + [Intermédiaire] Une machine a l'adresse 172.16.45.130 avec le masque 255.255.255.128. Quelle est l'adresse de son sous-réseau et son adresse de diffusion ?
+• + [Avancé] Les deux machines 10.12.67.200/21 et 10.12.71.15/21 sont-elles dans le même sous-réseau ? Démontrez-le par le calcul.
+• + [Avancé] On découpe le réseau de classe B 134.214.0.0 en 64 sous-réseaux. Donnez le nouveau masque (CIDR et décimal), le nombre de machines par sous-réseau, ainsi que l'adresse des 3 premiers et du dernier sous-réseau.
+
+Exercices difficiles
+
+• [Avancé] Une entreprise dispose du réseau 192.168.10.0/24 et souhaite créer 6 sous-réseaux de taille égale. Quel masque doit-elle choisir ? Combien de sous-réseaux seront réellement créés et combien de machines par sous-réseau seront disponibles ?
+• [Avancé] Pour la machine 145.28.199.77/19, trouvez l'adresse de son sous-réseau, sa plage d'adresses utilisables, son adresse de diffusion, et l'adresse du sous-réseau immédiatement suivant.
+• [Expert] On vous donne un réseau de classe A 10.0.0.0/8. Vous devez créer au moins 500 sous-réseaux contenant chacun au moins 10 000 machines. Ce découpage est-il possible ? Si oui, donnez le ou les masques valides.
+• [Expert] Soit le réseau 172.20.0.0/16. On souhaite découper ce réseau en sous-réseaux de taille variable (VLSM) : un sous-réseau A de 1000 machines, un sous-réseau B de 500 machines et deux sous-réseaux C et D de 60 machines chacun. Proposez un plan d'adressage sans chevauchement.
+
+PARTIE 5 : Adressage sans classe (CIDR) & Agrégation
+
+
+Questions de cours
+
+• [Débutant] Que signifie l'acronyme CIDR et quel est son principal avantage par rapport aux classes d'adresses ?
+• [Débutant] Pourquoi est-il indispensable d'accompagner une adresse réseau de son masque en adressage CIDR ?
+• [Intermédiaire] Qu'est-ce que l'agrégation de sous-réseaux (supernetting) et quel impact a-t-elle sur les tables de routage ?
+• [Intermédiaire] Pourquoi les tables de routage doivent-elles être triées du masque le plus long au masque le plus court ?
+• [Avancé] Expliquez le principe du longest matching network prefix (correspondance du préfixe réseau le plus long) lors du routage d'un paquet.
+• [Avancé] Pourquoi l'organisme international a-t-il attribué les blocs d'adresses IPv4 restants par zones géographiques à partir de 1995 ?
+
+Exercices pratiques
+
+• [Débutant] Une organisation a besoin de 2000 adresses IP. Quel masque CIDR minimal doit-elle demander ? Combien d'adresses seront effectivement allouées ?
+• [Intermédiaire] Agrégez les deux réseaux contigus suivants en une seule route : 193.127.32.0/24 et 193.127.33.0/24.
+• [Intermédiaire] Agrégez les quatre réseaux suivants : 192.168.16.0/24, 192.168.17.0/24, 192.168.18.0/24 et 192.168.19.0/24.
+• [Avancé] Pourquoi ne peut-on pas agréger 193.127.33.0/24 et 193.127.34.0/24 avec un masque /23 ? Quel est le plus petit bloc agrégé qui les englobe, et quels réseaux supplémentaires inclut-il ?
+• [Avancé] Soit une table de routage contenant :
+	• 132.227.0.0/23 -> prochain saut 10.0.0.1
+	• 132.227.0.0/16 -> prochain saut 10.0.0.2
+	• 0.0.0.0/0 -> prochain saut 10.0.0.254
+Vers quel prochain saut seront envoyés des paquets à destination de 132.227.1.254, 132.227.2.1 et 132.228.0.1 ?
+
+Exercices difficiles
+
+• [Avancé] Agrégez au plus juste l'ensemble des réseaux suivants en une seule ligne de table de routage : 172.16.8.0/24, 172.16.9.0/24, 172.16.10.0/23 et 172.16.12.0/22.
+• [Expert] Un routeur reçoit un paquet à destination de 195.42.19.130. Sa table de routage contient les entrées suivantes (dans le désordre) :
+	• 195.42.0.0/16 -> R1
+	• 195.42.16.0/22 -> R2
+	• 195.42.19.128/25 -> R3
+	• 195.42.18.0/23 -> R4
+	• 0.0.0.0/0 -> R5
+Réordonnez la table selon la règle du longest matching prefix et déterminez la route choisie.
+
+PARTIE 6 : Configuration d'une interface réseau
+
+
+Questions de cours
+
+• [Débutant] Quels sont les trois paramètres de base nécessaires pour configurer une interface réseau IPv4 afin qu'elle puisse communiquer localement et sur Internet ?
+• [Débutant] Quel est le rôle de la passerelle par défaut (default gateway) ?
+• [Intermédiaire] Quelles sont les deux lignes ajoutées automatiquement dans la table de routage d'une machine lorsqu'on configure son adresse IP, son masque et sa passerelle par défaut ?
+• [Intermédiaire] Sous Linux/Unix, à quoi servent respectivement les commandes ip addr add, ip link set up et ip route add ?
+
+Exercices pratiques
+
+• [Débutant] Écrivez les deux commandes Linux permettant d'attribuer l'adresse 192.168.1.50/24 à l'interface eth0 et de l'activer.
+• [Débutant] Écrivez la commande Linux permettant de définir 192.168.1.254 comme passerelle par défaut.
+• [Intermédiaire] On exécute sous Linux :
+ip addr add 192.168.9.3/22 dev eth0
+ip route add 0.0.0.0/0 via 192.168.8.1
+Reconstituez les deux lignes exactes de la table de routage (Destination, Masque en décimal pointé, Passerelle, Interface).
+• [Avancé] Un administrateur configure un poste avec l'IP 10.20.35.12/20 et la passerelle 10.20.48.1. La configuration est-elle fonctionnelle pour accéder à Internet ? Justifiez par le calcul.
+
+Exercices difficiles
+
+• [Avancé] Un poste configuré en 172.16.12.5/23 arrive à communiquer avec 172.16.13.200, mais ne parvient pas à joindre 172.16.14.1 bien que les deux machines soient sur le même switch. Expliquez pourquoi et comment résoudre ce problème.
+• [Expert] Soit la table de routage d'un hôte Linux :
+	• 192.168.100.64 | 255.255.255.192 | - | eth0
+	• 10.0.0.0 | 255.0.0.0 | 192.168.100.65 | eth0
+	• 0.0.0.0 | 0.0.0.0 | 192.168.100.126 | eth0
+Déterminez quelle interface et quelle passerelle sont utilisées pour joindre : 192.168.100.120, 10.45.2.1, 192.168.100.130 et 8.8.8.8.
+
+PARTIE 7 : Adressage IPv6
+
+
+Questions de cours
+
+• [Débutant] Pourquoi a-t-on créé le protocole IPv6, et sur combien de bits une adresse IPv6 est-elle codée ?
+• [Débutant] Combien d'hextets composent une adresse IPv6 et quelle est la taille (en bits) de chaque hextet ?
+• [Débutant] Quelles sont les écritures compressées des adresses IPv6 non attribuée et localhost ?
+• [Débutant] Par quel préfixe commencent les adresses privées en IPv6 ?
+• [Intermédiaire] Quelles sont les deux règles permettant de compresser l'écriture d'une adresse IPv6 ?
+• [Intermédiaire] Expliquez la structure en trois parties d'une adresse IPv6 (préfixe public, topologie locale, Interface ID) et donnez la taille en bits de chacune.
+• [Intermédiaire] Définissez les trois types d'adresses IPv6 : unicast, multicast et anycast (selon le cours).
+• [Avancé] Quelles sont les deux méthodes d'attribution automatique de la partie machine (Interface ID sur 64 bits) en IPv6 ?
+• [Avancé] Expliquez pourquoi le passage complet d'IPv4 à IPv6 prend plusieurs décennies et comment les deux protocoles fonctionnent aujourd'hui.
+
+Exercices pratiques
+
+• [Débutant] Compressez au maximum les adresses IPv6 suivantes :
+	1. 2001:0DB8:0000:1111:0000:0000:0000:0200
+	2. FE80:0000:0000:0000:0123:4567:89AB:CDEF
+	3. 2001:0000:0000:0005:0000:0000:0000:0001
+• [Débutant] Décompressez (écrivez sur 32 chiffres hexadécimaux complets) les adresses suivantes :
+	1. 2001:DB8::1
+	2. FD00:12:0:4::AB
+	3. ::1
+• [Intermédiaire] Pourquoi l'écriture compressée 2001::1111::200 est-elle invalide ?
+• [Intermédiaire] Dans l'adresse 2001:0DB8:85A3:0042:0000:8A2E:0370:7334, identifiez le préfixe de localisation publique, le champ de topologie locale (subnet) et l'Interface ID.
+• [Avancé] Calculez l'Interface ID (64 bits) généré à partir de l'adresse MAC 00:A0:24:E3:FA:4B en utilisant la méthode vue en cours (insertion de FFFE et inversion du 6ème bit).
+
+Exercices difficiles
+
+• [Avancé] Générez l'Interface ID IPv6 complet à partir de l'adresse MAC 34:17:EB:9C:02:1F en détaillant l'opération binaire sur le premier octet.
+• [Expert] Une entreprise reçoit le préfixe public 2001:0DB8:ACAD::/48. Elle souhaite créer un sous-réseau pour son service informatique (numéro de sous-réseau 1A en hexadécimal) et y connecter un serveur dont la carte réseau a l'adresse MAC 00:1B:63:84:45:E6. Donnez l'adresse IPv6 complète et compressée de ce serveur.

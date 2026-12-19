@@ -1,0 +1,187 @@
+Voici plusieurs TP notés, j'aimerais que pour chacun tu me guides pas à pas sur comment les résoudre, ainsi que tu me donnes les notions importantes à savoir, les exercices à savoir faire, et des examens type :
+
+
+- Notions à voir
+- Exercice à savoir faire
+- Cours à voir
+- Examens types
+
+____________________________________
+____________________________________
+____________________________________
+
+Vous devrez traiter 6 réseaux distincts dans ce sujet
+Les réseaux sont indépendants les uns des autres : vous pouvez les faire dans l'ordre que
+vous voulez.
+
+Pour chaque réseau à traiter vous avez 5 machines M1, M2, M3, M4 et M5 dans
+5 sous réseaux-distincts, chacune reliée à son propre switch S1, S2, S3, S4 et S5.
+Vous ne pouvez pas changer la configuration (IP/Masque) des interfaces des machines.
+Attention : la machine MS n'a pas le même masque que les autres machines.
+Vous avez à votre disposition 4 routeurs avec 3 interfaces chacun que vous pouvez brancher sur les
+switchs. Le nom des routeurs commence par R
+
+Pour traiter le premier réseau, vous choisissez dans le menu déroulant en haut à gauche puis vous le configurez :
+- Vous branchez les interfaces des routeurs sur les switchs (menu déroulant)
+- Vous configurez les interfaces réseaux des routeurs (IP/Masque) :
+    **les routeurs doivent prendre les dernières adresses des sous réseaux**
+- Vous indiquez les routes sur les machines et routeurs
+- Vous vérifirez visuellement sur le graphique en bas de la page
+
+Objectifs à atteindre pour chaque réseau, les objectifs sont classés par ordre de priorité :
+- Vous devez impérativement respecter la ou les contraintes indiquées pour chaque réseau et
+    obtenir une matrice de ping complètement verte
+- Le chemin d'une machine à une autre doit traverser le moins de routeurs possible :
+    le nombre de routeurs traversés quand toutes les machines se pinguent doit être minimal
+- Le nombre de routes définies sur chaque routeur devra être minimal, vous devrez agréger les routes quand cela est possible
+
+Avant de commencer, consultez l'aide en bas de la page
+==================== Réseau 1 ====================
+- Choisissez Réseau 1 dans le menu en haut à gauche de la page web.
+- Faites un réseau supportant la panne d'un seul routeur mais pas n'importe lequel
+- Pour cela, proposez une topologie avec le maximum de redondances et ajoutez des routes redondantes sur les routeurs
+    Si il existe deux routes distinctes pour allez d'un point à l'autre, ajoutez ces deux routes pour minimiser le
+    nombre de pings en échec en cas de panne de routeur. Le correcteur automatique va simuler la panne de chaque
+    routeur à tour de rôle et calculer pour chaque panne le nombre de ping qui fonctionne encore. Les switchs
+    tombent pas encore en panne. Vous pouvez tester la panne d'un routeur en cliquant sur le bouton permettant d'éteindre
+    ou d'allumer un routeur.
+- Quand vous avez fini, cliquez sur le bouton "Valider et enregistrer le réseau final"
+
+==================== Réseaux 2 à 6 ====================
+- Choisissez le réseau dans le menu en haut à gauche de la page web.
+- Le réseau à été configuré pour vous mais il contient une unique panne ou ne respecte pas l'un des objectifs à
+    atteindre énoncés en préambule. Vous devez faire en sorte que les trois objectifs soit atteints pour chaque réseau
+- Pensez à cliquer sur les cases de la matrice de ping. Si vous bloquez sur un réseau, passez au réseau suivant.
+- Quand vous avez fini, cliquez sur le bouton "Valider et enregistrer le réseau final"
+
+========================================
+
+Déposez votre fichier Filius au plus tard à xxhxx
+Le barème tiendra compte des éléments suivants :
+    - Le respect des consignes pour construire le schéma du réseau : adresses des sous-réseaux, des machines et des routeurs
+        , le nombre de machines, de switchs et de routeurs, le diamètre du réseau minimal
+    - Le nombre de ping qui fonctionne entre les machines
+    - Le bon choix de la passerelle des machines
+    - Les tables de routage mettant en oeuvre les plus courts chemins
+    - Les tables de routages agrégées
+
+____________________________________
+____________________________________
+____________________________________
+
+
+Sujet TP noté avec Filius :
+
+Soit le réseau 10.0.0.0/24. Ce réseau est découpé en 5 sous réseaux (SR) de taille égale pouvant contenir chacun exactement
+30 machines.
+1) Listez sur votre brouillon les adresses des 5 sous-réseaux de SR1 à SR5, dans l'ordre croissant de la numérotation des sous
+réseaux et en commençant à 10.0.0.0 pour SR1.
+2) Faites le schéma du réseau en respectant les consignes suivantes :
+    - Chaque sous-réseau est représenté par un et un seul switch
+    - Le nom de chaque switch doit être SRi où i est le numéro du sous réseau correspondant
+        à ce swtich, i variant de 1 à 5
+    - Chaque sous-réseau SRi contient une et une seule machine Mi reliée au switch SRi
+    - 3 routeurs permettent d'interconnecter les sous-réseaux SRi : l'un des routeurs est relié à
+        3 switchs et seulement 3, les deux autres sont reliés à 2 switchs et seulement deux,
+        de telle sorte qu'il existe au moins un chemin pour aller de n'importe quel switch à n'importe
+        quel autre. Vous ne devez pas ajouter d'autre liaison. Il n'y a pas de liaison directe entre
+        routeurs. Chaque switch doit être relié à au plus deux routeurs.
+    A ce stade il y a plusieurs solutions possibles. Pour vous aider, vous trouverez ci-dessous deux exemples types de schéma auquel vous pouvez aboutir
+        Premier exemple :
+            [Machine] M1 -> [Sous-Réseau] SR1 -> [Réseau] R12
+            [Machine] M2 -> [Sous-Réseau] SR2 -> [Réseau] R12
+            [Machine] M2 -> [Sous-Réseau] SR2 -> [Réseau] R23
+            [Machine] M3 -> [Sous-Réseau] SR3 -> [Réseau] R23
+            [Machine] M3 -> [Sous-Réseau] SR3 -> [Réseau] R345
+            [Machine] M4 -> [Sous-Réseau] SR4 -> [Réseau] R345
+            [Machine] M5 -> [Sous-Réseau] SR5 -> [Réseau] R345
+
+        Deuxième exemple :
+            [Machine] M1 -> [Sous-Réseau] SR1 -> [Réseau] R15
+            [Machine] M2 -> [Sous-Réseau] SR2 -> [Réseau] R23
+            [Machine] M3 -> [Sous-Réseau] SR3 -> [Réseau] R23
+            [Machine] M3 -> [Sous-Réseau] SR3 -> [Réseau] R345
+            [Machine] M4 -> [Sous-Réseau] SR4 -> [Réseau] R345
+            [Machine] M5 -> [Sous-Réseau] SR5 -> [Réseau] R345
+            [Machine] M5 -> [Sous-Réseau] SR5 -> [Réseau] R15
+    - Ajoutez un 4ème routeur relié à 2 switchs et seulement deux de telle sorte qu'ils minimise le diamètre
+        du réseau, c'est à dire le nombre maximum de routeurs traversés pour aller d'une machine à une
+        autre machine en considérant toutes les machines du réseau. Vous ne pourrez pas trouver le diamètre
+        minimal du réseau sans faire plusieurs schémas sur votre brouillon. Chaque switch doit être relié à au plus
+        deux routeurs. Dans les schémas ci-dessus avant l'ajout du 4e routeur, le diamètre était égal à 3. Après
+        l'ajout du 4e routeur, le diamètre doit être égal à 2.
+    - Le nom de chaque routeur doit indiquer à quels sous-réseau il est relié : R357 s'il est relié à SR3,
+        SR5 et SR7, R34 s'il est relié à SR3 et SR4, en respectant l'ordre croissant dans les chiffres
+        des sous réseaux (R537 n'est pas possible)
+3) Attribuez les adresses IP aux machines et routeurs en respectant les consignes suivantes :
+    - La machine Mi prend la première adresse de SRi
+    - Les routeurs prennent les dernières adresses de SRi par ordre croissant du numéro de routeur :
+        le plus petit numéro prend la dernière adresse, le plus petit numéro suivant prend l'avant dernière adresse
+        etc... par exemple si R357, R34 et R36 sont reliés à SR3, R34 prend la dernière adresse de SR3, R36 prend l'avant dernière adresse,
+        R357 prend l'avant avant dernière adresse etc...
+    - Reportez le dernier octect de l'adresse IP de chaque équipement sur le schéma de votre brouillon
+4) Sur votre brouillon, faites les tables de routage des machines et des routeurs en respectant les consignes suivantes :
+    - Le critère pour déterminer le plus court chemin est le nombre de sauts c'est à dire le nombre de routeurs traversés
+        pour atteindre la destination
+    - Chaque machine doit choisir une unique passerelle : vous devez prendre celle qui garanti le plus court chemin vers un
+        maximum de sous réseaux destinations : en cas d'égalité, prenez celle qui correspond au routeur de plus petit numéro
+    - Pour chaque routeur, faites sa table de routage sans agrégation :
+        * Listez exhaustivement les prochains sauts potentiels
+        * Pour chaque SR non directement connecté à lui, trouvez le côut du meilleur chemin et le ou les prochains sauts pour l'atteindre.
+            En cas d'égalité entre plusieurs chemins possibles ayant le cout minimum, vous choisirez le prochain saut qui maximise le nombre
+            de lignes de la table qui pourront être agrégées, c'est à dire celui qui apparait le plus souvent sur l'ensemble des lignes. En
+            cas de nouvelle égalité, vous choisirez celui avec le plus petit numéro
+    - Aggrégez au maximum les tables de routage des routeurs, vous devrez obtenir la table de routage qui compte le moins de lignes possibles,
+        sans modifier le routage. Lorsque vous agrégez plusieurs lignes ayant le même prochain saut, l'agrégation que vous proposerez doit être
+        la plus petite possible, c'est à dire celle qui minimise le nombre de machines contenues dans le sous réseau agrégé
+5) Mettez en place l'architecture proposée dans Filius. Vous devrez respecter les noms pour les machines, switchs et routeurs. Configurez les
+    adresses IP des machines et des routeurs, la passerelle de chaque machine, la table de routage agrégée de chaque routeur (ou non agrégée si
+    vous n'êtes pas sur de votre agrégation). Testez que tout fonctionne avec des traceroute entre les machines. Vérifiez que les chemins pris
+    correspondent au chemin le plus court.
+
+____________________________________
+____________________________________
+____________________________________
+
+Exemple de correction non terminée (donc pas entièrement juste) :
+
+1) Pour chaque carte réseau (interface) de routeur  qui vous est nécessaire, indiquer à quel switch elle est reliée, son adresse IP et son masque
+
+Interfaces  |M1     |M2     |M3     |M4     |M5     |R123   |R145   |R245   |R345   |
+_____________________________________________________________________________________
+Switch 1    |S1     |S2     |S3     |S4     |S5     |[S1 choix]|[S1 choix]|[S2 choix]|[S3 choix]|
+IP 1        |8.0.56.1|8.0.57.1|8.0.58.1|8.0.59.1|8.0.60.1|8.0.56.254|8.0.56.253|8.0.57.253|8.0.58.253|
+Masque 1    |255.255.255.0|255.255.255.0|255.255.255.0|255.255.255.0|255.255.252.0|255.255.255.0|255.255.255.0|255.255.255.0|255.255.255.0|
+_____________________________________________________________________________________
+Switch 2    |S1     |S2     |S3     |S4     |S5     |[S2 choix]|[S4 choix]|[S4 choix]|[S4 choix]|
+IP 2        |       |       |       |       |       |8.0.57.254|8.0.59.254|8.0.59.253|8.0.59.252|
+Masque 2    |       |       |       |       |       |255.255.255.0|255.255.255.0|255.255.255.0|255.255.255.0|
+_____________________________________________________________________________________
+Switch 3    |S1     |S2     |S3     |S4     |S5     |[S3 choix]|[S5 choix]|[S5 choix]|[S5 choix]|
+IP 3        |       |       |       |       |       |8.0.58.254|8.0.63.254|8.0.63.253|8.0.63.252|
+Masque 3    |       |       |       |       |       |255.255.255.0|255.255.252.0|255.255.252.0|255.255.252.0|
+
+2) Pour chaque machine ou routeur, indiquez les routes nécessaires avec leur destination (adresse du réseau et masque) et le prochain saut (passerelle) pour l'atteindre
+
+Interfaces  |M1     |M2     |M3     |M4     |M5     |R123   |R145   |R245   |R345   |
+_____________________________________________________________________________________
+Switch 1    |S1     |S2     |S3     |S4     |S5     |8.0.59.0|8.0.57.0|8.0.56.0|8.0.|
+IP 1        |       |       |       |       |       |       |       |       |       |
+Masque 1    |       |       |       |       |       |       |       |       |       |
+_____________________________________________________________________________________
+Switch 2    |S1     |S2     |S3     |S4     |S5     |8.0.60.0|       |       |       |
+IP 2        |       |       |       |       |       |       |       |       |       |
+Masque 2    |       |       |       |       |       |       |       |       |       |
+_____________________________________________________________________________________
+Switch 3    |S1     |S2     |S3     |S4     |S5     |8.0.59.0|       |       |       |
+IP 3        |       |       |       |       |       |       |       |       |       |
+Masque 3    |       |       |       |       |       |       |       |       |       |
+_____________________________________________________________________________________
+Switch 4    |S1     |S2     |S3     |S4     |S5     |8.0.60.0|       |       |       |
+IP 4        |       |       |       |       |       |       |       |       |       |
+Masque 4    |       |       |       |       |       |       |       |       |       |
+_____________________________________________________________________________________
+Switch 5    |S1     |S2     |S3     |S4     |S5     |       |       |       |       |
+IP 5        |       |       |       |       |       |       |       |       |       |
+Masque 5    |       |       |       |       |       |       |       |       |       |
+

@@ -1,0 +1,267 @@
+
+PARTIE 1 : LES ARBRES AVL
+
+
+1. Questions de cours
+
+
+Débutant
+
+1. Quelle est la propriété fondamentale d'équilibre que doit respecter chaque nœud d'un arbre AVL ?
+2. Quelles sont les quatre opérations de rééquilibrage utilisées dans un arbre AVL ?
+3. Que signifient les initiales AVL ?
+4. Quelle est la complexité temporelle dans le pire des cas d'une insertion dans un arbre AVL à n nœuds ?
+5. Quelle est la complexité temporelle d'une rotation (simple ou double) ?
+6. Comment se décompose une rotation double à droite ?
+7. Comment se décompose une rotation double à gauche ?
+8. Quelles sont les deux façons de stocker l'information d'équilibre dans chaque nœud d'un AVL ?
+9. Quel est le facteur de déséquilibre (diff) d'un nœud feuille ?
+10. Quelles valeurs peut prendre le champ diff dans un arbre AVL équilibré ?
+
+Intermédiaire
+
+11. Dans quel cas précis déclenche-t-on une rotation simple à droite lors d'une insertion ?
+12. Dans quel cas précis déclenche-t-on une rotation double à droite lors d'une insertion ?
+13. Quelles sont les valeurs de diff d'un nœud N et de son fils droit D qui déclenchent une rotation simple à gauche ?
+14. Quelles sont les valeurs de diff d'un nœud N et de son fils droit D qui déclenchent une rotation double à gauche ?
+15. Combien de rotations au maximum sont effectuées lors d'une insertion dans un AVL ? Pourquoi ?
+16. Que devient la hauteur globale d'un sous-arbre de racine N après avoir subi une rotation de rééquilibrage suite à une insertion ?
+17. Pourquoi la phase de remontée après insertion peut-elle s'arrêter dès qu'un nœud ancêtre conserve son diff inchangé ?
+18. Quels sont les trois sous-cas à distinguer pour mettre à jour les déséquilibres lors d'une rotation double à droite ?
+19. Comment gère-t-on la phase de remontée pour mettre à jour les diff dans une implémentation récursive de l'insertion ?
+20. Citez deux méthodes pour gérer la mise à jour des déséquilibres dans une implémentation itérative de l'insertion AVL.
+
+Avancé
+
+21. Pourquoi, dans une insertion itérative, suffit-il de mémoriser uniquement le nœud N le plus bas sur le chemin d'insertion ayant un champ diff != 0 ?
+22. Pourquoi les nœuds situés entre un nœud N (ayant diff != 0) et un ancêtre A ne peuvent-ils pas provoquer de rotation lors d'une insertion sous N ?
+23. Expliquez pourquoi le champ diff du sous-arbre gauche après une rotation double à droite vaut max(0, -diff) (où diff est l'ancien déséquilibre du petit-fils gauche-droit).
+24. Expliquez pourquoi le champ diff du sous-arbre droit après une rotation double à droite vaut min(0, -diff).
+25. Comparez le coût spatial et la facilité de mise à jour entre le stockage de la hauteur absolue et le stockage du facteur diff dans les nœuds.
+
+Expert
+
+26. Démontrez pourquoi une rotation (simple ou double) suite à une insertion rétablit systématiquement la hauteur qu'avait le sous-arbre avant l'insertion.
+27. Démontrez qu'après une insertion dans un sous-arbre équilibré, le déséquilibre d'un ancêtre ne peut jamais dépasser +2 ou -2.
+28. Démontrez formellement que si un nœud N atteint un déséquilibre de ± 2 après insertion, son fils dans la direction du déséquilibre a nécessairement un diff égal à +1 ou -1 (et jamais 0).
+29. Prouvez que la hauteur h d'un arbre AVL à n nœuds est toujours en \(O(\log n)\).
+30. Expliquez en quoi le passage par référence (ou pointeur de pointeur) du paramètre pN est indispensable dans la signature de AVL_Rotation_Droite.
+
+2. Exercices pratiques
+
+
+Débutant
+
+31. + Insérez successivement les clés 10, 20, 30 dans un arbre AVL vide et dessinez l'arbre final avec les diff.
+32. Insérez successivement les clés 30, 20, 10 dans un arbre AVL vide et dessinez l'arbre final avec les diff.
+33. Insérez successivement les clés 10, 30, 20 dans un arbre AVL vide et indiquez quelle rotation est appliquée.
+34. Insérez successivement les clés 30, 10, 20 dans un arbre AVL vide et indiquez quelle rotation est appliquée.
+35. Calculez le champ diff de chaque nœud d'un arbre binaire composé d'une racine 50, d'un fils gauche 30 (qui a un fils gauche 10) et d'un fils droit 70.
+36. Sur un nœud N de clé 20 (fils gauche 10, fils droit 30) où 10 a pour fils gauche 5 (qui a lui-même un fils gauche 2), identifiez le nœud déséquilibré et le type de rotation à appliquer.
+37. Identifiez le type de rotation nécessaire si un nœud N a diff = -2 et son fils droit a diff = 1.
+38. Identifiez le type de rotation nécessaire si un nœud N a diff = 2 et son fils gauche a diff = 1.
+39. Donnez l'arbre résultant d'une rotation simple à gauche sur la racine d'un arbre contenant 15 (racine), 10 (gauche), 25 (droit), 20 (gauche de 25), 30 (droit de 25).
+40. Indiquez les valeurs des champs diff de tous les nœuds après l'exercice précédent.
+
+Intermédiaire
+
+41. Construisez l'arbre AVL obtenu après l'insertion successive de : 4, 3, 1, 6, 7, 5, 2. Détaillez chaque rotation.
+42. Construisez l'arbre AVL obtenu après l'insertion successive de : 10, 20, 30, 40, 50, 25. Détaillez chaque rotation.
+43. Construisez l'arbre AVL obtenu après l'insertion successive de : 50, 40, 30, 20, 10, 35. Détaillez chaque rotation.
+44. Écrivez en pseudo-code (ou C++) la procédure AVL_Rotation_Gauche(donnée-résultat a : ABR, pN : pointeur sur Nœud) avec mise à jour des diff.
+45. Écrivez en pseudo-code (ou C++) la procédure AVL_Rotation_Double_Gauche(donnée-résultat a : ABR, pN : pointeur sur Nœud) avec mise à jour des diff.
+46. Soit un nœud N (diff = 2), son fils gauche G (diff = -1) et son petit-fils D (diff = 1). Quels seront les nouveaux diff de N, G et D après une rotation double à droite ?
+47. Même question si le petit-fils D avait initialement diff = -1.
+48. Même question si le petit-fils D avait initialement diff = 0 (cas où D est la feuille fraîchement insérée).
+49. Tracez l'état de la pile des ancêtres lors d'une insertion itérative de la clé 18 dans un AVL contenant les clés {20, 10, 30, 5, 15, 25, 35, 17}.
+50. Sur l'arbre obtenu à la question précédente, indiquez quel est le nœud N le plus bas ayant diff != 0 lors de l'insertion de 18.
+
+Avancé
+
+51. Écrivez l'algorithme complet d'insertion récursive dans un AVL en utilisant un booléen hauteurModifiee pour stopper la mise à jour des diff dès que possible.
+52. Écrivez la fonction de vérification estAVL(pN : pointeur sur Nœud) : booléen qui vérifie en O(n) à la fois la propriété d'ABR et l'équilibre AVL d'un arbre quelconque.
+53. Donnez une séquence d'insertion de 7 clés distinctes dans un AVL vide qui déclenche exactement une rotation simple à droite, une rotation simple à gauche, et une rotation double à droite.
+54. Donnez une séquence d'insertion de 7 clés distinctes dans un AVL vide qui produit un arbre parfaitement complet de hauteur 2 sans aucune rotation.
+55. Modifiez la procédure AVL_Rotation_Droite pour qu'elle fonctionne dans le cas où chaque nœud stocke sa hauteur h au lieu du facteur diff.
+
+3. Exercices difficiles
+
+
+Avancé
+
+56. Écrivez l'algorithme complet d'insertion itérative dans un AVL sans utiliser de pile (en utilisant uniquement le pointeur vers le dernier nœud N tel que N->diff != 0 et une seconde descente).
+57. Quel est le nombre minimal de nœuds N(h) d'un arbre AVL de hauteur h ? Écrivez la relation de récurrence et calculez N(0), N(1), N(2), N(3), N(4), N(5).
+58. Dessinez un arbre AVL de hauteur 4 possédant le nombre minimal possible de nœuds (arbre de Fibonacci) et indiquez le diff de chaque nœud.
+59. Prouvez que dans un arbre AVL de hauteur h minimal en nombre de nœuds, aucun nœud interne n'a un facteur diff égal à 0.
+60. Supposez qu'on autorise un déséquilibre maximal de 2 au lieu de 1 (arbre "2-AVL"). Quelles seraient les nouvelles valeurs possibles de diff et combien de cas de rotations simples/doubles faudrait-il prévoir ?
+
+Expert
+
+61. Concevez l'algorithme de suppression dans un arbre AVL (avec mise à jour des diff et rééquilibrage). Expliquez pourquoi, contrairement à l'insertion, la suppression peut nécessiter \(O(\log n)\) rotations.
+62. Dans le cas de la suppression dans un AVL, une rotation simple à droite peut survenir alors que pN->diff = 2 et pN->gauche->diff = 0. Dessinez ce cas, calculez les nouveaux diff après rotation et expliquez pourquoi la hauteur du sous-arbre ne diminue pas dans ce cas précis.
+63. Proposez un algorithme en O(n) permettant de fusionner deux arbres AVL A₁ et A₂ en un seul arbre AVL valide.
+64. Écrivez un algorithme en \(O(\log n)\) permettant de calculer le rang d'un élément (sa position dans l'ordre trié) dans un AVL si l'on s'autorise à ajouter un entier tailleSousArbre dans chaque nœud. Comment maintenir ce champ lors d'une rotation double à droite ?
+65. Démontrez par récurrence que \(N(h) = F_{h+3} - 1\) (où \(F_{k}\) est le k-ième nombre de Fibonacci avec F₁=1, F₂=1), et déduisez-en la borne supérieure exacte de h en fonction de \(\log_\phi(n)\).
+
+PARTIE 2 : LES ARBRES 2-3-4
+
+
+1. Questions de cours
+
+
+Débutant
+
+66. Combien d'éléments (clés) peut contenir un nœud dans un arbre 2-3-4 ?
+67. Combien de sous-arbres (fils) possède un nœud contenant k-1 éléments dans un arbre 2-3-4 ?
+68. Quelle propriété fondamentale lie la profondeur de toutes les feuilles d'un arbre 2-3-4 ?
+69. Comment sont ordonnées les clés à l'intérieur d'un même nœud d'un arbre 2-3-4 ?
+70. Quelles sont les conditions d'ordre sur les éléments des k sous-arbres d'un nœud contenant \(x_1 < \dots < x_{k-1}\) ?
+71. Quelle est la complexité temporelle d'une recherche dans un arbre 2-3-4 contenant n éléments ?
+72. Quelle est la complexité temporelle d'une insertion dans un arbre 2-3-4 contenant n éléments ?
+73. Que se passe-t-il lorsqu'on éclate un nœud plein contenant (e₁, e₂, e₃) ?
+74. Quelles sont les deux stratégies d'éclatement possibles lors d'une insertion dans un arbre 2-3-4 ?
+75. Quelle structure d'arbre binaire est directement équivalente à une implantation des arbres 2-3-4 ?
+
+Intermédiaire
+
+76. Décrivez précisément les étapes de la recherche d'une clé x dans un nœud d'un arbre 2-3-4.
+77. Quel est l'inconvénient majeur de la stratégie d'insertion avec éclatement en remontée ?
+78. Quel invariant structurel est maintenu grâce à la stratégie d'éclatement préventif à la descente ?
+79. Pourquoi l'éclatement à la descente garantit-il qu'un éclatement reste une opération purement locale ?
+80. Lors d'un éclatement à la descente d'un nœud non-racine, combien de configurations possibles existe-t-il pour son nœud père ? Pourquoi ?
+81. Dans quel unique cas la hauteur d'un arbre 2-3-4 augmente-t-elle lors d'une insertion ?
+82. Comment fonctionne la représentation dite « maximale » d'un nœud d'arbre 2-3-4 en mémoire ?
+83. Quel est le principal inconvénient de la représentation maximale d'un arbre 2-3-4 en termes de mémoire ?
+84. Pourquoi un arbre 2-3-4 contenant n éléments a-t-il une hauteur toujours bornée par \(\lfloor \log_2(n+1) \rfloor\) ?
+85. Dans quel cas un arbre 2-3-4 atteint-il sa hauteur maximale pour un nombre d'éléments n donné ?
+
+Avancé
+
+86. Dans quel cas un arbre 2-3-4 atteint-il sa hauteur minimale pour un nombre d'éléments n donné ? Donnez la formule de cette hauteur en fonction de n.
+87. Comparez les coûts en écritures mémoire et en parcours entre l'éclatement à la descente et l'éclatement en remontée.
+88. Expliquez pourquoi l'éclatement à la descente peut parfois effectuer des éclatements qui n'étaient pas strictement nécessaires pour l'insertion en cours.
+89. Expliquez la correspondance exacte entre un 2-nœud, un 3-nœud et un 4-nœud d'un arbre 2-3-4 et les nœuds d'un arbre Rouge-Noir.
+90. Pourquoi le passage par un arbre Rouge-Noir permet-il de résoudre le gaspillage mémoire de la représentation maximale des arbres 2-3-4 ?
+
+Expert
+
+91. Démontrez que la hauteur h d'un arbre 2-3-4 à n clés vérifie toujours : \(\log_4(n+1) \le h \le \log_2(n+1)\).
+92. Prouvez par récurrence que l'éclatement préventif à la descente maintient toujours l'invariant « aucun 4-nœud n'a un 4-nœud pour père », y compris lorsque la racine éclate.
+93. Analysez le nombre maximal d'éclatements pouvant survenir lors d'une insertion avec éclatement en remontée dans un arbre de hauteur h.
+94. Expliquez pourquoi la complexité amortie du nombre d'éclatements par insertion dans un arbre 2-3-4 est en O(1) (et non \(O(\log n)\)) même avec la stratégie d'éclatement en remontée.
+95. Comparez les arbres AVL et les arbres 2-3-4 en termes de : hauteur pire cas, coût de recherche, coût d'insertion et facilité d'implémentation.
+
+2. Exercices pratiques
+
+
+Débutant
+
+96. Soit un arbre 2-3-4 dont la racine contient 15, le fils gauche contient 4, 10, 13 et le fils droit contient 30, 40. Dessinez l'arbre et indiquez où se trouvent ses feuilles.
+97. Sur l'arbre de la question précédente, donnez la liste des nœuds visités lors de la recherche de 12, puis de 35.
+98. Insérez successivement 10, 20, 30 dans un arbre 2-3-4 vide. Dessinez l'arbre résultant.
+99. Insérez ensuite 40 dans l'arbre obtenu à la question précédente. Dessinez l'arbre résultant et indiquez sa nouvelle hauteur.
+100. Éclatez le nœud plein [10, 20, 30] ayant pour sous-arbres S1, S2, S3, S4 et remontez la clé médiane dans un père contenant [50]. Dessinez le résultat.
+101. Éclatez le nœud plein [10, 20, 30] ayant pour sous-arbres S1, S2, S3, S4 et remontez la clé médiane dans un père contenant [5, 50]. Dessinez le résultat.
+102. Combien de clés au minimum et au maximum peut contenir un arbre 2-3-4 de hauteur 2 (racine à profondeur 0, feuilles à profondeur 2) ?
+103. Combien de pointeurs et de clés sont alloués mais inutilisés dans la représentation maximale d'un 2-nœud ?
+104. Vérifiez si l'arbre suivant est un arbre 2-3-4 valide : racine [20], fils gauche [10, 15] avec enfants [5], [12], [18], et fils droit [30] avec enfants [25], [35].
+105. Vérifiez si l'arbre suivant est un arbre 2-3-4 valide : racine [20], fils gauche [10] avec enfants [5], [15], et fils droit [30, 40]. Justifiez.
+
+Intermédiaire
+
+106. Insérez successivement 4, 35, 10, 13, 3, 30, 15, 12, 7, 40, 20, 11, 6 dans un arbre 2-3-4 vide en utilisant la méthode d'éclatement en remontée. Dessinez chaque étape avec éclatement.
+107. Insérez la même séquence 4, 35, 10, 13, 3, 30, 15, 12, 7, 40, 20, 11, 6 dans un arbre 2-3-4 vide en utilisant la méthode d'éclatement à la descente. Dessinez chaque étape avec éclatement.
+108. Comparez les deux arbres finaux obtenus aux questions 106 et 107 (nombre de nœuds, hauteur, répartition des clés).
+109. Insérez successivement les entiers de 1 à 10 dans un arbre 2-3-4 vide avec éclatement à la descente.
+110. Insérez successivement les entiers de 10 à 1 (ordre décroissant) dans un arbre 2-3-4 vide avec éclatement en remontée.
+111. Sur un arbre 2-3-4 où la racine est [50], son fils gauche est [10, 20, 30] et ses petits-fils sont [5], [15], [25], [35, 40, 45], tracez l'insertion de 38 avec éclatement à la descente.
+112. Tracez l'insertion de 38 sur le même arbre que la question 111, mais avec éclatement en remontée.
+113. Définissez la structure de données Noeud234 en C++ / pseudo-code selon la représentation maximale.
+114. Écrivez la fonction rechercher234(A : Arbre234, x : Elément) : booléen en utilisant la représentation maximale.
+115. Écrivez la procédure locale eclaterFils(pere : pointeur sur Noeud234, i : entier) qui éclate le i-ème fils plein de pere (en supposant que pere n'est pas plein).
+
+Avancé
+
+116. Écrivez l'algorithme complet d'insertion avec éclatement à la descente (insererDescente234(donnée-résultat A : Arbre234, x : Elément)), en traitant explicitement le cas où la racine est pleine.
+117. Écrivez l'algorithme auxiliaire insererNonPlein234(pN : pointeur sur Noeud234, x : Elément) appelé lorsque pN n'est pas plein.
+118. Donnez une séquence d'insertion de 8 clés dans un arbre 2-3-4 vide qui provoque une cascade de 2 éclatements consécutifs avec la méthode en remontée.
+119. Traduisez l'arbre 2-3-4 suivant en un arbre binaire Rouge-Noir équivalent : racine [15], fils gauche [4, 10, 13] (feuille), fils droit [30, 40] (feuille).
+120. Écrivez une fonction récursive compterCles(A : Arbre234) : entier et hauteur234(A : Arbre234) : entier (en exploitant le fait que toutes les feuilles sont à la même hauteur pour cette dernière).
+
+3. Exercices difficiles
+
+
+Avancé
+
+121. Écrivez l'algorithme complet d'insertion avec éclatement en remontée (insererRemontee234) en gérant le renvoi éventuel d'une clé médiane et d'un nouveau sous-arbre droit vers l'appelant.
+122. Écrivez un algorithme qui affiche toutes les clés d'un arbre 2-3-4 par ordre croissant (parcours infixe généralisé) en O(n).
+123. Écrivez une fonction estValide234(A : Arbre234) : booléen qui vérifie en un seul parcours que l'arbre respecte le tri des clés, les bornes des sous-arbres et l'égalité de profondeur de toutes les feuilles.
+124. Concevez un algorithme en \(O(\log n)\) pour trouver le minimum, le maximum, et le successeur d'une clé x donnée dans un arbre 2-3-4.
+125. Donnez un algorithme en O(n) pour construire un arbre 2-3-4 de hauteur minimale à partir d'un tableau trié de n éléments.
+
+Expert
+
+126. Décrivez en détail les règles de suppression d'une clé dans un arbre 2-3-4 par approche descendante (emprunt à un frère adjacent et fusion de deux 2-nœuds avec une clé du père) pour éviter de tomber sur une feuille contenant une seule clé.
+127. Tracez la suppression successive des clés 15, 4, et 13 sur l'arbre de la page 324 (racine [15], fils [4, 10, 13] et [30, 40], feuilles [1, 3], [7, 8], [11, 12], [14], [20, 28], [35], [50, 60]) en utilisant l'approche descendante.
+128. Écrivez un algorithme permettant de convertir directement un arbre 2-3-4 en un arbre Rouge-Noir valide en O(n), et prouvez que l'arbre obtenu respecte toutes les propriétés des arbres Rouge-Noir (hauteur noire constante, pas de deux nœuds rouges consécutifs).
+129. Inversement, écrivez un algorithme en O(n) permettant de reconstruire l'unique arbre 2-3-4 correspondant à un arbre Rouge-Noir valide donné en entrée.
+130. Analysez le comportement de cache (localité spatiale) d'un arbre 2-3-4 par rapport à un arbre AVL lors d'une recherche sur de très grands volumes de données, et expliquez le lien avec les B-arbres utilisés dans les systèmes de fichiers et bases de données.
+
+PARTIE 3 : SYNTHÈSE TRANSVERSALE (AVL vs 2-3-4)
+
+
+1. Questions de cours
+
+
+Débutant
+
+131. Quel point commun fondamental partagent les arbres AVL et les arbres 2-3-4 concernant la complexité de leurs opérations ?
+132. Quelle structure garantit une hauteur strictement identique pour toutes ses feuilles : l'AVL ou l'arbre 2-3-4 ?
+133. Quelle structure utilise des rotations pour se rééquilibrer, et laquelle utilise des éclatements de nœuds ?
+
+Intermédiaire
+
+134. Pourquoi un arbre AVL peut-il avoir deux feuilles à des profondeurs différentes alors qu'il est dit « équilibré » ?
+135. Comparez la manière dont la hauteur de l'arbre augmente lors d'une insertion dans un AVL versus dans un arbre 2-3-4.
+136. Dans quelle structure (AVL ou 2-3-4) l'insertion en une seule passe descendante sans remontée est-elle la plus naturelle à concevoir ? Pourquoi ?
+
+Avancé
+
+137. Comparez le nombre maximal de modifications de pointeurs (restructurations) lors d'une insertion dans un AVL, un 2-3-4 à la descente, et un 2-3-4 en remontée.
+138. Dans un contexte où l'on effectue 99 % de recherches et 1 % d'insertions, quelle structure entre l'AVL et l'arbre 2-3-4 (implanté en Rouge-Noir) est théoriquement la plus rapide ? Justifiez par la hauteur maximale.
+
+Expert
+
+139. Expliquez pourquoi les arbres 2-3-4 (et Rouge-Noir) sont souvent préférés aux AVL dans les bibliothèques standards (ex: std::map en C++) malgré une hauteur pire cas légèrement supérieure (\(2 \log_2 n\) contre \(1.44 \log_2 n\)).
+140. Démontrez que tout arbre AVL peut être transformé en un arbre 2-3-4 valide en regroupant certains nœuds, mais que la réciproque n'est pas toujours vraie sans restructuration.
+
+2. Exercices pratiques
+
+
+Débutant
+
+141. Insérez les clés 1, 2, 3, 4, 5 dans un AVL vide puis dans un arbre 2-3-4 vide. Comparez la hauteur et le nombre de nœuds des deux structures obtenues.
+142. Pour n = 15 clés, quelle est la hauteur maximale possible d'un arbre AVL ? Quelle est la hauteur maximale possible d'un arbre 2-3-4 ?
+
+Intermédiaire
+
+143. Insérez la séquence 10, 20, 5, 15, 25, 12, 18 à la fois dans un AVL vide et dans un arbre 2-3-4 vide (éclatement à la descente). Comparez le nombre total de comparaisons nécessaires pour rechercher 18 dans chacune des deux structures obtenues.
+144. Donnez un ensemble de 7 clés et un ordre d'insertion qui minimise la hauteur dans un arbre 2-3-4 (hauteur 1), puis insérez ce même ordre dans un AVL vide.
+
+Avancé
+
+145. Soit un arbre AVL de hauteur h. Quel est le nombre maximal de comparaisons effectuées lors d'une recherche infructueuse ? Posez la même question pour un arbre 2-3-4 de hauteur h.
+146. Écrivez un algorithme qui transforme un arbre 2-3-4 en un arbre AVL parfaitement équilibré en O(n) temps et O(n) espace auxiliaire.
+
+3. Exercices difficiles
+
+
+Avancé
+
+147. On souhaite stocker un dictionnaire où chaque nœud est lu depuis un disque dur (coût d'accès disque très élevé devant le coût CPU). Entre un AVL, un arbre 2-3-4 et une généralisation en arbre B d'ordre M=100, justifiez quantitativement le choix optimal pour n = 10⁶ clés.
+148. Concevez une structure hybride où chaque nœud d'un AVL contient jusqu'à 3 clés triées (comme un nœud 2-3-4), et écrivez l'opération de rotation simple à droite pour cette structure.
+
+Expert
+
+149. Prouvez que pour tout n ≥ 1, le rapport entre la hauteur pire cas d'un arbre AVL et celle d'un arbre Rouge-Noir (équivalent 2-3-4) est borné par une constante, et calculez la valeur exacte de cette constante asymptotique.
+150. Problème de synthèse (type sujet d'examen complet) : On vous donne un flux continu d'événements horodatés arrivant presque triés, avec des requêtes fréquentes de recherche par intervalle [t1, t2] et des suppressions massives d'événements anciens (t < t_seuil). Comparez l'adéquation de l'AVL et de l'arbre 2-3-4 pour ce problème, et proposez les adaptations algorithmiques nécessaires (découpage/fusion d'arbres en \(O(\log n)\)) sur la structure que vous choisissez.

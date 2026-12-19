@@ -1,0 +1,304 @@
+
+Partie 1 : Algorithmes itératifs (Assertions, Invariants, Terminaison)
+
+
+1. Questions de cours
+
+
+Débutant
+
+1. Quel mot-clé ou instruction permet de vérifier en cours d'exécution qu'une propriété supposée vraie à un point précis du programme est bien respectée ?
+2. Que doivent obligatoirement prendre en compte les instructions de branchement (conditionnelles) lors de la conception d'un algorithme itératif ?
+3. Quel est le rôle d'une précondition dans la spécification d'une procédure ?
+4. Quel est le rôle d'une postcondition dans la spécification d'une procédure ?
+5. À quel moment précis de l'exécution d'une boucle l'invariant doit-il permettre de satisfaire la postcondition (ou une assertion finale) ?
+
+Intermédiaire
+
+6. Quelles sont les trois étapes indispensables d'une preuve par invariant de boucle (initialisation, conservation, terminaison/clôture) ?
+7. Pourquoi la seule preuve de l'invariant de boucle ne suffit-elle pas à garantir que l'algorithme fournit un résultat en temps fini ?
+8. Dans la boucle tantque (i ≤ taille(s)) etalors (e ≠ s[i]), quel est le rôle exact de l'opérateur séquentiel etalors (et court-circuit) vis-à-vis de la validité mémoire ?
+9. Comment définit-on formellement un variant de boucle (ou fonction de terminaison) pour prouver qu'il n'y a pas de boucle infinie ?
+10. Pourquoi le calcul de complexité d'un algorithme itératif repose-t-il sur les règles de composition des séquences d'instructions ?
+
+Avancé
+
+11. Expliquez la différence logique entre une assertion placée à l'intérieur du corps de la boucle (avant i++) et une assertion placée juste après le fintantque.
+12. Dans l'exemple rechercheDansSequence, pourquoi l'invariant est-il formulé avec un quantificateur universel (\(\forall j, 1 \le j < k \implies s[j] \neq e\)) plutôt qu'existentiel ?
+13. Si l'on inverse l'ordre des conditions dans tantque (e ≠ s[i]) etalors (i ≤ taille(s)), quelle erreur grave risque de se produire et pourquoi la preuve de correction échoue-t-elle ?
+
+2. Exercices pratiques
+
+
+Débutant
+
+14. Dans rechercheDansSequence, quelle est la valeur de i et de b à la fin de l'exécution si s = [10, 20, 30] et e = 20 ?
+15. Dans rechercheDansSequence, quelle est la valeur de i et de b à la fin de l'exécution si s = [10, 20, 30] et e = 40 ?
+16. Dans rechercheDansSequence, que se passe-t-il si la séquence s est vide (taille(s) = 0) ? La boucle est-elle exécutée ?
+17. Identifiez les préconditions et postconditions d'un algorithme qui calcule la somme des \(n\) premiers entiers positifs.
+18. Donnez la complexité dans le pire cas et dans le meilleur cas de rechercheDansSequence pour une séquence de taille \(n\).
+
+Intermédiaire
+
+19. Écrivez l'assertion valide juste après le fintantque de rechercheDansSequence (avant le bloc si i ≤ taille(s)).
+20. Modifiez rechercheDansSequence pour rechercher la dernière occurrence de e dans s (en partant de la fin) et réécrivez l'invariant de boucle correspondant.
+21. Prouvez l'initialisation et la conservation de l'invariant pour un algorithme calculant \(x^{n}\) par multiplications successives (res ← 1, boucle n fois res ← res * x).
+22. Soit une boucle tantque (i < n) faire i ← i + 2 fintantque (avec \(i=0\) initialement). Prouvez sa terminaison en identifiant la condition d'arrêt atteinte.
+23. Écrivez une boucle tantque qui compte le nombre d'occurrences de e dans s, énoncez son invariant de boucle et vérifiez l'initialisation (\(k=1\)).
+
+Avancé
+
+24. On remplace i++ par i ← i + 2 dans rechercheDansSequence pour ne tester que les indices impairs. Réécrivez l'invariant de boucle exact au \(k\)-ième passage et démontrez-le par récurrence.
+25. Démontrez par invariant de boucle la correction de l'algorithme d'Euclide itératif pour le calcul du PGCD de deux entiers \(a > 0\) et \(b > 0\).
+26. Rédigez la preuve complète (invariant + terminaison + clôture) d'un algorithme qui vérifie si un tableau tab[1..n] est trié par ordre croissant.
+27. Soit l'algorithme : i ← n; tantque i > 1 faire i ← i / 2 fintantque (division entière). Prouvez sa terminaison et donnez son invariant de boucle au \(k\)-ième passage.
+
+3. Exercices difficiles
+
+
+Avancé
+
+28. Démontrez par invariant de boucle la correction du Tri par insertion itératif sur un tableau tab[1..n].
+29. Démontrez par invariant de boucle la correction du Tri par sélection itératif sur un tableau tab[1..n].
+30. Un étudiant propose l'invariant suivant pour rechercheDansSequence : « Au \(k\)-ième passage, \(s[i] \neq e\) ». Expliquez pourquoi cet invariant est insuffisant pour prouver la postcondition en sortie de boucle.
+
+Expert
+
+31. Concevez un algorithme itératif de partitionnement d'un tableau autour d'un pivot (type Quicksort), formulez l'invariant à 3 zones (éléments \(\le \) pivot, éléments \(>\) pivot, éléments non traités) et prouvez sa correction complète.
+32. Prouvez la correction et la terminaison de l'algorithme d'exponentiation rapide itérative (calcul de \(a^{b}\) en \(O(\log b)\)) à l'aide d'un invariant de boucle reliant les variables res, a et b.
+33. Démontrez formellement que si un programme contient une boucle tantque dont le corps ne modifie aucune des variables présentes dans la condition d'arrêt (et que cette condition est initialement vraie), alors aucun variant strictement décroissant dans \(\mathbb{N}\) ne peut exister.
+
+Partie 2 : Algorithmes récursifs et Tri Fusion (Preuve et Arbre de récursion)
+
+
+1. Questions de cours
+
+
+Débutant
+
+34. Quelle est la condition d'arrêt (cas de base) de la procédure TriFusionRec(tab, p, r) ?
+35. Comment est calculé l'indice médian q dans TriFusionRec(tab, p, r) ?
+36. Quelles sont les bornes exactes des deux sous-tableaux passés aux appels récursifs dans TriFusionRec ?
+37. Quelle hypothèse essentielle sur la procédure Fusionner(tab, p, q, r) est nécessaire pour conclure la preuve de correction de TriFusionRec ?
+38. Quelle est la complexité asymptotique de la procédure Fusionner sur un sous-tableau de taille totale \(n\) ?
+
+Intermédiaire
+
+39. Pourquoi la preuve par récurrence de TriFusionRec nécessite-t-elle une récurrence forte (supposer la propriété vraie pour toute taille \(\le m\)) plutôt qu'une récurrence simple (uniquement pour \(m\)) ?
+40. Dans l'arbre de récursion du Tri Fusion (diapo 132), combien d'affectations d'éléments sont effectuées au total à chaque niveau de profondeur lors de la remontée ?
+41. Que représente l'empilement des indices des bornes des sous-parties à trier dans l'exécution de TriFusionRec ?
+42. Comment obtient-on la constante \(C_{1}\) dans l'équation \(T_{TF}(1) = C_1\) ?
+43. Pourquoi les constantes \(C_{1}\) et \(C_{2}\) disparaissent-elles dans l'écriture simplifiée \(T(n) = 2T(n/2) + \Theta(n)\) pour \(n > 1\) ?
+
+Avancé
+
+44. En quoi l'analyse de complexité spatiale (mémoire) du Tri Fusion diffère-t-elle entre la pile d'appels récursifs et l'espace auxiliaire requis par Fusionner ?
+45. Si q était calculé par q ← (p+r)/2 + 1, quelle anomalie se produirait sur un sous-tableau de taille \(2\) (par exemple \(p=1, r=2\)) ?
+
+2. Exercices pratiques
+
+
+Débutant
+
+46. Tracez l'arbre des appels récursifs (uniquement les couples d'indices (p, r)) de TriFusionRec sur un tableau de taille \(6\) (p=1, r=6).
+47. Combien d'appels récursifs (y compris l'appel initial) sont effectués par TriFusionRec pour trier un tableau de taille \(8\) ?
+48. Vérifiez que pour \(p = 3\) et \(r = 4\) (taille \(m+1 = 2\)), les inégalités \(p \le q < r\) sont bien respectées avec \(q = \lfloor (p+r)/2 \rfloor\).
+49. Donnez le coût total exact des opérations de fusion pour un tableau de taille \(n = 16\) en supposant que Fusionner coûte exactement \(n\) opérations à chaque niveau.
+50. Quelle est la complexité asymptotique de TriFusionRec dans le meilleur cas, le cas moyen et le pire cas ?
+
+Intermédiaire
+
+51. Démontrez mathématiquement que si \(m+1 = r - p + 1 \ge 2\) et \(q = \lfloor (p+r)/2 \rfloor\), alors la taille des deux sous-tableaux \([p..q]\) et \([q+1..r]\) est comprise entre \(1\) et \(m\).
+52. Écrivez une fonction récursive sommeTab(tab, p, r) qui somme les éléments d'un tableau par approche « diviser pour régner » (découpage en deux moitiés) et prouvez sa correction par récurrence.
+53. Établissez l'équation de récurrence de sommeTab(tab, p, r) et donnez sa complexité asymptotique.
+54. Combien de feuilles possède l'arbre de récursion de TriFusionRec pour \(n = 2^k\) ? Combien possède-t-il de nœuds internes ?
+55. Supposez que Fusionner(tab, p, q, r) soit remplacé par une procédure naïve en \(\Theta(n^2)\). Écrivez la nouvelle équation de récurrence de TriFusionRec et déduisez sa complexité.
+
+Avancé
+
+56. Prouvez par récurrence la correction d'un algorithme récursif de recherche dichotomique rechercheDichoRec(tab, p, r, e) sur un tableau trié.
+57. On modifie TriFusionRec pour arrêter la récursion dès que la taille du sous-tableau est \(\le k\) (avec \(k\) fixé) et trier ce sous-tableau par insertion (en \(\Theta(k^2)\)). Quelle est la nouvelle profondeur de l'arbre de récursion et le coût total au niveau des feuilles ?
+58. Écrivez la spécification (précondition, postcondition) et prouvez par récurrence la correction de la fonction récursive calculant le maximum d'un sous-tableau tab[p..r].
+
+3. Exercices difficiles
+
+
+Avancé
+
+59. Démontrez par récurrence que le nombre total de comparaisons effectuées par le Tri Fusion dans le pire cas pour \(n = 2^k\) est borné supérieurement par \(n \log_2(n) - n + 1\).
+60. Prouvez la correction de la procédure Fusionner(tab, p, q, r) elle-même (en utilisant un invariant de boucle sur l'indice du tableau fusionné).
+
+Expert
+
+61. Soit une variante du Tri Fusion où le tableau est découpé en deux parties de tailles \(\lfloor n/3 \rfloor\) et \(n - \lfloor n/3 \rfloor\). Calculez la profondeur minimale et la profondeur maximale de l'arbre de récursion, puis encadrez la complexité asymptotique de cet algorithme.
+62. Démontrez par récurrence forte que toute exécution de TriFusionRec sur un tableau de taille \(n \ge 1\) effectue exactement \(n - 1\) appels à la procédure Fusionner.
+
+Partie 3 : Développement itératif et Équations de récurrence
+
+
+1. Questions de cours
+
+
+Débutant
+
+63. En quoi consiste la méthode de résolution d'une équation de récurrence par développement itératif ?
+64. Quelle hypothèse simplificatrice fait-on souvent sur la taille \(n\) du problème lors d'un développement itératif d'une récurrence divisant \(n\) par \(2\) ?
+65. À quel moment arrête-t-on le développement itératif d'une récurrence de la forme \(T(n) = aT(n/b) + f(n)\) ?
+66. Dans la diapo 135, quelle est la valeur de \(n / 2^k\) lorsque \(k = \log_2(n)\) ?
+
+Intermédiaire
+
+67. Dans le développement de \(T(n) = 2T(n/2) + \Theta(n)\) (diapo 135), pourquoi l'expression \(2^{k-1}\Theta(n/2^{k-1})\) se simplifie-t-elle en \(\Theta(n)\) ?
+68. Combien de termes \(\Theta(n)\) apparaissent dans la somme développée de \(T(n) = 2T(n/2) + \Theta(n)\) pour \(n = 2^k\) ?
+69. Quelle est la formule générale de la somme d'une série géométrique \(\sum_{i=0}^{k-1} r^i\) (pour \(r \neq 1\)), indispensable lors des développements itératifs ?
+70. Pourquoi la complexité asymptotique obtenue en supposant \(n = b^k\) reste-t-elle valide pour tout entier \(n\) quelconque (lorsque \(T(n)\) est monotone) ?
+
+Avancé
+
+71. Expliquez comment la méthode de substitution (deviner la solution puis la prouver par récurrence) complète la méthode par développement itératif pour obtenir des constantes précises.
+72. Lors d'un développement itératif de \(T(n) = aT(n/b) + f(n)\) pour \(n = b^k\), quelle est l'expression générale du terme issu du cas de base \(T(1)\) en fonction de \(n\), \(a\) et \(b\) ?
+
+2. Exercices pratiques
+
+
+Débutant
+
+73. Développez sur \(3\) étapes l'équation \(T(n) = T(n/2) + 1\) (avec \(T(1) = 1\)).
+74. Développez sur \(3\) étapes l'équation \(T(n) = 2T(n/2) + 1\) (avec \(T(1) = 1\)).
+75. Simplifiez l'expression \(3^{\log _{3}(n)}\) et l'expression \(4^{\log _{2}(n)}\).
+76. Si \(n = 3^k\), exprimez \(k\) en fonction de \(n\), puis simplifiez \(2^{k}\) sous la forme \(n^{\alpha }\).
+
+Intermédiaire
+
+77. Résolvez complètement par développement itératif \(T(n) = T(n/2) + c\) avec \(T(1) = d\) pour \(n = 2^k\).
+78. Résolvez complètement par développement itératif \(T(n) = 2T(n/2) + 1\) avec \(T(1) = 1\) pour \(n = 2^k\).
+79. Résolvez complètement par développement itératif \(T(n) = 4T(n/2) + n\) avec \(T(1) = 1\) pour \(n = 2^k\) (utilisez la somme géométrique).
+80. Résolvez complètement par développement itératif \(T(n) = T(n/2) + n\) avec \(T(1) = 1\) pour \(n = 2^k\).
+81. Résolvez par développement itératif \(T(n) = 3T(n/3) + c \cdot n\) avec \(T(1) = c_1\) pour \(n = 3^k\).
+
+Avancé
+
+82. Résolvez par développement itératif \(T(n) = 2T(n/4) + \sqrt{n}\) avec \(T(1) = 1\) pour \(n = 4^k\).
+83. Résolvez par développement itératif \(T(n) = T(n-1) + c\) avec \(T(1) = c_1\).
+84. Résolvez par développement itératif \(T(n) = 2T(n-1) + 1\) avec \(T(1) = 1\).
+85. Résolvez par développement itératif \(T(n) = T(\sqrt{n}) + 1\) avec \(T(2) = 1\) en posant \(n = 2^{2^k}\).
+
+3. Exercices difficiles
+
+
+Avancé
+
+86. Résolvez par développement itératif \(T(n) = 2T(n/2) + \frac{n}{\log_2(n)}\) pour \(n = 2^k\) (exprimez le résultat à l'aide de la série harmonique \(H_k \sim \ln(k)\)).
+87. Résolvez par développement itératif \(T(n) = 3T(n/2) + n^2\) avec \(T(1) = 1\) pour \(n = 2^k\), en détaillant le calcul de la raison de la série géométrique.
+
+Expert
+
+88. Résolvez par développement itératif \(T(n) = \sqrt{n} \cdot T(\sqrt{n}) + n\) avec \(T(2) = 1\) en posant \(n = 2^{2^k}\).
+89. Résolvez par développement itératif la récurrence avec pas variable \(T(n) = T(n/2) + T(n/4) + n\) (en majorant ou en utilisant une substitution) et déterminez sa complexité en \(\Theta \).
+90. Démontrez par récurrence forte (méthode de substitution) que si \(T(n) = 2T(\lfloor n/2 \rfloor) + n\) avec \(T(1) = 1\), alors \(T(n) = O(n \log_2 n)\) pour tout entier \(n \ge 1\) sans supposer que \(n\) est une puissance de \(2\).
+
+Partie 4 : Master Theorem et Analyse d'algorithmes (Exemples et Code)
+
+
+1. Questions de cours
+
+
+Débutant
+
+91. Dans le Master Theorem, quelle fonction de \(n\) sert systématiquement de référence pour comparer le coût \(f(n)\) ?
+92. Quelle est la conclusion du Cas 1 du Master Theorem lorsque \(f(n) = O(n^{\log_b(a) - \epsilon})\) avec \(\epsilon > 0\) ?
+93. Quelle est la conclusion du Cas 2 du Master Theorem lorsque \(f(n) = \Theta(n^{\log_b(a)})\) ?
+94. Quelle est la conclusion du Cas 3 du Master Theorem lorsque \(f(n) = \Omega(n^{\log_b(a) + \epsilon})\) (avec condition de régularité) ?
+95. Dans l'exemple proc(int n) (diapo 140), que valent les paramètres \(a\), \(b\) et \(f(n)\) ?
+
+Intermédiaire
+
+96. Quelle est l'interprétation intuitive du Cas 1 du Master Theorem (diapo 138) ?
+97. Quelle est l'interprétation intuitive du Cas 2 du Master Theorem (diapo 138) ?
+98. Quelle est l'interprétation intuitive du Cas 3 du Master Theorem (diapo 138) ?
+99. Dans l'exemple proc(int n) (diapo 140), pourquoi peut-on affirmer que \(f(n) = n\) est bien en \(O(n^{\log_3(6) - \epsilon})\) ? Donnez un intervalle valide pour \(\epsilon \).
+100. Que signifie le symbole \(\epsilon > 0\) dans les énoncés des Cas 1 et 3 du Master Theorem ? Pourquoi une différence logarithmique (comme \(\frac{n}{\log n}\)) ne suffit-elle pas pour entrer dans le Cas 1 ?
+
+Avancé
+
+101. Expliquez pourquoi le Cas 1 et le Cas 3 sont asymétriques : pourquoi le Cas 3 demande-t-il la condition de régularité \(a f(n/b) \le c f(n)\) alors que le Cas 1 ne demande aucune condition supplémentaire sur \(f(n)\) ?
+102. Si dans proc(int n) (diapo 140), l'instruction affiche("coucou") était placée à l'intérieur du cas d'arrêt (else { affiche("coucou"); }), quelle serait la nouvelle équation de récurrence et sa complexité asymptotique ?
+
+2. Exercices pratiques
+
+
+Débutant
+
+103. Appliquez le Master Theorem à \(T(n) = 9T(n/3) + n\).
+104. Appliquez le Master Theorem à \(T(n) = 9T(n/3) + n^2\).
+105. Appliquez le Master Theorem à \(T(n) = 9T(n/3) + n^3\).
+106. Appliquez le Master Theorem à \(T(n) = T(2n/3) + 1\) (attention à la valeur de \(b\)).
+107. Appliquez le Master Theorem à \(T(n) = 3T(n/4) + n \log_2(n)\).
+
+Intermédiaire
+
+108. Soit la fonction C++ suivante :
+cpp
+void f(int n) {
+  if (n > 1) {
+    for (int i = 0; i < 4; i++) f(n / 2);
+    for (int j = 0; j < n * n; j++) cout << "A";
+  }
+}
+Utilisez le code avec précaution.
+Établissez sa récurrence et donnez la complexité du nombre d'affichages de "A".
+109. Reprenez la fonction f(int n) précédente en remplaçant la deuxième boucle par for (int j = 0; j < n; j++). Quelle est la nouvelle complexité ?
+110. Reprenez la fonction f(int n) précédente en remplaçant la deuxième boucle par for (int j = 0; j < n * n * n; j++). Quelle est la nouvelle complexité ?
+111. Appliquez le Master Theorem à \(T(n) = 2T(n/2) + \sqrt{n}\). Précisez le cas et une valeur de \(\epsilon \) valide.
+112. Appliquez le Master Theorem à \(T(n) = 4T(n/2) + n^2 \sqrt{n}\). Précisez le cas, une valeur de \(\epsilon \) et vérifiez la régularité.
+
+Avancé
+
+113. Soit la procédure :
+cpp
+void g(int n) {
+  if (n > 0) {
+    g(n / 2);
+    for (int i = 0; i < n; i++)
+      for (int j = i; j < n; j++) cout << "*";
+    g(n / 2);
+  }
+}
+Utilisez le code avec précaution.
+Calculez le coût exact de la double boucle en fonction de \(n\), posez la récurrence et déterminez la complexité via le Master Theorem.
+114. On considère \(T(n) = aT(n/2) + n^2\). Pour quelles valeurs entières de \(a \ge 1\) se trouve-t-on dans le Cas 1 ? Dans le Cas 2 ? Dans le Cas 3 ?
+115. Un algorithme « diviser pour régner » résout un problème de taille \(n\) en effectuant \(5\) appels récursifs sur des sous-problèmes de taille \(n/3\), et combine les solutions en temps \(\Theta(n^{1.5})\). Est-ce plus rapide ou plus lent que \(\Theta(n^2)\) ? Justifiez avec le Master Theorem.
+116. Analysez la complexité de la multiplication d'entiers de Karatsuba dont la récurrence est \(T(n) = 3T(n/2) + \Theta(n)\).
+
+3. Exercices difficiles
+
+
+Avancé
+
+117. Soit la fonction :
+cpp
+void h(int n) {
+  if (n > 1) {
+    for (int i = 0; i < n; i *= 2) { // attention : boucle infinie si i=0 ! Supposons i=1; i<n; i*=2
+      cout << "X";
+    }
+    for (int k = 0; k < 2; k++) h(n / 4);
+  }
+}
+Utilisez le code avec précaution.
+(Avec int i = 1; i < n; i *= 2). Déterminez \(f(n)\), appliquez le Master Theorem en justifiant le choix de \(\epsilon \), et donnez la complexité finale.
+118. Donnez un exemple d'équation de récurrence de la forme \(T(n) = aT(n/b) + f(n)\) (avec \(a \ge 1, b > 1\)) pour laquelle le Master Theorem est inapplicable à cause d'un paramètre \(a\) ou \(b\) invalide ou d'un coût \(f(n)\) oscillant.
+119. Soit \(T(n) = 2T(n/2) + f(n)\) avec \(f(n) = n (2 - \cos(n))\). Montrez que \(f(n) = \Theta(n)\) et déduisez \(T(n)\) par le Master Theorem.
+
+Expert
+
+120. Démontrez l'intuition de preuve du Master Theorem (diapo 137) en exprimant la somme totale du travail dans l'arbre de récursion complet de hauteur \(h = \log_b(n)\) sous la forme :
+\(T(n)=\Theta (n^{\log _{b}(a)})+\sum _{j=0}^{\log _{b}(n)-1}a^{j}f\left(\frac{n}{b^{j}}\right)\)
+121. À partir de la formule précédente, démontrez rigoureusement le Cas 2 du Master Theorem lorsque \(f(n) = \Theta(n^{\log_b(a)})\).
+122. À partir de la même formule, démontrez rigoureusement le Cas 3 du Master Theorem en utilisant la condition de régularité \(a f(n/b) \le c f(n)\) pour majorer la somme géométrique par \(\frac{1}{1-c} f(n)\).
+123. Soit \(f(n) = n^2 (2 + \sin(n))\) et l'équation \(T(n) = 2T(n/2) + f(n)\). Montrez que \(f(n) = \Omega(n^{\log_2(2) + \epsilon})\), mais vérifiez si la condition de régularité \(2 f(n/2) \le c f(n)\) est satisfaite pour un \(c < 1\) lorsque \(n\) est grand.
+124. Comparez deux algorithmes concurrents pour un même problème :
+• Algorithme A : divise le problème en \(4\) sous-problèmes de taille \(n/2\) avec un coût de combinaison en \(\Theta(n^2 \log n)\).
+• Algorithme B : divise le problème en \(9\) sous-problèmes de taille \(n/3\) avec un coût de combinaison en \(\Theta(n^2)\).
+Lequel est asymptotiquement le plus rapide ? Justifiez chaque calcul.
+125. Écrivez une fonction récursive en C++ dont la complexité exacte est \(\Theta(n^{\log_5(12)} \log_5(n))\) et justifiez votre construction par le Master Theorem.

@@ -1,0 +1,230 @@
+
+Partie 1 : Délimitation des données et transparence (30 questions)
+
+
+Questions de cours
+
+1. [Débutant] Quelle est la différence fondamentale entre une liaison physique et une trame ?
+2. [Débutant] Quels sont les quatre critères exacts qui définissent la fiabilité d’une communication réseau ?
+3. [Débutant] Quel est le rôle d’un fanion dans un protocole de liaison de données ?
+4. [Débutant] Quelle est la séquence binaire standard du fanion utilisée pour délimiter une trame ?
+5. [Intermédiaire] Quel problème pose l'utilisation d'un fanion lorsque les données transmises sont binaires (quelconques) ?
+6. [Intermédiaire] Expliquez le principe de la transparence par caractère d’échappement.
+7. [Intermédiaire] Que fait le récepteur lorsqu’il rencontre un caractère d’échappement dans le flux reçu ?
+8. [Intermédiaire] Comment gère-t-on le cas où le caractère d'échappement lui-même apparaît dans les données utiles de l'utilisateur ?
+9. [Intermédiaire] Quel est le principe de la technique du bit de bourrage (bit stuffing) ?
+10. [Intermédiaire] Quelle séquence précise déclenche l’insertion d’un bit de bourrage à l’émission, et quelle valeur est insérée ?
+11. [Intermédiaire] Comment le récepteur annule-t-il l’effet du bit de bourrage ?
+12. [Avancé] Pourquoi la technique du bit de bourrage est-elle généralement préférée à l’échappement par caractère au niveau physique/liaison ?
+
+Exercices pratiques
+
+13. + [Débutant] Soit le caractère fanion F et le caractère d'échappement E. Appliquez l'algorithme d'échappement aux données suivantes : A B F C E D.
+14. + [Débutant] Vous recevez la séquence échappée suivante : F A E F E E B F. Extrayez les données utiles destinées à la couche supérieure.
+15. + [Intermédiaire] Appliquez le bit de bourrage à la suite binaire suivante (hors fanions) : 01111110111110.
+16. + [Intermédiaire] Appliquez le bit de bourrage à la suite binaire suivante (hors fanions) : 111111111111.
+17. + [Intermédiaire] Décodez la suite binaire suivante reçue entre deux fanions (retirez les bits de bourrage) : 011111010011111001.
+18. + [Intermédiaire] Décodez la suite binaire suivante reçue entre deux fanions : 0111110111110110.
+19. + [Avancé] Encapsulez complètement (avec fanions de début et de fin + bit de bourrage) le message utile 01111110. Combien de bits au total sont transmis sur la liaison ?
+20. + [Avancé] Une trame utile contient 100 octets composés uniquement de bits à 1. Après application du bit de bourrage et ajout des deux fanions (01111110), quelle est la taille exacte de la trame transmise en bits ?
+
+Exercices difficiles
+
+21. [Avancé] Dans un protocole utilisant le bit de bourrage (01111110), que se passe-t-il si une erreur de transmission inverse un bit et transforme la séquence 01111100 (issue d'un bourrage) en 01111110 ?
+22. [Avancé] À l'inverse, que se passe-t-il à la réception si une erreur de transmission transforme la séquence 01111101 en 01111111 ?
+23. [Expert] Quel est le surcoût maximal (en pourcentage) engendré par le bit de bourrage sur une très longue séquence de données aléatoires dans le pire des cas ?
+24. [Expert] Pourquoi l'algorithme de bit de bourrage cherche-t-il spécifiquement la séquence 011111 (un zéro suivi de cinq uns) plutôt que simplement cinq uns consécutifs 11111 ?
+25. [Expert] Soit un flux reçu : 01111110 1101111101111101 01111110. Reconstituez les données utiles et vérifiez s'il y a une anomalie de délimitation.
+26. [Expert] Un émetteur souhaite envoyer deux trames consécutives sur une liaison. Peut-il partager un seul fanion entre la fin de la trame 1 et le début de la trame 2 ? Justifiez les risques en cas d'erreur sur ce fanion.
+27. [Expert] Dans le protocole d'échappement par caractère (avec FANION = 0x7E et ESC = 0x7D), quelle est la taille maximale d'une trame transmise si la charge utile fait N octets ?
+28. [Expert] Concevez l'automate à états finis (ou l'algorithme exact) du récepteur pour le débourrage des bits (bit unstuffing) en précisant comment il distingue un bit de bourrage d'un fanion de fin de trame.
+29. [Expert] Si le fanion était défini comme 11111111 (huit bits à 1), quelle devrait être la règle exacte de bit de bourrage à l'émission et à la réception ?
+30. [Expert] Une trame reçue après retrait des fanions contient exactement 01111111. Que doit conclure le récepteur selon les règles strictes du protocole ?
+
+Partie 2 : Contrôle d'intégrité et détection d'erreurs (30 questions)
+
+
+Questions de cours
+
+31. [Débutant] Qu’est-ce qu’une erreur de transmission au niveau binaire et quelles sont ses principales causes physiques ?
+32. [Débutant] Définissez le taux d'erreur binaire (BER) et donnez son ordre de grandeur sur Ethernet et sur fibre optique.
+33. [Débutant] Pourquoi dit-on que les erreurs de transmission se produisent généralement « par rafales » ?
+34. [Débutant] Qu'est-ce qu'une somme de contrôle (checksum) et comment fonctionne le principe de détection par clé calculée ?
+35. [Intermédiaire] Citez les trois inconvénients majeurs de la détection d'erreur par répétition (envoi en double ou écho).
+36. [Intermédiaire] Comment calcule-t-on un bit de parité et quelle est sa principale faiblesse ?
+37. [Intermédiaire] Pourquoi les réseaux empilent-ils plusieurs mécanismes de somme de contrôle à différents niveaux (ex. Ethernet FCS + TCP checksum) ?
+38. [Intermédiaire] Que se passe-t-il si une erreur de transmission altère uniquement les bits de la somme de contrôle et non les données utiles ?
+39. [Avancé] Expliquez pourquoi la probabilité qu’une trame soit erronée augmente avec sa taille.
+40. [Avancé] Quelle est la taille standard du champ de contrôle d'erreur dans une trame Ethernet (FCS) et dans un segment TCP ?
+
+Exercices pratiques
+
+41. [Débutant] Sur une séquence transmise de 250 bits, 5 bits ont été inversés. Calculez le BER de cette transmission (en fraction et en pourcentage).
+42. [Débutant] Calculez le bit de parité (parité paire) pour la séquence de données suivante : 10110010.
+43. [Débutant] Un récepteur reçoit la séquence de données 1101011 accompagnée du bit de parité 0 (convention : somme des bits à 1 modulo 2). Détecte-t-il une erreur ?
+44. [Intermédiaire] Écrivez l’expression mathématique de la probabilité qu’une trame de n = 1000 bits soit reçue sans erreur sur une liaison ayant un BER = 10⁻⁴.
+45. [Intermédiaire] Écrivez l'expression mathématique de la probabilité qu’une trame de n = 8000 bits contienne au moins une erreur sur une liaison ayant un BER = 10⁻⁵.
+46. [Intermédiaire] Comparez la perte de bande passante d'une détection par répétition face à un checksum de 32 bits protégeant une trame de 1500 octets.
+47. [Avancé] Sur une liaison Ethernet (BER = 10⁻⁹), on transmet un fichier de 10 Mo découpé en trames de 10 000 bits. Quelle est la probabilité qu'une trame donnée soit erronée (utilisez l'approximation \((1-x)^n \approx 1 - nx\) pour \(nx \ll 1\)) ?
+48. [Avancé] Une séquence de 8 bits 10101100 est protégée par un bit de parité (somme modulo 2). Donnez deux scénarios d'erreurs multiples sur cette séquence : l'un détectable par le récepteur, l'autre indétectable.
+
+Exercices difficiles
+
+49. [Avancé] Soit une liaison avec un BER = 10⁻³. À partir de quelle longueur de trame n la probabilité qu'une trame soit erronée dépasse-t-elle 50 % ? (Posez l'équation exacte).
+50. [Avancé] Un message de 64 bits est découpé en 8 octets, et on calcule un bit de parité par octet (soit 8 bits de parité au total). Une rafale d'erreurs inverse 4 bits consécutifs à cheval sur deux octets (2 bits dans l'octet 3, 2 bits dans l'octet 4). L'erreur est-elle détectée ?
+51. [Expert] On utilise une parité croisée (parité sur chaque ligne d'octet et parité sur chaque colonne de bits) pour protéger un bloc de 4 × 8 bits. Démontrez quel est le nombre minimal d'erreurs simultanées nécessaires pour tromper ce mécanisme et décrivez leur disposition géométrique.
+52. [Expert] Sur une liaison très bruitée (BER = 10⁻²), vaut-il mieux envoyer 1 trame de 1000 bits ou 10 trames de 100 bits pour minimiser le nombre total de bits retransmis ? Justifiez par le calcul des probabilités de succès.
+53. [Expert] Pourquoi la formule \(P(\text{trame correcte}) = (1 - \text{BER})^n\) n'est-elle qu'une approximation théorique dans les réseaux réels où les erreurs surviennent par rafales ? L'erreur réelle par trame est-elle généralement supérieure ou inférieure à cette formule ?
+54. [Expert] Une liaison optique a un BER = 10⁻¹². Si on y ajoute un bit de parité simple, quelle est la probabilité résiduelle qu'une trame de n bits contienne une erreur non détectée ?
+55. [Expert] On transmet une trame protégée par un checksum parfait sur les données, mais le checksum lui-même fait 32 bits et est sujet au même BER. Quelle est la probabilité de faux positif (données intactes, mais trame rejetée à cause d'une erreur dans le checksum) pour une trame de U bits utiles et C bits de checksum ?
+56. [Expert] Expliquez pourquoi l'augmentation de la taille d'un checksum (de 1 bit à 16 ou 32 bits) réduit exponentiellement la probabilité de collision (erreur non détectée) face à des rafales d'erreurs.
+57. [Expert] Un protocole envoie un message en double (répétition) sur une liaison de BER p. Quelle est la probabilité qu'une erreur se produise exactement aux mêmes positions sur les deux copies d'une trame de n bits et passe inaperçue ?
+58. [Expert] Si une trame de 12 000 bits a une probabilité de 10 % d'être erronée, quel est le BER de la liaison ?
+59. [Expert] Un récepteur reçoit une trame avec un checksum invalide. Pourquoi le protocole de liaison (comme HDLC) préfère-t-il jeter silencieusement la trame plutôt que d'envoyer un acquittement négatif (NACK) ?
+60. [Expert] Comparez mathématiquement l'impact sur le débit utile d'une détection par répétition (qui détecte presque toutes les erreurs) par rapport à un checksum de 4 octets sur une trame de 100 octets lorsque le BER = 10⁻⁶.
+
+Partie 3 : Fiabilité, Send & Wait, Piggybacking et Efficacité (45 questions)
+
+
+Questions de cours
+
+61. [Débutant] Quel est le principe de fonctionnement de l'algorithme Send and Wait ?
+62. [Débutant] Pourquoi l’émetteur doit-il conserver en mémoire chaque message envoyé jusqu’à la réception de son acquittement ?
+63. [Débutant] Quel est le rôle du temporisateur de retransmission (timeout) ?
+64. [Débutant] À quoi servent respectivement les compteurs \(N_{S}\) et \(N_{R}\) ?
+65. [Débutant] Quelle condition doit être vérifiée côté récepteur pour qu’un message reçu soit accepté et incrémente \(N_{R}\) ?
+66. [Intermédiaire] Que signifie la réception d'un message avec \(N_S < N_R\), et quelle action doit entreprendre le récepteur ?
+67. [Intermédiaire] Que signifie la réception d'un message avec \(N_S > N_R\), et quelle action doit entreprendre le récepteur ?
+68. [Intermédiaire] Quelles sont les conséquences d’une temporisation de retransmission réglée trop courte ou trop longue ? Quelle est sa valeur idéale ?
+69. [Intermédiaire] Pourquoi est-il indispensable de numéroter les accusés de réception avec \(N_{R}\), même dans un protocole Send and Wait où un seul message est en transit à la fois ?
+70. [Intermédiaire] Définissez le mécanisme du piggybacking et expliquez son avantage principal.
+71. [Intermédiaire] Qu'est-ce qu'une confirmation explicite et quand devient-elle nécessaire malgré l'utilisation du piggybacking ?
+72. [Avancé] Définissez la différence entre débit nominal (théorique) et débit utile (réel).
+73. [Avancé] Expliquez comment se calcule l'efficacité globale d'une pile de protocoles (ex. FTP sur TCP sur IP sur Ethernet).
+74. [Avancé] Expliquez le compromis fondamental entre la taille des trames et l’efficacité d’un protocole en présence d’erreurs de transmission.
+
+Exercices pratiques
+
+75. [Débutant] Un récepteur attend le message 4 (\(N_R = 4\)). Il reçoit successivement le message \(N_S = 3\), puis le message \(N_S = 4\). Décrivez sa réaction pour chacun des deux messages.
+76. [Débutant] Donnez la formule générale de l’efficacité sans erreur d’un protocole Send and Wait en fonction de U, G, K, D et RTT.
+77. [Intermédiaire] Calculez l'efficacité sans erreur d'un protocole Send and Wait avec les paramètres suivants : données utiles U = 8000 bits, en-tête G = 200 bits, acquittement K = 200 bits, débit D = 1 Mb/s, RTT = 10 ms.
+78. [Intermédiaire] En reprenant les données de l'exercice précédent, quel est le débit utile réellement perçu par l'utilisateur ?
+79. [Intermédiaire] Deux stations A et B communiquent en Send & Wait avec piggybacking. A envoie M₀ à B, B répond immédiatement avec ses propres données D₀. Indiquez les couples \((N_S, N_R)\) présents dans l'en-tête du message de A, puis dans celui de B (compteurs initialisés à 0).
+80. [Intermédiaire] Une pile réseau comprend Ethernet (efficacité 95 %), IP (efficacité 96 %) et TCP (efficacité 92 %) sur une liaison à débit nominal de 100 Mb/s. Quel est le débit utile maximal pour l'application ?
+81. [Avancé] Calculez l'efficacité avec erreurs du protocole de l'exercice 77 sachant que le BER = 10⁻⁵ (utilisez la formule \(E_{\text{err}} = E_{\text{sans\_err}} \times (1 - \text{BER})^N\) avec N = U + G + K).
+82. [Avancé] Tracez ou décrivez étape par étape le diagramme temps-séquence d'un échange Send & Wait où le message M₀ est bien reçu, mais son acquittement \(N_R=1\) est perdu. Précisez les valeurs de \(N_{S}\), \(N_{R}\) et les actions sur les mémoires tampons.
+
+Exercices difficiles
+
+83. [Avancé] Dans un protocole Send & Wait sans numérotation des ACK, construisez un scénario précis (avec perte et délai) où l'émetteur croit que le message M₁ a été reçu alors qu'il a été perdu.
+84. [Avancé] Quel est l'impact exact sur la formule de l'efficacité \(E = \frac{U}{U + G + K + D \times \text{RTT}}\) si le récepteur utilise systématiquement le piggybacking avec des trames de données de taille U ?
+85. [Expert] Sur une liaison satellite (RTT = 500 ms, débit D = 10 Mb/s), on utilise Send & Wait avec des trames de U = 10 000 bits et G = K = 160 bits. Calculez l'efficacité et expliquez pourquoi ce protocole est totalement inadapté à ce type de liaison.
+86. [Expert] Pour une liaison de débit D, de RTT donné, d'en-tête G=K et de BER = p, écrivez la fonction d'efficacité E(U) en fonction de la taille utile U de la trame.
+87. [Expert] À partir de la fonction E(U) précédente, expliquez mathématiquement pourquoi E(U) → 0 quand U → 0 et pourquoi E(U) → 0 quand U → ∞ (en présence d'un BER > 0).
+88. [Expert] Dans Send & Wait, si le timeout est fixé à 1.5 × RTT et que le BER est de 10⁻⁴ pour des trames de 1000 bits (en négligeant la taille des ACK et en-têtes), quel est le temps moyen nécessaire pour transmettre avec succès une trame ?
+89. [Expert] Un émetteur envoie M₀. Le récepteur reçoit M₀ et envoie ACK NR=1. L'émetteur expire son timeout juste avant de recevoir ACK NR=1, et retransmet M₀. Ensuite, il reçoit ACK NR=1 et envoie immédiatement M₁. Que se passe-t-il à la réception du duplicata de M₀ et de M₁ si M₁ arrive bien ? Montrez qu'il n'y a pas d'ambiguïté grâce à \(N_{R}\).
+90. [Expert] En reprenant le scénario précédent, que se passe-t-il si l'acquittement généré par la réception du duplicata de M₀ est retardé et arrive après que l'émetteur a déjà envoyé M₁ et M₂ (dans un protocole à fenêtre) ?
+91. [Expert] Pourquoi la numérotation sur 1 seul bit (\(N_S \in \{0, 1\}\), protocole du bit alterné) suffit-elle dans un protocole strictement Send & Wait ? Démontrez qu'aucune confusion n'est possible tant que la fenêtre vaut 1.
+92. [Expert] Démontrez que si les trames peuvent être réordonnées arbitrairement par le réseau (délais variables sur des chemins multiples), le bit alterné (\(N_S \in \{0, 1\}\)) en Send & Wait peut échouer et livrer un duplicata comme une nouvelle trame.
+93. [Expert] Soit une liaison où D = 100 Mb/s, RTT = 20 ms, G = K = 40 octets. Quelle taille utile U faut-il choisir pour atteindre une efficacité sans erreur de 80 % en Send & Wait ?
+94. [Expert] Si l'on ajoute un temps de traitement logiciel \(T_{\text{proc}}\) à l'émission et à la réception pour calculer le checksum, comment ce temps modifie-t-il la formule de l'efficacité d'un protocole Send & Wait ?
+95. [Expert] Dans un échange bidirectionnel symétrique utilisant le piggybacking, que se passe-t-il si la station A envoie des données en continu mais que la station B n'a aucune donnée à renvoyer ? Comment éviter le blocage ?
+96. [Expert] Comparez l'efficacité théorique maximale d'un protocole Send & Wait avec celle d'un protocole à anticipation sur une liaison où D × RTT = 10⁶ bits et U = 8000 bits.
+97. [Expert] Un utilisateur télécharge un fichier de 100 Mo (1 Mo = 10⁶ octets) en 10 secondes sur une ligne annoncée à 100 Mb/s. Calculez l'efficacité globale de la pile protocolaire et déduisez le pourcentage de bande passante consommé par la signalisation et les retransmissions.
+98. [Expert] Pourquoi le produit D × RTT (produit débit-délai) est-il la métrique centrale pour évaluer la perte d'efficacité d'un protocole sans anticipation ?
+99. [Expert] Si l'on double le débit nominal D d'une liaison sans modifier ni la taille des trames U, ni le RTT, l'efficacité du protocole Send & Wait augmente-t-elle ou diminue-t-elle ? Justifiez mathématiquement.
+100. [Expert] Dans le scénario de l'exercice précédent, le débit utile perçu par l'utilisateur augmente-t-il malgré la baisse d'efficacité ? Prouvez-le par le calcul des limites lorsque D → ∞.
+101. [Expert] Expliquez pourquoi l'augmentation du débit physique des réseaux (passage de 10 Mb/s à 10 Gb/s) a rendu les protocoles Send & Wait complètement obsolètes sur les longues distances.
+102. [Expert] Une trame subit une perte de données dans le réseau. Le récepteur ne reçoit rien. Expliquez toute la chaîne d'événements chronologiques (compteurs, timers, mémoires) permettant la récupération de cette perte.
+103. [Expert] Peut-on garantir la fiabilité (zéro perte, zéro erreur, ordre conservé) sans utiliser d'accusés de réception ? Justifiez votre réponse.
+104. [Expert] Quels éléments précis font partie de la « signalisation » dans un réseau, et en quoi la signalisation impacte-t-elle directement le calcul de l'efficacité ?
+105. [Expert] Un fournisseur d'accès facture le volume total de données transitant sur la liaison physique. Pour un téléchargement utile de 1 Go avec une efficacité protocolaire de 0,85, quel volume réel sera facturé ?
+
+Partie 4 : Anticipation, Fenêtres, Rejets et Contrôle de flux (30 questions)
+
+
+Questions de cours
+
+106. [Débutant] Quel est le principe de base d’un protocole à anticipation ?
+107. [Débutant] Quel est le rôle de la fenêtre d’émission, quand se remplit-elle et quand se vide-t-elle ?
+108. [Débutant] De quels paramètres physiques dépend la taille optimale de la fenêtre d’émission ?
+109. [Intermédiaire] Expliquez la différence de fonctionnement entre une gestion glissante et une gestion sautante de la fenêtre.
+110. [Intermédiaire] Pourquoi la gestion sautante de la fenêtre est-elle plus efficace que la gestion glissante, et quelle condition sur la taille de la fenêtre doit être respectée pour en tirer pleinement parti ?
+111. [Intermédiaire] Comparez le rejet simple et le rejet sélectif en cas de réception d’un message dans le désordre.
+112. [Intermédiaire] Quel est le rôle de la fenêtre de réception et dans quel type de rejet est-elle indispensable ?
+113. [Intermédiaire] Pourquoi utilise-t-on plutôt le rejet simple sur les réseaux locaux (Ethernet) et le rejet sélectif sur les liaisons longue distance (satellite) ?
+114. [Avancé] Définissez le contrôle de flux et expliquez ses deux modes de fonctionnement principaux (« Go/Stop » vs annonce de capacité).
+
+Exercices pratiques
+
+115. [Débutant] Un émetteur dispose d'une fenêtre d'émission de taille 5. Il envoie les messages M₀, M₁, M₂. Combien de crédits lui reste-t-il ? Il reçoit ensuite ACK NR=2. Combien de crédits a-t-il désormais ?
+116. [Intermédiaire] Calculez la taille optimale de la fenêtre d'émission (en nombre de trames) pour ne jamais bloquer l'émetteur sur une liaison de débit D = 10 Mb/s, avec un RTT = 40 ms et des trames de taille totale 10 000 bits.
+117. [Intermédiaire] Sur une liaison satellite (RTT = 600 ms, D = 2 Mb/s), quelle doit être la taille minimale de la fenêtre d'émission (en nombre de messages) pour transmettre en continu des trames de 1500 octets ?
+118. [Intermédiaire] Un protocole utilise le rejet sélectif avec une fenêtre de réception de taille 4. Le récepteur attend M₂ (\(N_R = 2\)). Il reçoit successivement M₃, M₄, puis M₂. Décrivez le contenu de la fenêtre de réception et les messages livrés à la couche supérieure à chaque étape.
+119. [Avancé] Un émetteur a une fenêtre de taille 4 et utilise une gestion sautante où le récepteur acquitte tous les 4 messages. Le temps d'émission d'une trame est \(T_e = 1\text{ ms}\) et le RTT = 10 ms. Combien de temps l'émetteur passe-t-il bloqué à attendre l'acquittement pour chaque bloc de 4 trames ?
+
+Exercices difficiles
+
+120. [Avancé] En reprenant les données de l'exercice précédent (\(T_e = 1\text{ ms}\), RTT = 10 ms, acquittement tous les 4 messages), quelle taille minimale de fenêtre d'émission permettrait d'éliminer totalement le temps de blocage ?
+121. [Avancé] Comparez le nombre total de trames retransmises en cas de perte du message M₁ lors d'un envoi anticipé de 6 messages (M₀ à M₅) :
+* Cas A : Rejet simple.
+* Cas B : Rejet sélectif.
+122. [Expert] Pourquoi un protocole à anticipation ayant une fenêtre trop grande par rapport aux capacités mémoire du système d'exploitation pose-t-il un problème critique de performance globale sur une machine multitâche ?
+123. [Expert] Dans un protocole utilisant le contrôle de flux par annonce de fenêtre (comme TCP, qui indique le nombre d'octets disponibles en réception), que se passe-t-il si le récepteur annonce une fenêtre de 0 octet (blocage), puis envoie plus tard une annonce de fenêtre ouverte (4000 octets), mais que ce message d'ouverture est perdu par le réseau ? Comment éviter un interblocage (deadlock) ?
+124. [Expert] Établissez la formule mathématique de l'efficacité sans erreur d'un protocole à anticipation de fenêtre W (en fonction de U, G, K, D, RTT et W). Distinguez le cas où W est inférieur à la taille optimale du cas où W est supérieur ou égal à la taille optimale.
+125. [Expert] Sur une liaison à fort taux d'erreur (BER = 10⁻⁴), un protocole à anticipation utilise le rejet simple avec une fenêtre de taille W = 10 et des trames de 1000 bits. Expliquez pourquoi l'efficacité réelle chute drastiquement par rapport au rejet sélectif dès qu'une trame est erronée.
+126. [Expert] Un récepteur utilisant le rejet sélectif reçoit M₂, M₃, M₄ alors qu'il attend M₁. Il demande la retransmission de M₁. M₁ est retransmis mais perdu une seconde fois. Que doit faire le récepteur et quel est l'impact sur sa fenêtre de réception ?
+127. [Expert] Pourquoi la fenêtre de réception n'est-elle pas nécessaire (taille 1) dans un protocole utilisant le rejet simple ?
+128. [Expert] Dans une gestion sautante où le récepteur acquitte tous les k messages, quel est le risque si l'émetteur n'envoie au total que k - 1 messages avant de n'avoir plus rien à transmettre ? Quel mécanisme vu dans le cours permet de résoudre ce problème ?
+129. [Expert] Calculez le gain en bande passante (économie de bits de signalisation) d'une gestion sautante acquittant tous les 3 messages par rapport à une gestion glissante acquittant chaque message, pour un transfert unidirectionnel de 300 messages (avec K = 32 bits par ACK).
+130. [Expert] Démontrez que le contrôle de flux protège le récepteur contre la saturation de ses tampons, mais ne résout pas la congestion des routeurs intermédiaires dans un réseau.
+131. [Expert] Un émetteur a une fenêtre d'émission de taille W. À un instant t, la borne inférieure de sa fenêtre (plus vieux message non acquitté) est A, et le prochain numéro de séquence à envoyer est S. Écrivez l'inéquation mathématique liant S, A et W qui autorise l'envoi d'une nouvelle trame.
+132. [Expert] Que se passe-t-il si le récepteur envoie un signal « Stop » (contrôle de flux) alors que l'émetteur a déjà émis 5 trames qui sont en cours de propagation sur la liaison (dans le « tuyau ») ? Combien de places libres le récepteur doit-il prévoir avant de déclencher l'arrêt ?
+133. [Expert] Sur une liaison de débit D = 1 Gb/s et de RTT = 50 ms, quelle quantité de mémoire (en octets) doit réserver le récepteur pour absorber les données en transit entre le moment où il envoie « Stop » et le moment où les dernières trames émises par l'émetteur arrivent chez lui ?
+134. [Expert] Expliquez comment la combinaison du piggybacking et de la gestion sautante permet d'optimiser simultanément les échanges bidirectionnels et unidirectionnels.
+135. [Expert] Pourquoi le mécanisme de rejet sélectif complique-t-il la gestion des temporisateurs de retransmission côté émetteur par rapport au rejet simple ?
+
+Partie 5 : Le protocole HDLC (30 questions)
+
+
+Questions de cours
+
+136. [Débutant] À quelle couche du modèle OSI opère le protocole HDLC et quel est son rôle principal ?
+137. [Débutant] Citez les trois types de trames définis par HDLC et précisez leur fonction respective.
+138. [Débutant] Quels sont les quatre sous-types de trames de supervision (trames S) en HDLC et à quoi sert chacun d'eux ?
+139. [Intermédiaire] Décrivez la structure complète d'une trame HDLC (champs et tailles en octets).
+140. [Intermédiaire] Comment le champ de commande (1 octet) permet-il de distinguer une trame I, une trame S et une trame U ?
+141. [Intermédiaire] Quels numéros de séquence (\(N_{S}\), \(N_{R}\)) sont présents dans chacun des trois types de trames (I, S, U) ?
+142. [Intermédiaire] Quel est le rôle du bit P/F (Poll/Final) dans l'octet de commande HDLC ?
+143. [Intermédiaire] Quelle est la différence entre les temporisateurs T1 et T2 dans le protocole HDLC ?
+144. [Avancé] Pourquoi HDLC est-il qualifié de protocole en mode connecté, et quelles trames U servent à ouvrir et fermer une liaison ?
+145. [Avancé] Comment réagit une station HDLC lorsqu'elle détecte une erreur via le champ FCS (checksum) ?
+
+Exercices pratiques
+
+146. [Débutant] Dans HDLC, les compteurs \(N_{S}\) et \(N_{R}\) sont codés sur 3 bits. Quelle est la taille maximale de la fenêtre d'émission \(W_{\max }\) ?
+147. [Intermédiaire] Une station A envoie 4 trames I consécutives à B (compteurs initiaux \(V_S = 0, V_R = 0\), crédits = 7). Indiquez les valeurs de \(V_{S}\), \(V_{R}\) et des crédits sur A et sur B après réception de ces 4 trames par B.
+148. [Intermédiaire] À la suite de l'exercice précédent, B répond à A par une trame I contenant ses premières données. Quelles sont les valeurs de \(N_{S}\) et \(N_{R}\) inscrites dans l'en-tête de cette trame I envoyée par B ?
+149. [Intermédiaire] Une station A a ses compteurs à \(V_S = 5\), crédits = 7. Elle envoie 4 trames I consécutives. Quels sont les numéros \(N_{S}\) de ces 4 trames et quelle est la nouvelle valeur de \(V_{S}\) ?
+150. [Intermédiaire] Un récepteur B saturé souhaite stopper les émissions de A tout en acquittant les trames I₀, I₁, I₂. Quelle trame exacte envoie-t-il ? Comment A réagit-il ensuite toutes les durées T1 ?
+151. [Avancé] A envoie I₀, I₁, I₂, I₃ à B. La trame I₂ est altérée par du bruit sur la ligne. Décrivez précisément la séquence de trames échangées entre B et A à partir de la réception de I₃ par B (en mode rejet simple).
+
+Exercices difficiles
+
+152. [Avancé] Démontrez rigoureusement pourquoi la taille maximale de la fenêtre HDLC est \(W_{\max} = 7\) (et non 8) lorsque \(N_{S}\) et \(N_{R}\) sont codés sur 3 bits. Construisez le contre-exemple précis avec W = 8.
+153. [Avancé] Généralisez le résultat précédent : si un protocole code ses numéros de séquence sur k bits, quelle est la taille maximale de fenêtre autorisée pour éviter toute ambiguïté d'acquittement en rejet simple ?
+154. [Expert] En rejet sélectif (SREJ), la limite \(W_{\max} = 2^k - 1\) (soit 7 pour 3 bits) est-elle suffisante pour éviter toute ambiguïté ? Démontrez par un contre-exemple avec W = 7 et k = 3 bits que le rejet sélectif échoue si \(W > 2^{k-1}\) (soit \(W_{\max} = 4\) pour 3 bits).
+155. [Expert] Une station HDLC A (crédits = 7, \(V_S = 0\)) envoie 7 trames I consécutives à B. Pourquoi positionne-t-elle le bit P=1 sur la 7e trame, et quelle trame exacte (type, bit F, valeur de \(N_{R}\)) B doit-il lui renvoyer ?
+156. [Expert] Que se passe-t-il dans HDLC si le récepteur B est saturé (il a envoyé RNR NR=2), que A l'interroge périodiquement avec RR P=1, et que la trame RR P=1 de A est perdue par le réseau ? Comment T1 et le bit P/F résolvent-ils ce blocage ?
+157. [Expert] Reconstituez la chronologie complète d'un échange unidirectionnel de 8 trames I de A vers B en HDLC (avec acquittement sautant tous les 3 messages, W = 7, sans erreur). Indiquez chaque trame émise, ses paramètres (\(N_S, N_R, P/F\)) et l'évolution des crédits de A.
+158. [Expert] Un analyseur réseau capture un octet de commande HDLC en binaire : 01101010 (bit 0 à droite, poids faible). Identifiez le type de trame (I, S ou U), la valeur du bit P/F, ainsi que les valeurs décimales de \(N_{S}\) et \(N_{R}\).
+159. [Expert] Un analyseur réseau capture un octet de commande HDLC : 10010101 (bit 0 à droite). Sachant que les bits 2 et 3 valent 01 (code du rejet simple REJ), décodez intégralement cette trame (type, sous-type, bit P/F et valeur de \(N_{R}\)).
+160. [Expert] Pourquoi HDLC inclut-il un champ d'adresse destinataire de 1 octet alors que les protocoles point à point modernes (comme PPP) n'en ont pas besoin ? Dans quel mode HDLC ce champ est-il indispensable ?
+161. [Expert] Dans l'exemple du cours où B envoie RNR NR=2 après avoir reçu les trames 0, 1 et 2, expliquez pourquoi l'exemple indique NR=2 (ou vérifiez la cohérence des numéros de trames reçues et attendues dans le scénario de contrôle de flux).
+162. [Expert] Expliquez comment les temporisateurs T1 et T2 interagissent : pourquoi T2 doit-il impérativement être strictement inférieur à T1 (T₂ < T₁) ? Que se passerait-il si T₂ > T₁ lors d'un transfert unidirectionnel de 2 trames seulement ?
+163. [Expert] Une trame HDLC transporte 100 octets de données utiles. En tenant compte des fanions de début et de fin (1 octet chacun), de l'adresse (1 octet), de la commande (1 octet) et du FCS (2 octets), mais en négligeant le bit de bourrage, calculez l'efficacité de la trame (rapport bits utiles / bits totaux transmis).
+164. [Expert] Sur une liaison HDLC où A et B échangent des données simultanément, A envoie 2 trames I, puis B envoie 2 trames I, puis A n'a plus rien à envoyer pendant 5 secondes. Expliquez quel mécanisme précis garantit que B recevra bien l'acquittement de ses 2 trames I.
+165. [Expert] Comparez le fonctionnement de la reprise sur erreur en HDLC face à deux événements distincts :
+1. La trame I₁ est corrompue (erreur FCS), et I₂ arrive correctement juste après.
+2. La trame I₁ est corrompue (erreur FCS), et c'était la dernière trame que A avait à envoyer (pas de I₂).
+Précisez quel mécanisme déclenche la retransmission dans chaque cas.

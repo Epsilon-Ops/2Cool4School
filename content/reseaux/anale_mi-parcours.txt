@@ -1,0 +1,65 @@
+------------------------------------------------------
+-----Exercice 1 : Efficacité d'un échange HDLC (8 points)
+------------------------------------------------------
+On considère une liaison HDLC entre les nœuds A et B avec les caractéristiques suivantes :
+- L : taille des trames en octets = 2 500 octets
+- d : longueur du lien en kilomètres = 100 km
+- v : vitesse de propagation sur le lien en kilomètres/seconde = 200 000 km/s
+On suppose que le temps de retour d'un acquittement de B vers A est égal au temps de propagation sur ce lien (on néglige la taille de l'acquittement)
+
+>>> Question 1 (0.5 points) : D'un point de vue théorique, cette liaison est capable d'absorber 1000 trames en 2 secondes. En déduire le débit théorique du lien D en Mbit/s
+
+t = 2
+Q = 1 000 * 2 500 = 2 500 000 octets
+2 500 000 * 8 = 20 000 000 bits = 20 Mbits
+
+* D = Q / t = 20 / 2 = 10 Mbit/s
+
+__________
+
+>>> Question 2 (1.5 points) : Calculer le temps [Te] d'émission d'une trame (sans tenir compte ni du temps de propagation de la trame ni du temps de retour de l'acquittement) et le temps [Tk] correspondant au temps de retour de l'acquittement. En considérant que le temps de propagation aller est égal au temps de propagation retour, en déduire le RTT qui correspond au temps de propagation aller-retour. Pour l'application numérique, [Te], [Tk] et [RTT] doivent être exprimés en millisecondes
+
+L = 2 500 * 8 = 20 000 bits
+D = 10 Mbit/s = 10 000 000 bit/s
+
+* Te = 20 000 / 10 000 000 = 2 / 1 000 = 0.002 s = 2 ms
+
+* Tk = Tp = d / v = 100 / 200 000 = 50 / 100 000 = 5 / 10 000 = 0.0005 s = 0.5 ms
+
+* RTT = Tp(aller) + Tp(retour) = 0.5 + 0.5 = 1 ms
+
+__________
+
+>>> Question 3 (1 point) : Sur cette liaison HDLC, A envoie à B 3 trames d'information. Lors de l'envoi de la 3e trame I, suite à une demande explicite de la couche supérieure, A positionne le bit P à 1 pour demander à B de renvoyer tout de suite un acquittement. Il n'y a pas d'autre trame I échangée. La fenêtre d'émission est égale à 2. Lors de cet échange, il n'y a ni erreur ni perte sur la liaison. Quelle est la valeur du bit P pour la première et la deuxième trame I ? Justifiez votre réponse
+
+1ère trame I, P = 0
+2e trame I, P = 0
+3e trame I, P = 1
+Justification : Le bit est positionné à 1 uniquement à la troisième trame puisque la fenêtre d'émission est de 2, 3 n'est donc pas compris. Les premières trames ne nécessitent pas de le faire
+
+>>> Question 4 (2 points) : Complétez sur le schéma ci-après l'échange HDLC décrit à la question précédente. Vous préciserez les valeurs des différents compteurs comme cela à été fait en TD. ll est rappelé que la colonne "Fen" correspond au nombre de places disponibles dans la fenêtre d'émission
+
+__________
+			   A				 B
+Vs | Vr | Fen | W = 2			W = 2 | Vs | Vr | Fen
+0 | 0 | 2 |		              |0  |0  |2 
+1 | 0 | 1 |-------->I(0,0,P=0)|0  |1  |2  
+2 | 0 | 0 |-------->I(1,0,P=0)|0  |2  |2  
+__|___|___| A est bloqué      |__ |___|__
+__|___|___|___________________|___|___|__
+2 | 0 | 2 |<---------RR(2,F=1)|0  |2  |2 
+3 | 0 | 1 |-------->I(2,0,P=1)|0  |3  |2  
+3 | 0 | 2 |<---------RR(3,F=1)|0  |3  |2 
+
+>>> Question 5 (1.5 points) : Calculez le temps de transfert [T] correspondant à l'échange précédent : il inclut la transmission de toutes les trames jusqu'à réception de tous les acquittements. En déduire l'efficacité [E] et le débit utile [Du] pour cet échange. En plus des hypothèses déjà mentionnées, vous négligerez tous les temps inconnus : temps de transfert des entêtes, temps de traitement liés au protocole (par exemple le temps entre la réception d'une trame et le renvoi de l'acquittement)…
+[T], [E] doivent être exprimés en fonction de [Te] et [RTT] uniquement, [T] doit être calculé en millisecondes, [E] en % et [Du] en Mbit/s
+
+Te = 2 ms
+RTT = 1 ms
+
+* T = Te + Te + RTT + Te + RTT = 3Te + 2RTT = 3*2 + 2*1 = 6 + 2 = 8 ms
+
+* E = 3Te / T = 6/8 = 3/4 = 0.75 = 75%
+
+* Du = E * D = 0.75 * 10 = 7.5 Mbit/s
+
