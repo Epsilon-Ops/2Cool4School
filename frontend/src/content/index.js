@@ -1,8 +1,17 @@
-// Point d'entrée du contenu : l'ordre des domaines ici détermine l'ordre d'affichage.
-import sciences from './sciences/index.js';
-import technologie from './technologie/index.js';
-import langues from './langues/index.js';
-import viePratique from './vie-pratique/index.js';
+// Point d'entrée du contenu : les domaines sont découverts automatiquement.
+// L'ordre ci-dessous est celui d'affichage ; un nouveau dossier de domaine est ajouté à la fin.
+import { buildChildren } from './tree.js';
 import { normalizeNode } from './normalize.js';
 
-export const domains = [sciences, technologie, langues, viePratique].map((d) => normalizeNode(d));
+const found = import.meta.glob('./*/index.js', { eager: true });
+
+export const domains = buildChildren(
+  found,
+  {
+    sciences_info_math: {},
+    technologie: {},
+    langues: {},
+    'vie-pratique': {},
+  },
+  { exclude: ['sciences'] }
+).map((d) => normalizeNode(d));

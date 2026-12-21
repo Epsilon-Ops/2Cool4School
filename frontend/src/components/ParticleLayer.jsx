@@ -3,7 +3,7 @@ import { useEffect, useRef } from 'react';
 const SPARK_COLORS = ['#ffc800', '#ffffff', '#58cc02', '#1cb0f6', '#ff86d0'];
 const MAX_PARTICLES = 160;
 
-// Canvas unique. La boucle ne tourne que lorsqu'il reste des particules : pas de coût au repos.
+// Canvas unique, pixels carrés (style jeu vidéo). La boucle ne tourne que pendant une explosion.
 export default function ParticleLayer() {
   const canvasRef = useRef(null);
 
@@ -29,35 +29,20 @@ export default function ParticleLayer() {
 
       for (let i = s.parts.length - 1; i >= 0; i--) {
         const p = s.parts[i];
-        p.vy += 0.35 * dt;
-        p.vx *= 0.985;
+        p.vy += 0.4 * dt;
+        p.vx *= 0.98;
         p.x += p.vx * dt;
         p.y += p.vy * dt;
-        p.rot += p.vr * dt;
         p.life -= p.decay * dt;
         if (p.life <= 0) {
           s.parts.splice(i, 1);
           continue;
         }
-        ctx.save();
         ctx.globalAlpha = Math.max(p.life, 0);
-        ctx.translate(p.x, p.y);
-        ctx.rotate(p.rot);
         ctx.fillStyle = p.color;
-        ctx.beginPath();
-        if (p.shape === 0) {
-          // losange (facette de diamant)
-          ctx.moveTo(0, -p.size);
-          ctx.lineTo(p.size * 0.7, 0);
-          ctx.lineTo(0, p.size);
-          ctx.lineTo(-p.size * 0.7, 0);
-        } else {
-          ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
-        }
-        ctx.closePath();
-        ctx.fill();
-        ctx.restore();
+        ctx.fillRect(Math.round(p.x - p.size / 2), Math.round(p.y - p.size / 2), p.size, p.size);
       }
+      ctx.globalAlpha = 1;
 
       if (s.parts.length) {
         s.raf = requestAnimationFrame(frame);
@@ -72,19 +57,16 @@ export default function ParticleLayer() {
       const colors = [color, ...SPARK_COLORS];
       for (let i = 0; i < count && s.parts.length < MAX_PARTICLES; i++) {
         const angle = Math.random() * Math.PI * 2;
-        const speed = 3 + Math.random() * 7;
+        const speed = 3 + Math.random() * 6;
         s.parts.push({
           x,
           y,
           vx: Math.cos(angle) * speed,
           vy: Math.sin(angle) * speed - 4,
-          rot: Math.random() * 6,
-          vr: (Math.random() - 0.5) * 0.3,
-          size: 5 + Math.random() * 7,
+          size: Math.random() < 0.5 ? 4 : 8,
           life: 1,
-          decay: 0.012 + Math.random() * 0.01,
+          decay: 0.014 + Math.random() * 0.01,
           color: colors[Math.floor(Math.random() * colors.length)],
-          shape: Math.random() < 0.7 ? 0 : 1,
         });
       }
       if (!s.raf) {

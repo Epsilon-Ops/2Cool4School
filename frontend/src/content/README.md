@@ -51,3 +51,18 @@ Une question est un objet `{ type, ... }` :
   Les choix sont mélangés automatiquement à chaque affichage.
 
 Un bloc à une question propose « Autre énoncé » ; un bloc à plusieurs questions propose « Question suivante ».
+
+## Index qui se mettent à jour toutes seules
+
+Chaque index déclare ses enfants prévus, et importe automatiquement les dossiers réels :
+
+    const found = import.meta.glob('./*/index.js', { eager: true });
+    children: buildChildren(found, {
+      nom_du_dossier: { kind: 'sujet', id: '...', title: '...', desc: '...', icon: '...', color: '...' },
+    }),
+
+- Dossier prévu sans index.js : affiché avec les valeurs prévues.
+- Dossier créé avec son index.js : ses valeurs remplacent les prévues, à tous les niveaux.
+- Dossier créé sans prévision : ajouté automatiquement.
+
+Si une création de dossier n'apparaît pas tout de suite, relance `npm run dev`.

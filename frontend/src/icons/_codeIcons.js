@@ -74,4 +74,44 @@ shield_check: [
   ['path', { d: 'M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z' }],
   ['path', { d: 'm9 12 2 2 4-4' }],
 ],
+  git_fork: [
+    ['circle', { cx: 6, cy: 4, r: 2 }],
+    ['circle', { cx: 6, cy: 20, r: 2 }],
+    ['circle', { cx: 18, cy: 6, r: 2 }],
+    ['path', { d: 'M6 6v10a4 4 0 0 0 4 4h2a6 6 0 0 0 6-6V8' }],
+  ],
+  binary: [
+    ['circle', { cx: 7, cy: 12, r: 5 }],
+    ['path', { d: 'M17 7v10M14 10l3-3' }],
+    ['path', { d: 'M14 17h6' }],
+  ],
+  grid_2x2: [
+    ['rect', { x: 3, y: 3, width: 8, height: 8, rx: 1 }],
+    ['rect', { x: 13, y: 3, width: 8, height: 8, rx: 1 }],
+    ['rect', { x: 3, y: 13, width: 8, height: 8, rx: 1 }],
+    ['rect', { x: 13, y: 13, width: 8, height: 8, rx: 1 }],
+  ],
+  cable: [
+    ['path', { d: 'M8 3v5a4 4 0 0 0 8 0V3' }],
+    ['path', { d: 'M5 3h6M13 3h6' }],
+    ['path', { d: 'M12 12v5a4 4 0 0 0 8 0v-2' }],
+    ['path', { d: 'M18 12h4v4h-4z' }],
+  ],
+  git_compare: [
+    ['path', { d: 'M6 3v18M18 3v18' }],
+    ['circle', { cx: 6, cy: 6, r: 2 }],
+    ['circle', { cx: 18, cy: 18, r: 2 }],
+    ['path', { d: 'M6 10a8 8 0 0 0 8 8h2' }],
+    ['path', { d: 'm13 15 3 3-3 3' }],
+  ],
+  lock: [
+    ['rect', { x: 4, y: 10, width: 16, height: 11, rx: 2 }],
+    ['path', { d: 'M8 10V7a4 4 0 0 1 8 0v3' }],
+    ['circle', { cx: 12, cy: 15, r: 1 }],
+    ['path', { d: 'M12 16v2' }],
+  ],
+  closed: [
+    ['circle', { cx: 12, cy: 12, r: 9 }],
+    ['path', { d: 'm8 8 8 8M16 8l-8 8' }],
+  ],
 };
