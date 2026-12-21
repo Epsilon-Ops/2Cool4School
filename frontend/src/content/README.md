@@ -1,25 +1,42 @@
 # Organisation du contenu
 
 Chaque dossier correspond à un niveau de la hiérarchie. Chaque `index.js` exporte un objet
-et importe ses enfants. Pour ajouter un élément, crée son dossier, écris son `index.js`
-puis importe-le dans le `index.js` du parent.
+et importe ses enfants.
 
     domaine      content/technologie/
-    discipline   content/technologie/informatique/
-    sujet        content/technologie/informatique/reseaux/
-    branche      content/technologie/informatique/reseaux/reseaux-informatiques/
-    chemin       .../reseaux-informatiques/configurer-ipv4/
-    notion       .../configurer-ipv4/adressage-ipv4/
-    compétence   .../adressage-ipv4/determiner-adresse-reseau/
+    discipline   content/technologie/info_scolaire/
+    sujet        content/technologie/info_scolaire/reseaux_sco/
+    branche      .../reseaux_sco/01_reseaux_sco/
+    chemin       .../01_reseaux_sco/A01_reseaux_sco/
+    notion       ...
+    compétence   ...
 
-Une compétence a un fichier `exercices.js` séparé, pour ajouter des exercices sans toucher à la page.
+## Réserver des éléments avant de créer leurs dossiers
+
+Dans `children`, tu peux écrire directement les données des enfants, sous forme d'objet dont
+la clé est le nom du dossier prévu. Ces éléments s'affichent comme les autres, avec une
+pastille « Prévu » en développement.
+
+    children: {
+      '01_reseaux_sco': { kind: 'branche', id: '01_reseaux_sco', title: '…', icon: 'network', color: 'bleu', children: {} },
+    }
+
+Quand le dossier existe, remplace l'entrée par un import dans un tableau :
+
+    import reseaux01 from './01_reseaux_sco/index.js';
+    children: [reseaux01],
+
+Remarques :
+- Une entrée avec `kind: 'competence'` est une compétence, même sans `competence: true`.
+- Les `id` peuvent se répéter dans des branches différentes : le chemin complet fait foi.
+- Un avertissement apparaît dans la console si deux enfants d'un même parent ont le même `id`.
 
 ## Champs d'un nœud
 
     kind        'domaine' | 'discipline' | 'sujet' | 'branche' | 'chemin' | 'notion' | 'competence'
-    id          unique parmi ses frères (les compétences doivent être uniques dans tout le catalogue)
+    id          identifiant (unique parmi ses frères)
     title, desc, icon (voir src/icons), color (voir src/theme/palette.js)
-    children    tableau des enfants (vide = placeholder affiché)
+    children    tableau de nœuds importés, ou objet { 'nom_du_dossier_prevu': {...} }
     content     blocs de cours (optionnel) : { type: 'h' | 'p' | 'list' | 'latex', ... }
     mastery     (compétence) { comprehension, retention, application, transfert, autonomie, expertise } de 0 à 100
     exercises   (compétence) tableau de blocs d'exercices (voir exercices.js)

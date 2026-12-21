@@ -20,8 +20,8 @@ export default function App() {
   let page;
   if (root === undefined) page = <Home />;
   else if (root === 'explorer') page = <Explorer segments={rest} />;
-  else if (root === 'competence') page = <Competence id={rest[0]} />;
-  else if (root === 'apprendre') page = <Exercise competenceId={rest[0]} blockId={rest[1]} />;
+  else if (root === 'competence') page = <Competence segments={rest} />;
+  else if (root === 'apprendre') page = <Exercise segments={rest} />;
   else if (SECTIONS.some((s) => s.id === root)) page = <Section id={root} />;
   else
     page = (

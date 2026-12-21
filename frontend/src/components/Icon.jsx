@@ -1,6 +1,9 @@
 import { ICONS } from '../icons/index.js';
 
 export default function Icon({ name, size = 24, className = '', style }) {
+  if (import.meta.env.DEV && !ICONS[name]) {
+    console.warn(`[icône] « ${name} » n’existe pas dans src/icons (icône de secours affichée)`);
+  }
   const shapes = ICONS[name] ?? ICONS.sparkle;
   return (
     <svg

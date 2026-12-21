@@ -1,0 +1,1702 @@
+2Cool4School
+
+    >> DOMAINE (Sciences)
+        >> DISCIPLINE (Informatique)
+            >> SUJET (Programmation)
+                >> BRANCHE (C++)
+                >> BRANCHE (Python)
+                >> BRANCHE (Javascript)
+            >> SUJET (Réseaux)
+                >> BRANCHE (Réseaux Informatiques)
+                    >> CHEMIN (Bases de Réseaux)
+                    >> CHEMIN (Configuration de Réseaux)
+                        >> COMPETENCES (Calculer un sous-réseau IPv4)
+                    >> CHEMIN (Compréhension de Trames)
+                >> BRANCHE (Cisco)
+    >> DOMAINE (Technologie)
+    >> DOMAINE (Langues)
+    >> DOMAINE (Vie Pratique)
+    >> DOMAINE (Société)
+
+
+DOMAINE >> DISCIPLINE >> SUJET >> CONCEPT [SOUS-CONCEPT]
+MISSION : xxx
+COMPETENCES :
+    --> xxx
+
+
+
+    LIFAPC
+        Matières Scolaires >> Matières Informatiques >> LIFAPC >> ...
+
+        ---
+
+    LIFLC
+        Matières Scolaires >> Matières Informatiques >> LIFLC >> ...
+
+        ---
+
+    LIFLF
+        Matières Scolaires >> Matières Informatiques >> LIFLF >> ...
+
+        ---
+
+    RESEAUX
+        Matières Scolaires >> Matières Informatiques >> Réseaux >> Bases de Réseaux [Comprendre les modèles et protocoles]
+        Mission : Assimiler les règles de communication entre machines, le fonctionnement physique des supports et l'encapsulation des données.
+            Compétences :
+                --> Identifier les topologies réseau (étoile, maillée, bus) et les supports de transmission (cuivre RJ45, fibre optique, Wi-Fi).
+                --> Maîtriser les couches des modèles OSI (7 couches) et TCP/IP (4 couches).
+                --> Comprendre le processus d'encapsulation et de désencapsulation des données (bits, trames, paquets, segments).
+                --> Différencier les protocoles de transport TCP (fiable, orienté connexion) et UDP (rapide, sans connexion) ainsi que leurs numéros de ports courants.
+                --> Comprendre le rôle et le fonctionnement des adresses physiques (MAC) et du protocole ARP.
+
+        Matières Scolaires >> Matières Informatiques >> Réseaux >> Bases de Réseaux [Maîtriser l'adressage IP et le découpage en sous-réseaux]
+        Mission : Identifier de manière unique les équipements sur un réseau et segmenter logiquement l'espace d'adressage pour optimiser la gestion du trafic.
+
+        ---
+
+        Matières Scolaires >> Matières Informatiques >> Réseaux >> Planification et Segmentation de réseaux [Concevoir un plan d'adressage]
+            Mission : Calculer et attribuer les plages d'adresses IP (IPv4/IPv6) et les masques de sous-réseau adaptés à chaque service (ex. : administration, invités, serveurs).
+            Compétences :
+                --> Calculer un sous-réseau IPv4 (adresse réseau, plage d'hôtes, adresse de diffusion).
+                --> Effectuer un découpage en sous-réseaux à taille fixe (FLSM) et à taille variable (VLSM) pour optimiser l'espace d'adressage.
+                --> Distinguer les plages d'adresses IP privées (RFC 1918), publiques et réservées (loopback, APIPA).
+                --> Structurer un plan d'adressage IPv6 (préfixes, sous-réseaux sur 64 bits, adresses Unicast globales et Link-Local).
+                --> Réaliser la cartographie logique du réseau et produire un tableau d'adressage normé.
+
+        Matières Scolaires >> Matières Informatiques >> Réseaux >> Planification et Segmentation de réseaux [Isoler les flux (VLAN)]
+            Mission : Découper physiquement ou logiquement le réseau local pour séparer les services sensibles du reste de l'entreprise et limiter la diffusion inutile du trafic.
+            Compétences :
+                --> Créer, nommer et attribuer des identifiants VLAN sur un commutateur.
+                --> Configurer les ports d'accès (Access) pour les terminaux et les liens d'interconnexion (Trunk IEEE 802.1Q) entre équipements.
+                --> Gérer le VLAN natif et le filtrage des VLAN autorisés sur les liens Trunk.
+                --> Mettre en place le routage inter-VLAN (méthode Router-on-a-Stick avec sous-interfaces ou via un commutateur de niveau 3).
+
+
+        ---
+
+        Matières Scolaires >> Matières Informatiques >> Réseaux >> Deployer et paramétrer l'infrastructure [Configurer les équipements d'interconnexion]
+            Mission : Paramétrer les commutateurs (switches) pour connecter les postes et les routeurs pour relier les différents sous-réseaux.
+            Compétences :
+                --> Réaliser la configuration initiale d'un équipement (nom d'hôte, mots de passe chiffrés, bannière, interface de gestion SVI).
+                --> Activer l'administration à distance sécurisée via SSH et désactiver les protocoles obsolètes (Telnet).
+                --> Sécuriser les ports de commutation avec Port-Security (limitation et apprentissage d'adresses MAC).
+                --> Prévenir les boucles de niveau 2 grâce au protocole Spanning Tree (STP / RSTP) et agréger des liens physiques (EtherChannel / LACP).
+                --> Sauvegarder, restaurer et mettre à jour les fichiers de configuration et les systèmes d'exploitation réseau.
+
+        ---
+
+        Matières Scolaires >> Matières Informatiques >> Réseaux >> 
+
+    BDA
+        Matières Scolaires >> Matières Informatiques >> Bases de Données >> ...
+
+____________________________________________
+    INFORMATIQUE
+        Sciences Info-Mathématiques >> Informatique >> Fondamentaux >> Algorithmique et structures de données
+
+        Sciences Info-Mathématiques >> Informatique >> Fondamentaux >> Complexité algorithmique et théorie des graphes
+
+        Sciences Info-Mathématiques >> Informatique >> Fondamentaux >> Architecture des ordinateurs et langage assembleur
+
+        Sciences Info-Mathématiques >> Informatique >> Fondamentaux >> Théorie des langages, automates et compilation
+
+        Sciences Info-Mathématiques >> Informatique >> Fondamentaux >> Calculabilité et logique, formelles
+
+        Sciences Info-Mathématiques >> Informatique >> Fondamentaux >> Parallélisme et calcul à haute performance (HPC, CUDA)
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Réseaux >> Réseaux Informatiques
+
+        Sciences Info-Mathématiques >> Informatique >> Réseaux >> CISCO
+
+        Sciences Info-Mathématiques >> Informatique >> Réseaux >> Wireshark & Filius
+
+        Sciences Info-Mathématiques >> Informatique >> Réseaux >> Routage dynamique (BGP, OSPF)
+
+        Sciences Info-Mathématiques >> Informatique >> Réseaux >> Pare-feu (Firewall), VPN et Proxy
+
+        Sciences Info-Mathématiques >> Informatique >> Réseaux >> Réseaux sans fil, 5G et télécommunications
+
+        Sciences Info-Mathématiques >> Informatique >> Réseaux >> SDN (Software-Defined Networking) et virtualisation réseau
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> Réseaux de neurones profonds
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> PyTorch
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> Grands modèles de langage (LLM) et Prompt Engineering
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> Vision par ordinateur et traitement d'images
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> TensorFlow et Keras
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> RAG
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> Reinforcement Learning
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> MLOps et déploiement de modèles
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> IA Générative multimodale (Diffusion, Audio, Vidéo)
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> Agents autonomes et systèmes multi-agents
+
+        Sciences Info-Mathématiques >> Informatique >> Intelligence Artificielle >> IA Explicable (XAI) et éthique des algorithmes
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Cryptographie asymétrique
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Rétro-ingénierie (Reverse Engineering)
+        
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Analyse et conception de malwares éthiques
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Kali Linux
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Tests d'intrusion (Pentesing) et OWASP
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Sécurité des réseaux et détection d'intrusion (SIEM, IDS/IPS)
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Forensique numérique (Investigation numérique)
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Sécurité matérielle et IoT
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Cryptographie post-quantique et ZKP (Zero-Knowledge Proofs)
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Sécurité du Cloud (DevSecOps)
+
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Gestion des identités des accès (IAM, OAuth, Zero Trust)
+        
+        Sciences Info-Mathématiques >> Informatique >> Cybersécurité >> Red Teaming, simulation d'adversaires et Hacking Ethique
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> C et C++
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> C# et écosystème .NET
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> Python
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> React
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> Rust
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> TypeScript
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> HTML, PHP et CSS
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> Java et Spring Boot
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> Javascript
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> Node.js et Express
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> Frameworks Frontend modernes (Next.js, Vue.js, Svelte)
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> Programmation Fonctionnelle (Haskell, OCaml)
+
+        Sciences Info-Mathématiques >> Informatique >> Programmation >> WebAssembly (Wasm)
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> SQL et PostgreSQL
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> MongoDB
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> Redis et bases clé-valeur (Caching)
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> Bases de données orientées graphe (Neo4j)
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> Entrepôts de données (Data Warehouses) et Big Data (Apache Spark)
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> Bases de données avancées
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> Bases de données vectorielles (Milvus, Pinecone, pgvector)
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> Bases de données temporelles (InfluxDB, TimescaleDB)
+
+        Sciences Info-Mathématiques >> Informatique >> Bases de Données >> Streaming de données en temps réel (Apache Kafka)
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> Docker
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> Kubernetes
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> AWS
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> Git, GitHub et Versionnage
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> Infrastructure as Code (Terraform, Ansible)
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> Microsoft Azure et Google Cloud Platform (GCP)
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> Observabilité et Monitoring (Prometheus, Grafana)
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> Serverless et Edge Computing
+
+        Sciences Info-Mathématiques >> Informatique >> DevOps et Cloud >> FinOps et optimisation des coûts Cloud
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes d'exploitation >> UNIX, Linux et Programmation Système
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes d'exploitation >> Windows Server et Active Directory
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes d'exploitation >> Virtualisation et Hyperviseurs (KVM, VMware, Proxmox)
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Développement Mobile >> Flutter
+
+        Sciences Info-Mathématiques >> Informatique >> Développement Mobile >> Swift
+
+        Sciences Info-Mathématiques >> Informatique >> Développement Mobile >> Kotlin et développement Android natif
+
+        Sciences Info-Mathématiques >> Informatique >> Développement Mobile >> React Native
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Architecture Logicielle >> Microservices et architectures distribuées
+
+        Sciences Info-Mathématiques >> Informatique >> Architecture Logicielle >> Design Patterns (Patrons de conception)
+
+        Sciences Info-Mathématiques >> Informatique >> Architecture Logicielle >> Conception d'API (REST, GraphQL, gRPC)
+
+        Sciences Info-Mathématiques >> Informatique >> Architecture Logicielle >> DDD (Domain-Driven Design) et Architecture Hexagonale
+
+        Sciences Info-Mathématiques >> Informatique >> Architecture Logicielle >> Architecture orientée événements (Even-Driven Architecture)
+
+        --- 
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes Embarqués >> Microcontrôleurs (Arduino, ESP32, STM32)
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes Embarqués >> Internet des Objets (IoT) et protocoles (MQTT)
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes Embarqués >> Electronique numérique et FPGA
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes Embarqués >> Systèmes d'exploitation temps réel (RTOS, FreeRTOS)
+
+        Sciences Info-Mathématiques >> Informatique >> Systèmes Embarqués >> Robotique ROS (Robot Operating System)
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Technologies Émergentes >> Informatique Quantique et Qiskit
+
+        Sciences Info-Mathématiques >> Informatique >> Technologies Émergentes >> Blockchain, Web3 et Smart Contracts (Solidity)
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Data Science >> Analyse exploratoire et visualisation de données (Pandas, Matplotlib)
+
+        Sciences Info-Mathématiques >> Informatique >> Data Science >> Pipelines ETL/ETL et orchestration (Airflow, dbt)
+
+        Sciences Info-Mathématiques >> Informatique >> Data Science >> Statistiques appliquées et modélisation prédictives
+
+        ---
+
+        Sciences Info-Mathématiques >> Informatique >> Mathématiques pour l'Info >> Algèbre linéaire et calcul matriciel
+
+        Sciences Info-Mathématiques >> Informatique >> Mathématiques pour l'Info >> Probabilités, processus stochastiques et chaînes de Markov
+
+        Sciences Info-Mathématiques >> Informatique >> Mathématiques pour l'Info >> Optimisation combinatoire et recherche opérationnelle
+
+        Sciences Info-Mathématiques >> Informatique >> Mathématiques pour l'Info >> Théorie de l'information et codage correcteur d'erreurs
+
+    MATHÉMATIQUES
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques Simples >> Géométrie Simple
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques Simples >> Arithmétique et calcul numérique
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques Simples >> Trigonométrie et fonctions usuelles
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques Simples >> Algèbre élémentaire et équations
+
+        ---
+
+        Sciences Info-Mathématiques >> Mathématiques >> Algèbre >> Algèbre Linéaire [Espaces vectoriels et matrices]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Algèbre >> Algèbre Abstraite [Théorie des groupes et cryptographie]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Algèbre >> Algèbre Multilinéaire
+
+        Sciences Info-Mathématiques >> Mathématiques >> Algèbre >> Réduction d'endomorphismes [Valeurs propres et SVD]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Algèbre >> Algèbre booléenne [Circuits logiques]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Algèbre >> Théorie des anneaux et des corps [Corps finis et codes correcteurs]
+
+        ---
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques discrètes >> Théorie des graphes [Algorithmes de plus court chemin]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques discrètes >> Combinatoire
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques discrètes >> Logique mathématique
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques discrètes >> Théorie des ensembles et relations
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques discrètes >> Récurrence et séries génératrices
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques discrètes >> Théorie des jeux
+
+        ---
+
+        Sciences Info-Mathématiques >> Mathématiques >> Probabilités et Statistiques >> Processus stochastiques [Chaînes de Markov]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Probabilités et Statistiques >> Statistiques inférentielles
+
+        Sciences Info-Mathématiques >> Mathématiques >> Probabilités et Statistiques >> Statistiques bayésiennes
+
+        Sciences Info-Mathématiques >> Mathématiques >> Probabilités et Statistiques >> Variables aléatoires et lois de probabilité
+
+        Sciences Info-Mathématiques >> Mathématiques >> Probabilités et Statistiques >> Méthodes de Monte-Carlo et simulation
+
+        Sciences Info-Mathématiques >> Mathématiques >> Probabilités et Statistiques >> Analyse de séries temporelles
+
+        Sciences Info-Mathématiques >> Mathématiques >> Probabilités et Statistiques >> Théorie de la mesure et intégration de Lebesgue
+
+        ---
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Calcul différentiel et intégral
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Équations différentielles
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Analyse complexe
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Analyse de Fourier et transformation en ondelettes [Traitement du signal]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Analyse fonctionnelle [Espaces de Hilbert]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Suites, séries et convergence
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Calcul des variations et contrôle optimal
+
+        Sciences Info-Mathématiques >> Mathématiques >> Analyse >> Théorie des catégories [Programmation fonctionnelle]
+
+        ---
+
+        Sciences Info-Mathématiques >> Mathématiques >> Géométrie >> Géométrie différentielle
+
+        Sciences Info-Mathématiques >> Mathématiques >> Géométrie >> Topologie
+
+        Sciences Info-Mathématiques >> Mathématiques >> Géométrie >> Géométrie algorithmique [Enveloppes convexes et triangulation]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Géométrie >> Géométrie projective et affine [Vision par ordinateur 3D]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Géométrie >> Géométrie algébrique [Courbes elliptiques et cryptographie]
+
+        ---
+
+        Sciences Info-Mathématiques >> Mathématiques >> Théorie des nombres >> Arithmétique modulaire
+
+        Sciences Info-Mathématiques >> Mathématiques >> Théorie des nombres >> Nombres premiers et tests de primalité [Chiffrement RSA]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Théorie des nombres >> Fractions continues et approximation diophantienne
+
+        ---
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques appliquées >> Optimisation convexe
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques appliquées >> Analyse numérique
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques appliquées >> Théorie de l'information
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques appliquées >> Recherche opérationnelle et programmation linéaire [Algorithme du simplexe]
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques appliquées >> Théorie du contrôle et systèmes dynamiques
+
+        Sciences Info-Mathématiques >> Mathématiques >> Mathématiques appliquées >> Calcul scientifique et méthodes des éléments finis
+
+____________________________________________
+
+    ECONOMIE CLASSIQUE
+        Société >> Économie Classique >> Microéconomie >> Théorie des jeux et équilibre de Nash
+
+        Société >> Économie Classique >> Microéconomie >> Théorie du consommateur, utilité et courbes d'indifférence
+
+        Société >> Économie Classique >> Microéconomie >> Théorie du producteur, rendements d'échelle et coûts marginaux
+
+        Société >> Économie Classique >> Microéconomie >> Structures de marché (concurrence pure et parfaite, monopole, oligopole)
+
+        Société >> Économie Classique >> Microéconomie >> Économie de l'information (asymétrie, sélection adverse et aléa moral)
+
+        Société >> Économie Classique >> Microéconomie >> Défaillances de marché (externalités et biens publics)
+
+        Société >> Économie Classique >> Microéconomie >> Théorie des enchères et allocation algorithmique (enchères publicitaires en temps réel)
+
+        ---
+
+        Société >> Économie Classique >> Macroéconomie >> Politiques monétaires et inflation
+
+        Société >> Économie Classique >> Macroéconomie >> Politiques budgétaires, fiscalité et dette publique
+
+        Société >> Économie Classique >> Macroéconomie >> Croissance économique, productivité et cycles (modèle de Solow)
+
+        Société >> Économie Classique >> Macroéconomie >> Marché du travail, chômage structurel et courbe de Phillips
+
+        Société >> Économie Classique >> Macroéconomie >> Comptabilité nationale (PIB, épargne, investissement et consommation)
+
+        Société >> Économie Classique >> Macroéconomie >> Monnaies numériques de banque centrale (MNBC) et cryptomonnaies
+
+        ---
+
+        Société >> Économie Classique >> Économie Internationale >> Théories du commerce international (avantages comparatifs de Ricardo)
+
+        Société >> Économie Classique >> Économie Internationale >> Balance des paiements, taux de change et parité de pouvoir d'achat
+
+        Société >> Économie Classique >> Économie Internationale >> Libre-échange, protectionnisme et barrières douanières
+
+        ---
+
+        Société >> Économie Classique >> Histoire de la Pensée >> L'école classique (Adam Smith, David Ricardo, Jean-Baptiste Say)
+
+        Société >> Économie Classique >> Histoire de la Pensée >> La révolution marginaliste et l'école néoclassique (Walras, Pareto)
+
+        Société >> Économie Classique >> Histoire de la Pensée >> Le keynésianisme et la synthèse néoclassique
+        
+        Société >> Économie Classique >> Histoire de la Pensée >> Le monétarisme et la nouvelle économie classique (Milton Friedman)
+
+        ---
+
+        Société >> Économie Classique >> Économie Numérique >> Marchés bifaces, effets de réseau et économies des plateformes
+
+        ---
+
+        Société >> Économie Classique >> Économie de l'Information >> Coût marginal nul, biens numériques et propriété intellectuelle
+
+        ---
+
+        Société >> Économie Classique >> Économie du Sport >> Équilibre compétitif des ligues, plafonds salariaux (salary cap) et systèmes de draft
+
+        Société >> Économie Classique >> Économie du Sport >> Théorie des tournois, incitations financières et primes à la performance
+
+        Société >> Économie Classique >> Économie du Sport >> Marché des transferts, capital humain et valorisation des athlètes
+
+        ---
+
+        Société >> Économie Classique >> Économie de l'Environnement >> Internalisation des externalités, taxe carbone et marchés de droits à polluer
+
+        Société >> Économie Classique >> Économie de l'Environnement >> Tragédie des biens communs et gestion durable des ressources naturelles
+
+    ECONOMIE COMPORTEMENTALE
+        Société >> Économie Comportementale >> Prise de décision >> Biais cognitifs des investisseurs
+
+        Société >> Économie Comportementale >> Prise de décision >> Théorie des perspectives et aversion à la perte (Kahneman et Tversky)
+
+        Société >> Économie Comportementale >> Prise de décision >> Heuristiques de jugement (ancrage mental, disponibilité, représentativité)
+
+        Société >> Économie Comportementale >> Prise de décision >> Coûts irrécupérables (sunk cost fallacy) et effet de dotation
+
+        Société >> Économie Comportementale >> Prise de décision >> Rationalité limitée et théorie du "satisficing" (Herbert Simon)
+
+        ---
+
+        Société >> Économie Comportementale >> Choix intertemporels >> Escompte hyperbolique et préférence pour le présent
+
+        Société >> Économie Comportementale >> Choix intertemporels >> Procrastination économique, inertie et biais du statu quo
+
+        Société >> Économie Comportementale >> Choix intertemporels >> Mécanismes d'engagement préalable (commitment devices) et épargne automatique
+
+        ---
+
+        Société >> Économie Comportementale >> Comptabilité mentale >> Compartimentation budgétaire et fongibilité imparfaite de l'argent
+
+        Société >> Économie Comportementale >> Comptabilité mentale >> Douleur du paiement, moyens de paiement dématérialisés et crédit
+
+        Société >> Économie Comportementale >> Comptabilité mentale >> Effet de cadrage (framing), prix psychologiques et effet leurre (decoy effect)
+
+        ---
+
+        Société >> Économie Comportementale >> Architecture du choix >> Nudges (incitations douces) et paternalisme libertarien (Thaler et Sunstein)
+
+        Société >> Économie Comportementale >> Architecture du choix >> Options par défaut (don d'organes, adhésion automatique à la retraite)
+
+        Société >> Économie Comportementale >> Architecture du choix >> Sludges, dark patterns et manipulation des interfaces utlisateurs
+
+        ---
+
+        Société >> Économie Comportementale >> Comportements prosociaux >> Réciprocité, altruisme et aversion à l'iniquité (jeu de l'ultimatum)
+
+        ---
+
+        Société >> Économie Comportementale >> Normes sociales >> Influence sociale, conformisme et effet d'entraînement
+
+        ---
+
+        Société >> Économie Comportementale >> Incitations >> Effet d'éviction (crowding-out) des motivations intrinsèques par l'argent
+
+        ---
+
+        Société >> Économie Comportementale >> Neuroéconomie >> Systèmes de récompense cérébrale, dopamine et prise de risque
+
+        ---
+
+        Société >> Économie Comportementale >> Psychologie affective >> Impact des émotions incidentes (stress, peur, euphorie) sur les marchés
+
+
+    FINANCE
+        Société >> Finance >> Finance de marché >> Produits dérivés et gestion des risques
+
+        Société >> Finance >> Finance de marché >> Gestion de portefeuille, diversification et théorie moderne du portefeuille (Markowitz)
+
+        Société >> Finance >> Finance de marché >> Évaluation des actifs financiers, modèle MEDAF (CAPM) et efficience des marchés
+
+        Société >> Finance >> Finance de marché >> Marchés obligatoires, courbes des taux et notation de crédit
+
+        Société >> Finance >> Finance de marché >> Trading algorithmique, haute fréquence (HFT) et microstructures des marchés
+
+        ---
+
+        Société >> Finance >> Finance d'entreprise >> Évaluation d'entreprise, flux de trésorerie actualisés (DCF) et multiples
+
+        Société >> Finance >> Finance d'entreprise >> Structure du capital, coût moyen pondéré du capital (WACC) et effet de levier
+
+        Société >> Finance >> Finance d'entreprise >> Fusions-acquisitions (M&A), capital-investissement (Private Equity) et LBO
+
+        Société >> Finance >> Finance d'entreprise >> Capital-risque (Venture Capital) et financement de l'innovation
+
+        Société >> Finance >> Finance d'entreprise >> Politique de dividendes, rachats d'actions et gouvernance d'entreprise
+
+        ---
+
+        Société >> Finance >> Finance décentralisée >> Protocoles Blockchain et Smart Contracts
+
+        Société >> Finance >> Finance décentralisée >> Teneurs de marché automatisés (AMM), pools de liquidité et yield farming
+
+        Société >> Finance >> Finance décentralisée >> Stablecoins, prêts collatéralisés et oracles décentralisés
+
+        ---
+
+        Société >> Finance >> FinTech >> Paiements numériques, Open Banking et néobanques
+
+        Société >> Finance >> FinTech >> Financement participatif (Crowdfunding) et prêts entre particuliers (P2P lending)
+
+        ---
+
+        Société >> Finance >> Finance personnelle >> Planification financière, épargne retraite et intérêts composés 
+
+        Société >> Finance >> Finance personnelle >> Investissement immobilier, crédit hypothécaire et gestion locative
+
+        Société >> Finance >> Finance personnelle >> Assurance, prévoyance et gestion des risques individuels
+
+        ---
+
+        Société >> Finance >> Contrôle de Finance >> Risque systémique, bulles spéculatives et crises bancaires
+
+        Société >> Finance >> Contrôle de Finance >> Contrôle prudentiel, accords de Bâle et lutte contre le blanchiment (LCB-FT)
+
+    GESTION
+        Société >> Gestion >> Logistique >> Optimisation des chaînes d'approvisionnement (Supply Chain)
+
+        Société >> Gestion >> Logistique >> Flux tendus (Just-in-Time), Lean management et méthode Six Sigma
+
+        Société >> Gestion >> Logistique >> Gestion des stocks, prévision de la demande et jumeaux numériques (digital twins)
+
+        Société >> Gestion >> Logistique >> Logistique inverse, économie circulaire et recyclage industriel
+
+        ---
+
+        Société >> Gestion >> Stratégie d'entreprise >> Analyse concurrentielle, modèles d'affaires et avantages compétitif
+
+        Société >> Gestion >> Stratégie d'entreprise >> Conduite de transformation, résistance au changement et culture d'entreprise
+
+        ---
+
+        Société >> Gestion >> Théorie des organisations >> Structures hiérarchiques, organisations matricielles et holacratie
+
+        ---
+
+        Société >> Gestion >> Gestion de crise >> Plans de continuité d'activité (PCA), résilience et communication sensible 
+
+        ---
+
+        Société >> Gestion >> Ressources humaines >> Recrutement, marque employeur, GPEC et rétention des talents
+
+        ---
+
+        Société >> Gestion >> Leadership >> Styles de management, intelligence émotionelle et dynamique d'équipe
+
+        ---
+
+        Société >> Gestion >> Santé et qualité de vie au travail >> Prévention du burn-out, ergonomie, sécurité et dialogue social
+
+        ---
+
+        Société >> Gestion >> Gestion de la performance >> OKR, entretiens d'évaluation, rémunération variable et coaching
+
+        ---
+
+        Société >> Gestion >> Gestion de projet >> Méthodes agiles (Scrum, Kanban), cycle en V et gestion des risques
+        
+        ---
+
+        Société >> Gestion >> Contrôle de gestion >> Tableaux de bord, KPI, comptabilité analytique et pilotage budgétaire
+
+        ---
+
+        Société >> Gestion >> Gouvernance et conformité >> RSE, audits internes, RGPD, éthique des affaires et lutte anticorruption
+
+        ---
+
+        Société >> Gestion >> Gestion des achats >> Appels d'offres, relation fournisseurs, négociation et achats responsables
+
+        ---
+
+        Société >> Gestion >> Gestion de la relation client >> CRM, parcours client, fidélisation et mesure de la satisfaction (NPS)
+
+        ---
+
+        Société >> Gestion >> Gestion de marque >> Positionnement, identité, gestion de réputation et crise médiatique
+
+    DROIT
+        Société >> Droit >> Droit de la consommation >> Garanties légales (conformité, vices cachés), droit de rétracation et litiges commerciaux
+
+        ---
+
+        Société >> Droit >> Droit immobilier et du logement >> Baux d'habitation, dépôt de garantie, préabis, charges locatives et troubles de voisinage
+
+        ---
+
+        Société >> Droit >> Droit de la famille >> Mariage, PACS, divorce, autorité parentale et obligations alimentaires
+
+        Société >> Droit >> Droit de la famille >> Testamenents, réserve héréditaire, donations et partage du patrimoine
+
+        ---
+
+        Société >> Droit >> Droit du quotidien >> Réparation des préjudices, accidents de la vie courante et assurances
+
+        Société >> Droit >> Droit du quotidien >> Droit à l'image, respect de la vie privée, diffamation et protection des majeurs (tutelle, curatelle)
+
+        ---
+
+        Société >> Droit >> Droit international >> Les traités et la cour pénale internationale
+
+        Société >> Droit >> Droit international >> Règlemenets et directives de l'UE, libre circulation et cour européenne des droits de l'homme (CEDH)
+
+        ---
+
+        Société >> Droit >> Droit du numérique >> La protection des données personnelles (RGPD)
+
+        Société >> Droit >> Droit du numérique >> Cyberharcèlement, usurpation d'identité en ligne et responsabilité des plateformes
+
+        Société >> Droit >> Droit du numérique >> Droit d'auteur, brevets, marques et cadre juridique et l'intelligence artificielle générative
+
+        ---
+
+        Société >> Droit >> Droit pénal >> Infractions (contraventions, délits, crimes), légitime défense et responsabilité pénale
+
+        Société >> Droit >> Droit pénal >> Contrôles d'identité, garde à vue, dépôt de plainte et droits de la défense
+
+        Société >> Droit >> Droit pénal >> Code de la route, contestation d'amendes, retrait de points et accidents de la circulation
+
+        ---
+
+        Société >> Droit >> Droit des affaires >> Les fusions-acquisitions et le droit de la concurrence
+
+        Société >> Droit >> Droit des affaires >> Recours contre une décision de l'administration, services publics et marchés publics
+
+        Société >> Droit >> Droit des affaires >> Création d'entreprise (status juridiques), responsabilité des dirigeants et faillite
+
+        ---
+
+        Société >> Droit >> Droit fiscal >> Impôt sur le revenu, taxes locales, contrôle fiscale et recours du contribuable
+
+        ---
+
+        Société >> Droit >> Libertés fondamentales >> Liberté d'expression, droit de grève, droit de manifester et principe d'égalité
+
+
+    CRIMINOLOGIE
+        Société >> Criminologie >> Criminalistique >> L'analyse balistique et l'ADN médico-légal
+
+        Société >> Criminologie >> Criminalistique >> Gestion de scène de crime, chaîne de traçabilité (chain of custody) et preuves matérielles
+
+        ---
+
+        Société >> Criminologie >> Sciences forensiques >> Médecine légale, thanatologie, toxicologie et entomologie médico-légale
+
+        ---
+
+        Société >> Criminologie >> Police technique et scientifique >> Dactyloscopie (empreintes digitales), traces papillaires et analyse des projections de sang
+
+        ---
+
+        Société >> Criminologie >> Cybercriminalité >> Rançongiciels (ransomwares), hameçonnage (phising), usurpation d'identité et ingénierie sociale
+
+        Société >> Criminologie >> Cybercriminalité >> Dark Web, marchés illicites en ligne et lutte contre la pédocriminalité numérique
+
+        ---
+
+        Société >> Criminologie >> Psychologie criminelle >> Analyse comportementale, profilage criminel et étude des modes opératoires (modus operandi)
+
+        Société >> Criminologie >> Psychologie criminelle >> Évaluation de la responsabilité pénale, troubles de la personnalité et dangerosité
+
+        Société >> Criminologie >> Psychologie criminelle >> Audition des témoins, fiabilité de la mémoire, détection du mensonge et faux aveux
+
+        ---
+
+        Société >> Criminologie >> Victimologie >> Traumatisme psychologique, accompagnement des victimes, justice restaurative et droits des victimes
+
+        ---
+
+        Société >> Criminologie >> Théories criminologiques >> Facteurs socio-économiques, théorie de l'anomie et apprentissage social
+
+        Société >> Criminologie >> Théories criminologiques >> Cartographie criminelle, théorie de la vitre brisée et prévention situationnelle (urbanisme)
+
+        ---
+
+        Société >> Criminologie >> Investigation numérique >> Analyse des supports numériques, récupération de données et traçage sur la Blockchain
+
+        ---
+
+        Société >> Criminologie >> Renseignement en sources ouvertes >> OSINT (Open Source Intelligence), analyse des réseaux sociaux et géolocalisation
+
+        ---
+
+        Société >> Criminologie >> Délinquance juvénile >> Phénomènes de bandes, parcours de désistance et protection judiciaire de la jeunesse
+
+        ---
+
+        Société >> Criminologie >> Criminalité en col blanc >> Blanchiment d'argent, fraude fiscale, corruption, abus de biens sociaux et délits d'inités
+
+        ---
+
+        Société >> Criminologie >> Crime Organisé >> Trafics de stupéfiants, traite des êtres humains, trafic d'armes et réseaux mafieux
+
+        ---
+
+        Société >> Criminologie >> Antiterrorisme >> Processus de radicalisation, financement du terrorisme et renseignement préventif
+
+    SCIENCES DE L'INFORMATION
+
+        Société >> Sciences de l'information >> Recherche d'information >> Moteurs de recherche, algorithmes de pertinence, requêtes booléennes et recherche sémantique
+
+        ---
+
+        Société >> Sciences de l'information >> Web sémantique et données liées >> Linked Open Data (LOD), graphes de connaissances et interopérabilité des données
+
+        ---
+
+        Société >> Sciences de l'information >> Éducation aux médias >> Économie de l'attention, bulles de filtres et algorithmes de recommandation
+
+        Société >> Sciences de l'information >> Éducation aux médias >> Fact-checking, lutte contre les intox (fake news), deepfakes et propagande numérique
+
+        Société >> Sciences de l'information >> Éducation aux médias >> Littératie numérique, esprit critique, évaluation des sources et biais médiatiques
+
+        Société >> Sciences de l'information >> Éducation aux médias >> Décryptage des sondages, des statistiques et des études scientifiques sourcées 
+
+    COMMUNICATION & MARKETING
+        Société >> Communication & Marketing >> Sémiotique et Narration >> L'analyse des signes, des symboles et des mythes modernes
+
+        Société >> Communication & Marketing >> Sémiotique et Narration >> Symbolique des couleurs, typographies, identité visuelle et design graphique
+
+        ---
+
+        Société >> Communication & Marketing >> Storytelling >> Narration de marque, voyage du héros, archétypes et identité narrative
+
+        ---
+
+        Société >> Communication & Marketing >> Rhétorique et persuasion >> Argumentation, figures de style, appel à l'émotion (pathos) et crédibilité (ethos)
+
+        ---
+
+        Société >> Communication & Marketing >> Neuromarketing >> Parcours d'achat, motivations, freins psychologiques et dissonance cognitive
+
+        Société >> Communication & Marketing >> Neuromarketing >> Attention visuelle (eye-tracking), émotions, mémoire implicite et biais cognitifs d'achat
+
+        Société >> Communication & Marketing >> Neuromarketing >> Identité sonore, marketing olfactif, design d'espace et expérience en point de vente
+
+        ---
+
+        Société >> Communication & Marketing >> Marketing stratégique >> Positionnement, plateforme de marque, image de marque et capital-marque
+
+        Société >> Communication & Marketing >> Marketing stratégique >> Segmentation, ciblage, positionnement (STP) et études de marché
+
+        Société >> Communication & Marketing >> Marketing stratégique >> Mix marketing (4P / 7P), stratégie de prix, distribution et lancement de produit
+
+        Société >> Communication & Marketing >> Marketing stratégique >> Entonnoir de conversion (tunnel AARRR), tests A/B, viralité et rétention utilisateur
+
+        Société >> Communication & Marketing >> Marketing stratégique >> Créateurs de contenu, communautés en ligne, preuve sociale et économie des créateurs
+
+
+        ---
+
+        Société >> Communication & Marketing >> Science de la publicité >> Enchères publicitaires (RTB), ciblage algorithmique, retargeting et coût d'acquisition (CAC)
+
+        Société >> Communication & Marketing >> Science de la publicité >> Détection du greenwashing, régulation publicitaire, protection des mineurs et dark patterns
+
+        ---
+
+        Société >> Communication & Marketing >> Communication externe >> Gestion de l'opinion, relations médias, lobbying et événements professionnels
+
+        ---
+
+        Société >> Communication & Marketing >> Communication interne >> Culture d'entreprise, marque employeur, conduite du changement et engagement des équipes
+
+        ---
+
+        Société >> Communication & Marketing >> Communication de crise >> Gestion de réputation (e-réputation), cellule de crise, bad buzz et transparence
+
+        Société >> Communication & Marketing >> Communication de crise >> Adaptation culturelle, codes sociaux internationaux et prévention des malentendus cultures
+____________________________________________
+
+    HISTOIRE
+        Sciences Humaines >> Histoire >> Histoire Antique >> Les réseaux de voies romaines
+
+        Sciences Humaines >> Histoire >> Histoire Médiévale >> La Ligue hanséatique et le commerce maritime
+
+        Sciences Humaines >> Histoire >> Histoire Moderne >> Les grandes compagnies des Indes
+
+        Sciences Humaines >> Histoire >> Histoire Contemporaine >> Les réseaux de résistance durant la Seconde Guerre mondiale
+
+    GEOGRAPHIE
+        Sciences Humaines >> Géographie >> Géographie des transports >> Les hubs aéroportuaires mondiaux
+
+        Sciences Humaines >> Géographie >> Géopolitique >> Les droits maritimes et câbles sous-marins
+
+    DEVELOPPEMENT DURABLE
+        Sciences Humaines >> Développement Durable >> Économie circulaire >> L'écoconception et le recyclage industriel
+
+    SCIENCES DES RELIGIONS
+        Sciences Humaines >> Sciences des Religions >> Théologie Comparée >> Les textes sacrés et l'exégèse
+
+        Sciences Humaines >> Sciences des Religions >> Théologie Comparée >> Conceptions du divin (monothéisme, polythéisme, panthéisme, animisme et non-théisme)
+
+        ---
+
+        Sciences Humaines >> Sciences des Religions >> Mythologie Comparée >> Les archétypes héroïques et les récits fondateurs
+
+        Sciences Humaines >> Sciences des Religions >> Mythologie Comparée >> Mythes de la création (cosmogonies), déluges, panthéons et symbolisme sacré
+
+        ---
+
+        Sciences Humaines >> Sciences des Religions >> Psychologie des Religions >> Inconscient collectif, archétypes religieux (Carl Jung) et expérience spirituelle
+
+        ---
+
+        Sciences Humaines >> Sciences des Religions >> Eschatologie et Sotériologie >> Récits de la fin des temps, au-delà, réincarnation, karma et salut
+
+        ---
+
+        Sciences Humaines >> Sciences des Religions >> Anthropologie Religieuse >> Contemplation, ascène, extase mystique et traditions ésotériques
+
+        Sciences Humaines >> Sciences des Religions >> Anthropologie Religieuse >> Rites de passage (naissance, initiation, mariage, funérailles) et tabous
+
+        Sciences Humaines >> Sciences des Religions >> Anthropologie Religieuse >> Pèlerinages, sacrifices, prière, jeûne, fêtes calendaires et espace sacré
+
+        Sciences Humaines >> Sciences des Religions >> Anthropologie Religieuse >> Totémisme, états modifiés de conscience, guérison rituelle et culte des ancêtres
+
+        ---
+
+        Sciences Humaines >> Sciences des Religions >> Histoire des Religions >> Origines et expansion des grande traditions (abrahamiques, dharmiques, taoïques)
+
+        Sciences Humaines >> Sciences des Religions >> Histoire des Religions >> Schismes, réformes, hérésies, syncrétismes et religions disparues
+
+        Sciences Humaines >> Sciences des Religions >> Histoire des Religions >> Clergés, ordres monastiques, sectes, nouveaux mouvements religieux et fondamentalismes
+
+        Sciences Humaines >> Sciences des Religions >> Histoire des Religions >> Théocraties, dialogue interreligieux, guerres de religions et géopolitique du fait religieux
+
+        ---
+
+        Sciences Humaines >> Sciences des Religions >> Neurothéologie >> Corrélats cérébraux de la méditation, de la prière et des états contemplatifs
+
+        ---
+
+        Sciences Humaines >> Sciences des Religions >> Découverte des Religions >> Le Christianisme et la Bible
+
+        Sciences Humaines >> Sciences des Religions >> Découverte des Religions >> L'Islam et le Coran
+
+        Sciences Humaines >> Sciences des Religions >> Découverte des Religions >> L'Athéisme
+
+    HISTOIRE DES IDEES
+        Sciences Humaines >> Histoire des idées >> Philosophie Orientale >> Le taoïsme, le zen et la non-dualité
+
+____________________________________________
+
+    PSYCHOLOGIE INDIVIDUELLE
+        Santé Mentale >> Psychologie Individuelle >> Psychologie cognitive >> Les mécanismes de la mémoire et de l'attention
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie cognitive >> Les fonctions exécutives, la résolution de problèmes et la prise de décision
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie cognitive >> La métacognition, les biais cognitifs et les stratégies d'apprentissage
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Neuropsychologie >> La plasticité cérébrale, les neurotransmetteurs et le lien cerveau-comportement
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie clinique >> Les thérapies cognitivo-comportementales (TCC)
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie clinique >> Les thérapies de 3e vague (pleine conscience, ACT, thérapie des schémas)
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Psychotraumatologie >> Le stress post-traumatique (TSPT), la dissociation et la thérapie EMDR
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Psychopathologie >> Les troubles anxieux, les troubles de l'humeur et les mécanismes de défense
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Théorie de l'attachement >> Les styles d'attachement dans les relations proches
+
+        ---
+        
+        Santé Mentale >> Psychologie Individuelle >> Communication interpersonnelle >> L'empathie, l'écoute active, l'assertivité et la communication non violente (CNV)
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie des émotions >> L'intelligence émotionelle, la régulation affective et la gestion du stress
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie de la personnalité >> Le modèle des Big Five (OCEAN), le tempérament de l'estime de soi
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie positive >> La motivation intrinsèque et extrinsèque (théorie de l'autodétermination)
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie positive >> La résilience, l'état de flow (Csikszentmilhalyi), la gratitude et le bien-être subjectif
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie positive >> La préparation mentale, la gestion de la pression, la concentration et l'imagerie mentale
+
+        ---
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie annexe >> L'épuisement professionnel (burn-out), la charge mentale et le sens au travail
+
+        Santé Mentale >> Psychologie Individuelle >> Psychologie annexe >> Le lien corps-esprit, la psychosomatique et l'adaptation aux maladies chroniques
+
+    PSYCHOLOGIE SOCIALE
+        Santé Mentale >> Psychologie Sociale >> Comportement social entre amis >> La dynamique de groupe et les rôles informels
+
+        Santé Mentale >> Psychologie Sociale >> Comportement social entre amis >> L'écoute active, l'empathie et la gestion de conflits
+
+         Santé Mentale >> Psychologie Sociale >> Comportement social entre amis >> La réciprocité, l'altruisme, la confiance et le soutien social
+
+        ---
+
+        Santé Mentale >> Psychologie Sociale >> Cognition sociale >> La dissonance cognitive, l'attribution causale et les stéréotypes
+
+        Santé Mentale >> Psychologie Sociale >> Cognition sociale >> Les préjugés, la discrimination et l'effet de halo
+
+        Santé Mentale >> Psychologie Sociale >> Cognition sociale >> La théorie de l'esprit, la comparaison sociale et la perception d'autrui
+
+        ---
+
+        Santé Mentale >> Psychologie Sociale >> Science de l'influence >> L'influence sociale et le conformisme (expériences d'Asch et de Milgram)
+
+        Santé Mentale >> Psychologie Sociale >> Science de l'influence >> Les techniques de persuasion, l'engagement (pied-dans-la-porte) et la réactance
+
+        Santé Mentale >> Psychologie Sociale >> Science de l'influence >> Le leadership, le charisme et la psychologie des foules
+
+        ---
+
+        Santé Mentale >> Psychologie Sociale >> Langage corporel >> Les micro-expressions et la proxémie
+
+        Santé Mentale >> Psychologie Sociale >> Langage corporel >> La posture, la gestuelle, le contact visuel et la synchronisation non verbale
+
+        ---
+
+        Santé Mentale >> Psychologie Sociale >> Codes Sociaux >> L'étiquette, la politesse et les règles implicites
+
+        Santé Mentale >> Psychologie Sociale >> Codes Sociaux >> Les normes sociales, la conformité culturelle et les rites d'interaction
+
+        ---
+
+        Santé Mentale >> Psychologie Sociale >> Identité et appartenance >> L'identité sociale (Tajfel), le favoritisme endogroupe et la stigmatisation
+
+        Santé Mentale >> Psychologie Sociale >> Identité et appartenance >> Le sentiment d'appartenance, le rejet social et l'ostracisme
+
+        ---
+
+        Santé Mentale >> Psychologie Sociale >> Psychologie des groupes >> La cohésion de groupe, la pensée de groupe (groupthink) et la polarisation
+
+        Santé Mentale >> Psychologie Sociale >> Psychologie des groupes >> La facilitation sociale, la paresse sociale et l'effet du témoin (bystander effect)
+
+        ---
+
+        Santé Mentale >> Psychologie Sociale >> Psychologie sociale appliquée >> Les comportements prosociaux, la coopération et la négociation
+
+        Santé Mentale >> Psychologie Sociale >> Psychologie sociale appliquée >> Les interactions numériques, les réseaux sociaux et la contagion émotionnelle en ligne
+
+    PSYCHOLOGIE INFANTILE
+        Santé Mentale >> Psychologie Infantile >> Développement cognitif >> Les stades du développement intellectuel (Piaget) et la permanence de l'objet
+
+        Santé Mentale >> Psychologie Infantile >> Développement cognitif >> La zone proximale de développement (Vygotski), l'étayage et le rôle du jeu
+
+        Santé Mentale >> Psychologie Infantile >> Développement cognitif >> L'acquisition du langage, la théorie de l'esprit et le développement de l'attention
+
+        ---
+
+        Santé Mentale >> Psychologie Infantile >> Développement affectif et attachement >> La théorie de l'attachement (Bowlby, Ainsworth) et les figures de sécurité
+
+        Santé Mentale >> Psychologie Infantile >> Développement affectif et attachement >> L'angoisse de séparation, l'objet transitionnel (Winnicott) et l'autonomie affective
+
+        ---
+
+        Santé Mentale >> Psychologie Infantile >> Régulation émotionelle >> L'immaturité cérébrale, les tempêtes émotionelles et la co-régulation parentale
+
+        Santé Mentale >> Psychologie Infantile >> Régulation émotionelle >> L'identification des émotions, l'acquisition de l'empathie et la gestion de la frustration
+
+        ---
+
+        Santé Mentale >> Psychologie Infantile >> Socialisation et relations >> La construction de l'identité, l'estime de soi et le développement moral (Kohlberg)
+
+        Santé Mentale >> Psychologie Infantile >> Socialisation et relations >> Les relations entre pairs, la coopération, le partage et le harcèlement scolaire
+
+        Santé Mentale >> Psychologie Infantile >> Socialisation et relations >> La dynamique familiale, la fraterie et l'impact des styles éducatifs (Baumrind)
+
+        ---
+
+        Santé Mentale >> Psychologie Infantile >> Troubles du neurodéveloppement (TND) >> Les troubles du spectre de l'autisme (TSA) et les particularités sensorielles
+
+        Santé Mentale >> Psychologie Infantile >> Troubles du neurodéveloppement (TND) >> Le trouble du déficit de l'attention avec ou sans hyperactivité (TDAH)
+
+        Santé Mentale >> Psychologie Infantile >> Troubles du neurodéveloppement (TND) >> Les troubles spécifiques des apprentissages (troubles DYS : dyslexie, dyspraxie, dyscalculie)
+
+        ---
+
+        Santé Mentale >> Psychologie Infantile >> Psychopathologie de l'enfant >> Les peurs développementales, l'anxiété de séparation et le refus scolaire anxieux
+
+        Santé Mentale >> Psychologie Infantile >> Psychopathologie de l'enfant >> Les troubles du sommeil, de l'alimentation et les manifestations psychosomatiques
+
+        Santé Mentale >> Psychologie Infantile >> Psychopathologie de l'enfant >> L'impact des traumatismes précoces, la maltraitance et la résilience infantile
+
+        ---
+
+        Santé Mentale >> Psychologie Infantile >> Approches éducatives et cliniques >> L'éducation bienveillante, le cadre sécurisant et les neurosciences affectives
+
+        Santé Mentale >> Psychologie Infantile >> Approches éducatives et cliniques >> La thérapie par le jeu, la guidance parentale et l'accompagnement psychopédagogique
+
+    PARENTALITE ET EDUCATION
+        Santé Mentale >> Parentalité et Éducation >> Fondements de l'éducation >> Les styles éducatifs (autoritaires, permissifs, démocratiques) et la pose de limites saines
+
+        Santé Mentale >> Parentalité et Éducation >> Fondements de l'éducation >> Le cadre sécurisant, la discipline positive et les alternatives aux punitions
+
+        Santé Mentale >> Parentalité et Éducation >> Fondements de l'éducation >> L'encouragement à l'autonomie, la responsabilité et le droit à l'erreur
+
+        ---
+
+        Santé Mentale >> Parentalité et Éducation >> Communication et lien parent-enfant >> L'écoute empathique, la validation émotionelle et l'accueil des crises
+
+        Santé Mentale >> Parentalité et Éducation >> Communication et lien parent-enfant >> La communication bienveillante (Faber et Mazlish) et la gestion des conflits familiaux
+
+        ---
+
+        Santé Mentale >> Parentalité et Éducation >> Accompagnement du développement >> L'éveil, la stimulation cognifive et la préventio de la surexposition aux écrans
+
+        Santé Mentale >> Parentalité et Éducation >> Accompagnement du développement >> L'éducation sexuelle et affective adaptée à l'âge et le consentement
+
+        ---
+
+        Santé Mentale >> Parentalité et Éducation >> Santé mentale des parents >> L'épuisement parental (burn-out parental), la culpabilité et la charge mentale
+
+        Santé Mentale >> Parentalité et Éducation >> Santé mentale des parents >> La co-parentalité, la transmission transgénérationnelle et la place des grands-parents
+
+    PSYCHOLOGIE ADOLESCENTE
+        Santé Mentale >> Psychologie Adolescente >> Transformations neurobiologiques >> L'élagage synaptique, l'immaturité du cortex préfontal et l'hypersensibilité émotionelle
+
+        Santé Mentale >> Psychologie Adolescente >> Transformations neurobiologiques >> Le circuit de la récompense, la recherche de sensations et les conduites à risques
+
+        ---
+
+        Santé Mentale >> Psychologie Adolescente >> Construction identitaire >> La crise d'identité (Erikson), le processus d'indiividuation et l'opposition aux parents
+
+        Santé Mentale >> Psychologie Adolescente >> Construction identitaire >> L'image corporelle, le rapport à la puberté et l'estime de soi
+
+        Santé Mentale >> Psychologie Adolescente >> Construction identitaire >> L'orientation sexuelle, l'identité de genre et les premières relations amoureuses
+
+        ---
+
+        Santé Mentale >> Psychologie Adolescente >> Socialisation et monde numérique >> L'influence des pairs, le besoin d'appartenance et la conformité au groupe
+
+        Santé Mentale >> Psychologie Adolescente >> Socialisation et monde numérique >> Les réseaux sociaux, la validation numérique, le FOMO et le cyberharcèlement
+
+        ---
+
+        Santé Mentale >> Psychologie Adolescente >> Vulnérabilités et psychopathologie >> Les troubles des conduites alimentaires (anorexie, boulimie) et la dysmorphophobie
+
+        Santé Mentale >> Psychologie Adolescente >> Vulnérabilités et psychopathologie >> Les addictions (substances, jeux vidéo), l'automutilation et la prévention du suicide
+
+        Santé Mentale >> Psychologie Adolescente >> Vulnérabilités et psychopathologie >> Le décrochage scolaire, l'orientation et l'éco-anxiété
+
+    PSYCHOLOGIE DU 3E AGE
+        Santé Mentale >> Psychologie du 3e Âge >> Le vieillissement normal VS pathologique, la réserve cognitive et la mémoire
+
+        Santé Mentale >> Psychologie du 3e Âge >> Les maladies neurodégénératives (Alzheimer, Parkinson, démences) et le soutien aux aidants
+
+        ---
+
+        Santé Mentale >> Psychologie du 3e Âge >> Transitions de vie et identité >> Le passage à la retraite, la redéfinition du rôle social et le sentiment d'utilité
+
+        Santé Mentale >> Psychologie du 3e Âge >> Transitions de vie et identité >> Le bilan de vie (intégrité vs désespoir d'Erikson) et la transmission intergénérationnelle
+
+        ---
+
+        Santé Mentale >> Psychologie du 3e Âge >> Pertes, deuil et santé mentale >> L'isolement social, la solitude et la prévention de la dépression chez la personne âgée
+
+        Santé Mentale >> Psychologie du 3e Âge >> Pertes, deuil et santé mentale >> L'accompagnement des deuils multiples, la perte d'autonomie et le rapport à la fin de vie
+
+        ---
+
+        Santé Mentale >> Psychologie du 3e Âge >> Bien-être et vieillissement réussi >> L'adaptation aux changements physiques, le maintien de l'estime de soi et la résilience
+
+        Santé Mentale >> Psychologie du 3e Âge >> Bien-être et vieillissement réussi >> Les thérapies par la réminiscence, la stimulation cognitive et la vie affective tardive
+
+    SCIENCES COGNITIVES
+        Santé Mentale >> Sciences Cognitives >> Ergonomie >> Les interfaces homme-machine et la charge mentale
+
+        Santé Mentale >> Sciences Cognitives >> Ergonomie >> L'utilisabilité, la conception centrée utilisateur (UX) et la prévention de l'erreur humaine
+
+        ---
+
+        Santé Mentale >> Sciences Cognitives >> Perception et traitement de l'information >> Les systèmes sensoriels, l'attention sélective et les illusions perceptives
+
+        Santé Mentale >> Sciences Cognitives >> Perception et traitement de l'information >> La reconnaissance des formes, la représentation mentale et le traitement prédictif
+
+        ---
+
+        Santé Mentale >> Sciences Cognitives >> Intelligence artificielle et modélisation >> Les réseaux de neurones artificiels, l'apprentissage automatique et la cognition humaine
+
+        Santé Mentale >> Sciences Cognitives >> Intelligence artificielle et modélisation >> Le traitement automatique du langage natural (TALN) et la psycholinguistique
+
+        ---
+
+        Santé Mentale >> Sciences Cognitives >> Conscience et philosophie de l'esprit >> Les états modifiés de conscience (sommeil, rêve, hypnose, méditation)
+
+        Santé Mentale >> Sciences Cognitives >> Conscience et philosophie de l'esprit >> Le problème corps-esprit, les qualia et la cognition incarnée
+
+    PSYCHATRIE
+        Santé Mentale >> Psychiatrie >> Science des addictions >> Le circuit de la récompense et la dopamine
+
+        Santé Mentale >> Psychiatrie >> Science des addictions >> Les addictions comportementales (écrans, jeux, sucre)
+
+        Santé Mentale >> Psychiatrie >> Science des addictions >> Les addictions aux substances (alcool, tabac, stupéfiants, médicaments) et la polyaddiction
+
+        ---
+
+        Santé Mentale >> Psychiatrie >> Sémiologie et nosographie >> Les classifications diagnostiques (DSM-5, CIM-11) et l'entretien psychatrique
+
+        Santé Mentale >> Psychiatrie >> Sémiologie et nosographie >> Les troubles psychotiques, la schizophrénie et les troubles bipolaires
+
+        Santé Mentale >> Psychiatrie >> Sémiologie et nosographie >> Les troubles de la personnalité (borderline, narcissique, évitante, obsessionnelle)
+
+        ---
+
+        Santé Mentale >> Psychiatrie >> Psychopharmacologie >> Les antidépresseurs, les anxiolytiques et leur mécanismes d'action
+
+        Santé Mentale >> Psychiatrie >> Psychopharmacologie >> Les antipsychotiques, les thymorégulateurs et la gestion des effets secondaires
+
+        ---
+
+        Santé Mentale >> Psychiatrie >> Prise en charge et psychiatrie communautaire >> L'hospitalisation, l'urgence psychiatrique et la prévention du risque suicidaire
+
+        Santé Mentale >> Psychiatrie >> Prise en charge et psychiatrie communautaire >> Le rétablissement (recovery), la réhabilitation psychosociale et la déstigmatisation
+
+    NEUROBIOLOGIE
+        Santé Mentale >> Neurobiologie >> Sevrage >> Les mécanismes de tolérance, de manque et de rechute
+
+        Santé Mentale >> Neurobiologie >> Sevrage >> La désensibilisation des récepteurs, l'homéostasie cérébrale et le syndrome de sevrage aigu
+
+        ---
+
+        Santé Mentale >> Neurobiologie >> Neuroanatomie fonctionnelle >> Le système limbique, l'amygdale et la gestion de la peur
+
+        Santé Mentale >> Neurobiologie >> Neuroanatomie fonctionnelle >> Le cortex préfrontal, l'hippocampe et la consolidation de la mémoire
+
+        ---
+
+        Santé Mentale >> Neurobiologie >> Neurochimie et endocrinologie >> Les principaux neurotransmetteurs (sérotonine, GABA, glutamate, noradrénaline)
+
+        Santé Mentale >> Neurobiologie >> Neurochimie et endocrinologie >> L'axe hypothalamo-hypophyso-surrénalien (HHS), le cortisol et la biologie du stress
+
+        ---
+
+        Santé Mentale >> Neurobiologie >> Rythmes biologiques et neuro-immunologie >> Les rythmes circadiens, la mélatonine et l'architecture du sommeil
+
+        Santé Mentale >> Neurobiologie >> Rythmes biologiques et neuro-immunologie >> L'axe intestin-cerveau, le microbiote et la neuro-inflammation
+
+    
+
+____________________________________________
+
+    BIOLOGIE
+        Nature >> Biologie >> Neurosciences >> Le connectome et la plasticité synaptique
+
+        Nature >> Biologie >> Écologie >> Les réseaux mycorhiziens (communication des arbres)
+
+    ANTRHOPOLOGIE
+        Nature >> Anthropologie >> Ethnologie >> Les rituels, les mythes et les structures de parenté
+
+____________________________________________
+
+    MEDECINE CLASSIQUE
+        Santé Physique >> Médecine Classique >> Épidemiologie >> Modélisation de la propagation des épidémies
+
+        Santé Physique >> Médecine Classique >> Épidemiologie >> Les études observationnelles, les essais cliniques randomisés et l'incidence/prévalence
+
+        ---
+
+        Santé Physique >> Médecine Classique >> Immunologie >> Les anticorps monoclonaux et la mémoire immunitaire
+
+        Santé Physique >> Médecine Classique >> Immunologie >> L'immunité innée vs adaptative, l'inflammation aiguë vs chronique et les maladies auto-immunes
+
+        ---
+
+        Santé Physique >> Médecine Classique >> Génétique médicale >> L'édition génomique (CRISPR-Cas9) et les thérapies géniques
+
+        Santé Physique >> Médecine Classique >> Génétique médicale >> L'épigénétique, les maladies héréditaires et le conseil génétique
+
+        ---
+
+        Santé Physique >> Médecine Classique >> Physiopathologie des grands systèmes >> Les pathologies cardiovasculaires, respiratoires, endocriniennes et rénales
+
+        Santé Physique >> Médecine Classique >> Physiopathologie des grands systèmes >> Les phases ADME (Absorption, Distribution, Métabolisme, Élimination) et la demi-vie plasmatique
+
+    MEDECINE PREVENTIVE
+        Santé Physique >> Médecine Préventive >> Dépistage et bilans de santé >> Les bilans biologiques de routine, les biomarqueurs sanguins et le dépistage précoce des cancers
+
+        Santé Physique >> Médecine Préventive >> Dépistage et bilans de santé >> L'évaluation des facteurs de risque cardiovasculaire et métabolique
+
+        ---
+
+        Santé Physique >> Médecine Préventive >> Prophylaxie et vaccination >> Les mécanismes de l'immunisation active et passive, et les calendriers vaccinaux
+
+        Santé Physique >> Médecine Préventive >> Prophylaxie et vaccination >> La prévention primaire, secondaire et tertiaire des maladies chroniques
+
+        ---
+
+        Santé Physique >> Médecine Préventive >> Longévité et médecine anti-âge >> Les mécanismes biologiques du vieillissement cellulaire (télomères, sénescence, stress oxydatif)
+
+        Santé Physique >> Médecine Préventive >> Longévité et médecine anti-âge >> La préservation de la densité osseuse, de la masse musculaire (sarcopénie) et de la santé vasculaire
+
+    PHARMACOLOGIE
+        Santé Physique >> Pharmacologie >> Pharmacocinétique >> Le métabolisme et la biodisponibilité des médicaments
+
+        Santé Physique >> Pharmacologie >> Pharmacocinétique >> La fenêtre thérapeutique, la résistance aux traitements (antibiorésistance) et le phénomène placebo/nocebo
+
+        ---
+
+        Santé Physique >> Pharmacologie >> Pharmacodynamie >> Les mécanismes d'action sur les récepteurs (agonistes, antagonistes) et la relation dose-effet
+
+        Santé Physique >> Pharmacologie >> Pharmacodynamie >> 
+
+        ---
+
+        Santé Physique >> Pharmacologie >> Pharmacovigilance et iatrogénie >> Les interactions médicamenteuses, les contre-indications et la gestion des effets indésirables
+
+        Santé Physique >> Pharmacologie >> Pharmacovigilance et iatrogénie >> Les essais cliniques (phases I à IV), les autorisations de mise sur le marché (AMM) et les génériques
+
+    SANTE PUBLIQUE
+        Santé Physique >> Santé Publique >> Toxicologie >> Les perturbateurs endocriniens et l'évaluation des risques
+
+        Santé Physique >> Santé Publique >> Toxicologie >> Les métaux lourds, les pesticides, les polluants atmosphériques et la dose journalière admissible (DJA)
+
+        ---
+
+        Santé Physique >> Santé Publique >> Politiques et économie de la santé >> L'organisation des systèmes de soins, l'accès aux soins et les inégalités sociales de santé
+
+        Santé Physique >> Santé Publique >> Politiques et économie de la santé >> La promotion de la santé, l'éducation thérapeutique du patient (ETP) et la littératie en santé
+
+        ---
+
+        Santé Physique >> Santé Publique >> Santé environnementale et mondiale >> L'approche « Une seule santé » (One Health), les zoonoses et l'impact du changement climatique sur la santé
+
+        Santé Physique >> Santé Publique >> Santé environnementale et mondiale >> La sécurité sanitaire des aliments, l'accès à l'eau potable et la gestion des crises sanitaires
+
+    SCIENCES DU SPORT
+        Santé Physique >> Sciences du Sport >> Biomécanique >> L'analyse du mouvement et la prévention des blessures
+
+        Santé Physique >> Sciences du Sport >> Biomécanique >> La cinématique, la cinétique, les leviers articulaires et l'optimisation de la foulée
+
+        ---
+
+        Santé Physique >> Sciences du Sport >> Physiologie de l'effort >> La VO2 max et la récupération musculaire
+
+        Santé Physique >> Sciences du Sport >> Physiologie de l'effort >> Les filières énérgétiques (anaérobie alactique, lactique et aérobie) et les seuils ventilatoires
+
+        Santé Physique >> Sciences du Sport >> Physiologie de l'effort >> L'hypertrophie musculaire, les types de fibres (lentes vs rapides) et la surcompensation
+
+        ---
+
+        Santé Physique >> Sciences du Sport >> Logique du sprint >> L'explosivité, le temps de contact au sol et la raideur musculo-tendineuse
+
+        Santé Physique >> Sciences du Sport >> Logique du sprint >> Les phases du sprint (départ en start, accélération, vitesse maximale et maintien)
+
+        Santé Physique >> Sciences du Sport >> Logique du sprint >> La pliométrie, le cycle étirement-détente la coordination neuromusculaire
+
+        ---
+
+        Santé Physique >> Sciences du Sport >> Méthodologie de l'entraînement >> La périodisation, la planification et la gestion de la charge d'entraînement
+
+        Santé Physique >> Sciences du Sport >> Méthodologie de l'entraînement >> Le développement des qualités physiques (force, endurance, vitesse, souplesse, mobilité)
+
+        Santé Physique >> Sciences du Sport >> Méthodologie de l'entraînement >> Le surentraînement, la fatigue centrale vs périphérique et l'affûtage (tapering)
+
+        ---
+
+        Santé Physique >> Sciences du Sport >> Nutrition et hydratation du sportif >> Les macronutriments, la fenêtre métabolique et la recharge glycogénique
+
+        Santé Physique >> Sciences du Sport >> Nutrition et hydratation du sportif >> L'hydratation, l'équilibre électrolytique et les compléments ergogénique validés
+
+        ---
+
+        Santé Physique >> Sciences du Sport >> Traumatologie et réathlétisation >> Les pathologies courantes (tendinopathies, lésions musculaires, entorses) et les premiers soins
+
+        Santé Physique >> Sciences du Sport >> Traumatologie et réathlétisation >> La proprioception, le renforcement excentrique et le protocole de retour au sport
+
+    NUTRITION ET METABOLISME
+        Santé Physique >> Nutrition et Métabolisme >> Bioénergétique et métabolisme >> Le métabolisme basal, la balance énergétique et la thermogénèse
+
+        Santé Physique >> Nutrition et Métabolisme >> Bioénergétique et métabolisme >> La régulation glycémique, l'insuline, la sensibilité à l'insuline et la flexibilité métabolique
+
+        ---
+
+        Santé Physique >> Nutrition et Métabolisme >> Micronutriments et Macronutriments >> Le rôle des protéines, lipides et glucides et l'index glycémique
+
+        Santé Physique >> Nutrition et Métabolisme >> Micronutriments et Macronutriments >> Les vitamines, minéraux, oligo-éléments, antioxydants et carences courantes
+
+        ---
+
+        Santé Physique >> Nutrition et Métabolisme >> Système digestif et microbiote >> La physiologie de la digestion, la perméabilité intestinale et l'absorption des nutriments
+
+        Santé Physique >> Nutrition et Métabolisme >> Système digestif et microbiote >> Le microbiote intestinal, les prébiotiques, les probiotiques et les acides gras à chaîne courte
+
+        ---
+
+        Santé Physique >> Nutrition et Métabolisme >> Comportement alimentaire et chrononutrition >> Les hormones de la faim et de la satiété (ghréline, leptine) et le jeûne intermittent
+
+        Santé Physique >> Nutrition et Métabolisme >> Comportement alimentaire et chrononutrition >> L'alimentation intuitive, l'impact de l'ultra-transformation et les allergies/intolérances alimentaires
+
+    HYGIENE DE VIE
+        Santé Physique >> Hygiène de Vie >> Sommeil et récupération >> L'architecture du sommeil (sommeil lent profond, paradoxal) et la régulation circadienne
+
+        Santé Physique >> Hygiène de Vie >> Sommeil et récupération >> L'hygiène du sommeil, l'impact de la lumière bleue, de la caféine et les troubles du sommeil
+
+        ---
+
+        Santé Physique >> Hygiène de Vie >> Ergonomie et posture au quotiden >> La lutte contre la sédentarité, la posture assise et la prévention des troubles musculo-squelettiques (TMS)
+
+        Santé Physique >> Hygiène de Vie >> Ergonomie et posture au quotiden >> La santé oculaire, auditive et bucco-dentaire
+
+        ---
+
+        Santé Physique >> Hygiène de Vie >> Régulation physiologique et environnement >> L'exposition à la lumière naturelle, la thermorégulation (froid, chaleur/sauna) et la respiration fonctionelle
+
+        Santé Physique >> Hygiène de Vie >> Régulation physiologique et environnement >> La qualité de l'air intérieur, l'hydratation quotidienne et l'hygiène corporelle
+
+____________________________________________
+
+    GEOLOGIE
+        Environnement >> Géologie >> Tectonique >> La dérive des continents et les zones de subduction
+
+        Environnement >> Géologie >> Volcanologie >> Les chambres magmatiques et les éruptions pyroclastiques
+
+    OCEANOLOGIE
+        Environnement >> Océanologie >> Biologie marine >> Les écosystèmes des abysses et les sources hydrothermales
+
+    PALEONTOLOGIE
+        Environnement >> Paléontologie >> Évolution >> Les extinctions de masse et la fossilisation
+    
+    METEOROLOGIE
+        Environnement >> Météorologie >> Physique de l'atmosphère >> La formation des cycles et l'effet Coriolis
+
+    ASTRONOMIE
+        Environnement >> Astronomie >> Astrophysique >> La toile cosmique et la matière noire
+
+    ARCHEOLOGIE
+        Environnement >> Archéologie >> Archéométrie >> La datation au carbone 14 et la stratigraphie
+
+    CLIMATOLOGIE
+        Environnement >> Climatologie >> Météorologie >> Les courants marins et la circulation atmosphérique
+
+____________________________________________
+
+    PHILOSOPHIE
+        Arts et Culture >> Philosophie >> Épistémologie >> La théorie de la connaissance
+
+        Arts et Culture >> Philosophie >> Éthique >> Les dillemmes moraux et l'utilitarisme
+
+    LITTERATURE
+        Arts et Culture >> Littérature >> Narratologie >> Les récits polyphoniques et structures non linéaires
+
+    ARCHITECTURE
+        Arts et Culture >> Architecture >> Urbanisme >> Les villes intelligentes (Smart Cities) et mobilités douces
+
+    LINGUISTIQUE
+        Arts et Culture >> Linguistique >> Sémantique >> Les réseaux sémantiques et l'évolution des langues
+
+    MUSIQUE
+        Arts et Culture >> Musique >> Musicologie >> L'harmonie tonale et le contrepoint
+        
+        Arts et Culture >> Musique >> Acoustique >> La synthèse sonore et le traitement du signal audio
+
+    CINEMA
+        Arts et Culture >> Cinéma >> Réalisation >> Le montage parallèle et la narration visuelle
+
+    ARTS VISUELS
+        Arts et Culture >> Arts Visuels >> Design graphique >> La typographie et la théorie des couleurs
+
+    JEUX VIDEO
+        Arts et Culture >> Jeu Vidéo >> Game Design >> Le Level Design et l'équilibrage des mécaniques
+
+____________________________________________
+
+    GENIE ENERGETIQUE
+        Sciences de l'ingénieur >> Génie énergétique >> Réseaux électriques >> Les Smart Grids et le stockage d'énérgie
+    
+    GENIE CIVIL
+        Sciences de l'ingénieur >> Génie civil >> Infrastructures >> La résistance des matériaux et les ponts suspendus
+
+    AERONAUTIQUE
+        Sciences de l'ingénieur >> Aéronautique >> Propulstion >> Les moteurs cryogéniques et le vol orbital
+
+    ROBOTIQUE
+        Sciences de l'ingénieur >> Robotique >> Automatique >> Les systèmes asservis et la navigation autonomie
+
+    SCIENCE DES MATERIAUX
+        Sciences de l'ingénieur >> Science des matériaux >> Nanotechnologies >> Le graphène et les supraconducteurs
+
+    PHYSIQUE
+        Sciences de l'ingénieur >> Physique >> Thermodynamique >> Les transitions de phase et la percolation
+
+        Sciences de l'ingénieur >> Physique >> Physique Quantique >> L'intrication quantique et la téléportation d'état
+
+____________________________________________
+
+    AGRONOMIE
+        Vie au quotidien >> Agronomie >> Agroécologie >> La permaculture et rotation des cultures
+
+        Vie au quotidien >> Agronomie >> Agroécologie >> L'agroforesterie, les cultures associées (compagnonnage) et la lutte biologique
+
+        ---
+
+        Vie au quotidien >> Agronomie >> Pédologie et santé des sols >> La structure du sol, le compostage, l'humus et le rôle des micro-organismes
+
+        Vie au quotidien >> Agronomie >> Pédologie et santé des sols >> Les engrais verts, le paillage (mulching) et la gestion de la fertilité naturelle
+
+        ---
+
+        Vie au quotidien >> Agronomie >> Jardinage et potager domestique >> Le calendrier des semis, la gestion de l'eau et les techniques d'arrosage économe
+
+        Vie au quotidien >> Agronomie >> Jardinage et potager domestique >> La taille des arbres fruitiers, le bouturage et la conservation des semences paysanes
+
+    GASTRONOMIE
+        Vie au quotidien >> Gastronomie >> Œnologie >> Les cépages, les terroirs et la vinification
+
+        Vie au quotidien >> Gastronomie >> Œnologie >> La dégustation, les accords mets-vins et la conservation en cave
+
+        ---
+
+        Vie au quotidien >> Gastronomie >> Chimie Alimentaire >> La réaction de Maillard et la fermentation
+
+        Vie au quotidien >> Gastronomie >> Chimie Alimentaire >> Les émulsions, la gélification, les cuissons basse température et la conservation
+
+        ---
+
+        Vie au quotidien >> Gastronomie >> Gastronomie du monde >> Les spécialités culinaires de rue d'Asie du Sud-Est
+
+        Vie au quotidien >> Gastronomie >> Gastronomie du monde >> Les épices, les techniques de fumage et les patrimoines culinaires méditerranéens
+
+        ---
+
+        Vie au quotidien >> Gastronomie >> Techniques culinaires et boulangerie >> La maîtrise des découpes, les fonds de sauce et l'assaisonnement
+
+        Vie au quotidien >> Gastronomie >> Techniques culinaires et boulangerie >> La panification au levain naturel, la fermentation lente et la pâtisserie fondamentale
+
+    FINANCES PERSONNELLES
+        Vie au quotidien >> Finances Personnelles >> Dépenses au quotidien >> La méthode des enveloppes et la règle du 50/30/20
+
+        Vie au quotidien >> Finances Personnelles >> Dépenses au quotidien >> Le suivi des flux de trésorerie, la chasse aux frais cachés et l'achat réfléchi
+
+        ---
+
+        Vie au quotidien >> Finances Personnelles >> Epargne >> L'automatisation des virements et le fonds d'urgence
+
+        Vie au quotidien >> Finances Personnelles >> Epargne >> Les livrets réglementés, l'épargne de précaution et la définition d'objectifs financiers
+
+        ---
+
+        Vie au quotidien >> Finances Personnelles >> Investissement et patrimoine >> Les intérêts composés, la diversification et les ETF (gestion passive)
+
+        Vie au quotidien >> Finances Personnelles >> Investissement et patrimoine >> L'immobilier locatif, l'assurance-vie et la préparation de la retraite
+
+        ---
+
+        Vie au quotidien >> Finances Personnelles >> Fiscalité et gestion des dettes >> Le fonctionnement de l'impôt sur le revenu, la défiscalisation et les niches fiscales
+
+        Vie au quotidien >> Finances Personnelles >> Fiscalité et gestion des dettes >> Le désendettement (méthodes boule de neige et avalanche) et le taux d'endettement
+
+    MOBILITE & TRANSPORT
+        Vie au quotidien >> Mobilité et Transport >> Code de la Route >> Les règles de priorité et les ronds-points
+
+        Vie au quotidien >> Mobilité et Transport >> Code de la Route >> La signalisation, les distances de sécurité et la conduite préventive
+
+        ---
+
+        Vie au quotidien >> Mobilité et Transport >> Entretien et mécanique de base >> Les contrôles périodiques (pression des pneus, niveaux, freins) et le contrôle technique
+
+        Vie au quotidien >> Mobilité et Transport >> Entretien et mécanique de base >> L'éco-conduite, la gestion de la consommation et le diagnostic des pannes courantes
+
+        ---
+
+        Vie au quotidien >> Mobilité et Transport >> Mobilité douce et urbaine >> L'entretien du vélo, la sécurité cycliste et l'intermodalité
+
+        Vie au quotidien >> Mobilité et Transport >> Mobilité douce et urbaine >> Les véhicules éléctriques/hybrides, l'autopartage et l'optimisation des trajets
+
+    ORGANISATION
+        Vie au quotidien >> Organisation >> Gestion du temps >> La matrice d'Eisenhower et le Deep Work
+
+        Vie au quotidien >> Organisation >> Gestion du temps >> La technique Pomodoro, le time-blocking et la loi de Pareto (80/20)
+
+        ---
+
+        Vie au quotidien >> Organisation >> Productivité et gestion des tâches >> La méthode GTD (Getting Things Done), la capture d'idées et la revue hebdomadaire
+
+        Vie au quotidien >> Organisation >> Productivité et gestion des tâches >> La création d'habitudes (habitudes atomiques) et la lutte contre la procrastination
+
+        ---
+
+        Vie au quotidien >> Organisation >> Gestion de l'espace et du numérique >> Le désencombrement minimaliste, le rangement fonctionel et la gestion domestique
+
+        Vie au quotidien >> Organisation >> Gestion de l'espace et du numérique >> Le "Second Cerveau" (PKM), l'archivage numérique et la sécurité des mots de passe
+
+    BIEN-ÊTRE
+        Vie au quotidien >> Bien-être >> Hygiène du sommeil >> Les cycles circadiens et l'impact de la lumière bleue
+
+        Vie au quotidien >> Bien-être >> Hygiène du sommeil >> Les rituels du coucher, l'optimisation de la chambre et la gestion de la dette de sommeil
+
+        ---
+
+        Vie au quotidien >> Bien-être >> Gestion du stress et relaxation >> La cohérence cardiage, la respiration diaphragmatique et la méditation de pleine conscience
+
+        Vie au quotidien >> Bien-être >> Gestion du stress et relaxation >> La déconnexion numérique, les bains de forêt (shinrin-yoku) et la récupération mentale
+
+        ---
+
+        Vie au quotidien >> Bien-être >> Équilibre de vie et environnement >> La routine matinale, la gestion de l'énergie quotidienne et le rythme ultradien
+
+        Vie au quotidien >> Bien-être >> Équilibre de vie et environnement >> L'aménagement biophilique, la qualité de l'air intérieur et l'éclairage naturel
+
+    BRICOLAGE ET LIEU DE VIE
+        Vie au quotidien >> Bricolage et Lieu de Vie >> Plomberie et électricité de base >> La coupure d'urgence (eau/électricité), le tableau électrique, les fusibles et disjoncteurs
+
+        Vie au quotidien >> Bricolage et Lieu de Vie >> Plomberie et électricité de base >> Le débouchage de canalisation, le changement de joint et la purge des radiateurs
+
+        ---
+
+        Vie au quotidien >> Bricolage et Lieu de Vie >> Entretien et rénovation légère >> Le choix des chevilles selon le support, le perçage et la fixation murale
+
+        Vie au quotidien >> Bricolage et Lieu de Vie >> Entretien et rénovation légère >> La préparation des surfaces, l'enduit, la peinture et la pose de joints silicone
+
+        ---
+
+        Vie au quotidien >> Bricolage et Lieu de Vie >> Énergie et confort thermique >> L'isolation thermique, la gestion du chauffage et la lutte contre l'humidité (VMC)
+
+        Vie au quotidien >> Bricolage et Lieu de Vie >> Énergie et confort thermique >> Les gestes de sobriété énergétique, le suivi de consommation et le diagnostic de performance énergétique (DPE)
+
+    CONSOMMATION
+        Vie au quotidien >> Consommation >> Décryptage et choix éclairé >> La lecture des étiquettes alimentaires (Nutri-Score, liste d'ingrédients, additifs)
+
+        Vie au quotidien >> Consommation >> Décryptage et choix éclairé >> Le repérage du greenwashing, des biais marketing et des faux rabais
+
+        ---
+
+        Vie au quotidien >> Consommation >> Consommation durable et circulaire >> L'indice de réparabilité, l'obsolescence programmée et la garantie légale de conformité
+
+        Vie au quotidien >> Consommation >> Consommation durable et circulaire >> L'achat de seconde main, le reconditionné, le vrac et la réduction des déchats (règle des 5R)
+
+        ---
+
+        Vie au quotidien >> Consommation >> Gestion des achats et contrats >> La comparaison des contrats (énergie, télécoms, assurances) et la résiliation infra-annuelle
+
+        Vie au quotidien >> Consommation >> Gestion des achats et contrats >> La planification des course (batch cooking, listes) et la lutte contre le gaspillage alimentaire
+    
+    ADMINISTRATION DE VIE
+        Vie au quotidien >> Administration de Vie >> Démarches et documents essentiels >> L'archivage des documents vitaux (identité, diplômes, fiches de paie, contrats) et les délais de conservation
+
+        Vie au quotidien >> Administration de Vie >> Démarches et documents essentiels >> Les démarches en ligne (FranceConnect, état civil, changement d'adresse, procuration)
+
+        ---
+
+        Vie au quotidien >> Administration de Vie >> Logement et assurances >> Le bail de location, l'état des lieux, le dépôt de garantie et les droits du locataire/propriétaire
+
+        Vie au quotidien >> Administration de Vie >> Logement et assurances >> L'assurance habitation, l'assurance auto, la responsabilité civile et le constat amiable
+
+        ---
+
+        Vie au quotidien >> Administration de Vie >> Droit du quotidien et protection sociale >> Le système de santé (Sécurité sociale, mutuelle, carte vitale, dossier médical partagé)
+
+        Vie au quotidien >> Administration de Vie >> Droit du quotidien et protection sociale >> Les droits du consommateur, les litiges courants, la méditation et la protection juridique
+
+    COMPREHENSION DE SOCIETE
+        Vie au quotidien >> Compréhension de Société >> Institutions et vie citoyenne >> Le fonctionnement des institutions (commune, département, région, État, Union européenne)
+
+        Vie au quotidien >> Compréhension de Société >> Institutions et vie citoyenne >> Le processus législatif, le système électoral et le rôle des contre-pouvoirs
+
+        ---
+
+        Vie au quotidien >> Compréhension de Société >> Économie et enjeux contemporains >> Les mécanismes de base de l'économie (inflation, taux d'intérêt, PIB, offre et demande)
+
+        Vie au quotidien >> Compréhension de Société >> Économie et enjeux contemporains >> Le financement des services publics, les cotisations sociales et la transition écologique
+
+    SECURITE ET PREMIERS SECOURS
+        Vie au quotidien >> Sécurité et Premiers Secours >> Gestes qui sauvent >> La protection, l'alerte, la position latérale de sécurité (PLS) et le massage cardiaque (RCP / DAE)
+
+        Vie au quotidien >> Sécurité et Premiers Secours >> Gestes qui sauvent >> La conduite à tenir face aux étouffements, hémorragies, brûlures et malaises 
+
+        ---
+
+        Vie au quotidien >> Sécurité et Premiers Secours >> Prévention domestique et résilience >> La prévention des accidents domestiques (détecteur de fumée, monoxyde de carbone, produits ménagers)
+
+        Vie au quotidien >> Sécurité et Premiers Secours >> Prévention domestique et résilience >> La trousse de secours, le kit d'urgence (72h) et la réaction face aux risques majeurs
+
+        ---
+
+         Vie au quotidien >> Sécurité et Premiers Secours >> Autodéfense >> ...
+
+    CARRIERE
+        Vie au quotidien >> Carrière >>
+
+    NUMERIQUE AU QUOTIDIEN
+        Vie au quotidien >> Numérique au quotiden >> Protection des données >> Les gestionnaires de mots de passe, la double authentification (2FA) et la sauvegarde (règle 3-2-1)
+
+        Vie au quotidien >> Numérique au quotiden >> Protection des données >> La détection du phishing (hameçonnage), des arnaques en ligne et la gestion des cookies/RGPD
+
+        ---
+
+        Vie au quotidien >> Numérique au quotiden >> Hygiène numérique et IA >> Le paramétrage de la confidentialité sur les réseaux sociaux et la maîtrise de son identité numérique
+
+        Vie au quotidien >> Numérique au quotiden >> Hygiène numérique et IA >> L'utilisation critique et efficace de l'intelligence artificielle générative au quotiden
+
+____________________________________________
+
+    JEUX DE STRATEGIE
+        Loisirs >> Jeux de Stratégie >> Echecs >> La théorie des ouvertures et les finales de tours
+
+    VOYAGE
+        Loisir >> Voyage >> Préparation de voyage >> La gestion du budget, les visas et les assurances santé
+
+        Loisir >> Voyage >> Voyage dans d'autres pays >> Le choc culturel et l'adaptation aux coutumes locales
+
+        Loisir >> Voyage >> Tourisme durable >> L'écotourisme et le soutien à l'économie locale
+
+        Loisir >> Voyage >> Gastronomie du monde >> La gestion du budget, les visas et les assurances santé
+
+        Loisir >> Voyage >> Logistique de déplacement >> L'optimisation des vols, le décalage horaire et le voyage léger
+
+____________________________________________
+
+    LANGUES ROMANES
+        Langues >> Langues romanes >> Portugais >> Les différences entre le portugais européen et brésilien
+
+        Langues >> Langues romanes >> Portugais >> La conjugaison des verbes irréguliers et le subjonctif futur
+
+
+

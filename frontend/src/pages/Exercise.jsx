@@ -1,26 +1,28 @@
-import { findPath, hrefFor } from '../utils/catalog.js';
+import { walkPath, hrefFor, competenceHref } from '../utils/catalog.js';
 import Crumbs from '../components/Crumbs.jsx';
 import ExercisePlayer from '../components/ExercisePlayer.jsx';
 import PageHeader from '../components/PageHeader.jsx';
 import Placeholder from '../components/Placeholder.jsx';
 import { progressOf } from '../utils/progress.js';
 
-export default function Exercise({ competenceId, blockId }) {
-  const trail = findPath((n) => n.competence && n.id === competenceId);
-  if (!trail) {
+export default function Exercise({ segments }) {
+  // URL : #/apprendre/<chemin complet de la compétence>/<id du bloc>
+  const walk = walkPath(segments);
+  if (!walk || !walk.trail.at(-1)?.competence || walk.rest.length !== 1) {
     return (
-      <Placeholder title="Compétence introuvable" icon="lightbulb" color="rouge">
-        Ce bloc d’exercices n’existe pas.
+      <Placeholder title="Bloc introuvable" icon="lightbulb" color="rouge">
+        Retourne à la compétence pour choisir un bloc d’exercices.
       </Placeholder>
     );
   }
 
+  const trail = walk.trail;
   const c = trail.at(-1);
-  const block = c.exercises?.find((b) => b.id === blockId);
+  const block = c.exercises?.find((b) => b.id === walk.rest[0]);
   if (!block) {
     return (
       <Placeholder title="Bloc introuvable" icon="lightbulb" color="rouge">
-        Retourne à la compétence pour choisir un bloc d’exercices.
+        Ce bloc d’exercices n’existe pas pour cette compétence.
       </Placeholder>
     );
   }
@@ -29,8 +31,10 @@ export default function Exercise({ competenceId, blockId }) {
     <Crumbs
       items={[
         { label: 'Explorer', href: '#/explorer' },
-        ...trail.map((n, i) => ({ label: n.title, href: hrefFor(trail.slice(0, i + 1)) })),
-        { label: 'Exercices', href: `#/competence/${c.id}` },
+        ...trail.map((n, i) => ({
+          label: n.title,
+          href: i < trail.length - 1 ? hrefFor(trail.slice(0, i + 1)) : competenceHref(trail),
+        })),
         { label: block.title },
       ]}
     />
@@ -44,7 +48,7 @@ export default function Exercise({ competenceId, blockId }) {
         crumbs={crumbs}
         progress={progressOf(c)}
       />
-      <ExercisePlayer block={block} color={c.color ?? 'vert'} exitHref={`#/competence/${c.id}`} />
+      <ExercisePlayer block={block} color={c.color ?? 'vert'} exitHref={competenceHref(trail)} />
     </>
   );
 }

@@ -1,4 +1,4 @@
-import { findPath, hrefFor } from '../utils/catalog.js';
+import { walkPath, hrefFor, exerciseHref } from '../utils/catalog.js';
 import Button from '../components/Button.jsx';
 import ContentBlocks from '../components/ContentBlocks.jsx';
 import Crumbs from '../components/Crumbs.jsx';
@@ -8,7 +8,6 @@ import Placeholder from '../components/Placeholder.jsx';
 import ProgressBar from '../components/ProgressBar.jsx';
 import { gemStyle, paletteOf } from '../theme/palette.js';
 import { MASTERY_KEYS, progressOf } from '../utils/progress.js';
-import { KIND_LABEL } from '../utils/labels.js';
 
 const LEVEL_LABELS = {
   comprehension: 'Compréhension',
@@ -19,9 +18,9 @@ const LEVEL_LABELS = {
   expertise: 'Expertise',
 };
 
-export default function Competence({ id }) {
-  const trail = findPath((n) => n.competence && n.id === id);
-  if (!trail) {
+export default function Competence({ segments }) {
+  const walk = walkPath(segments);
+  if (!walk || walk.rest.length || !walk.trail.at(-1)?.competence) {
     return (
       <Placeholder title="Compétence introuvable" icon="lightbulb" color="rouge">
         Vérifie le lien ou retourne à l’exploration.
@@ -29,6 +28,7 @@ export default function Competence({ id }) {
     );
   }
 
+  const trail = walk.trail;
   const c = trail.at(-1);
   const color = c.color ?? 'vert';
   const crumbs = (
@@ -78,7 +78,7 @@ export default function Competence({ id }) {
                   </p>
                 </div>
               </div>
-              <Button as="a" href={`#/apprendre/${c.id}/${block.id}`} color={color}>
+              <Button as="a" href={exerciseHref(trail, block.id)} color={color}>
                 Commencer
               </Button>
             </li>

@@ -6,27 +6,17 @@ import Crumbs from '../components/Crumbs.jsx';
 import PageHeader from '../components/PageHeader.jsx';
 import Placeholder from '../components/Placeholder.jsx';
 import ProgressBar from '../components/ProgressBar.jsx';
+import Competence from './Competence.jsx';
 import { gemStyle, paletteOf } from '../theme/palette.js';
 import { progressOf, formatPct } from '../utils/progress.js';
 import { KIND_LABEL, NEXT_KIND, EXPLORE_HEADING } from '../utils/labels.js';
-import { hrefFor } from '../utils/catalog.js';
+import { walkPath, hrefFor, competenceHref } from '../utils/catalog.js';
 
-// Renvoie la liste des nœuds traversés pour un chemin d'URL, ou null si le chemin est invalide.
-function walk(segments) {
-  const trail = [];
-  let list = domains;
-  for (const id of segments) {
-    const node = list.find((n) => n.id === id);
-    if (!node) return null;
-    trail.push(node);
-    list = node.children ?? [];
-  }
-  return trail;
-}
+const DEV = import.meta.env.DEV;
 
 export default function Explorer({ segments }) {
-  const trail = walk(segments);
-  if (!trail) {
+  const walk = walkPath(segments);
+  if (!walk) {
     return (
       <Placeholder title="Élément introuvable" icon="lightbulb" color="rouge">
         Ce chemin ne correspond à aucun élément du catalogue.
@@ -34,7 +24,10 @@ export default function Explorer({ segments }) {
     );
   }
 
+  const trail = walk.trail;
   const current = trail.at(-1);
+  if (current?.competence) return <Competence segments={segments} />;
+
   const nextKind = NEXT_KIND[current?.kind ?? 'root'];
   const children = current ? current.children ?? [] : domains;
   const node = current ?? {
@@ -43,6 +36,7 @@ export default function Explorer({ segments }) {
     icon: 'compass',
     color: 'vert',
   };
+  const kindLabel = current ? KIND_LABEL[current.kind] : 'Exploration';
 
   const crumbs = (
     <Crumbs
@@ -60,7 +54,7 @@ export default function Explorer({ segments }) {
     <>
       <PageHeader
         node={node}
-        kind={current ? KIND_LABEL[current.kind] : 'Exploration'}
+        kind={kindLabel + (DEV && current?.planned ? ' · prévu' : '')}
         crumbs={crumbs}
         progress={progressOf(current ?? { children: domains })}
       />
@@ -71,30 +65,34 @@ export default function Explorer({ segments }) {
 
       {children.length > 0 ? (
         <ul className="stack list-reset">
-          {children.map((child, i) => (
-            <li
-              key={child.id}
-              className="node-card enter"
-              style={{ '--d': `${Math.min(i, 8) * 70}ms`, ...gemStyle(paletteOf(child.color)) }}
-            >
-              <Collapsible
-                title={child.title}
-                icon={child.icon}
-                aside={<span className="pct-chip">{formatPct(progressOf(child))}</span>}
+          {children.map((child, i) => {
+            const childTrail = [...trail, child];
+            return (
+              <li
+                key={child.id}
+                className="node-card enter"
+                style={{ '--d': `${Math.min(i, 8) * 70}ms`, ...gemStyle(paletteOf(child.color)) }}
               >
-                <span className="pill">{KIND_LABEL[child.kind]}</span>
-                <p>{child.desc}</p>
-                <ProgressBar label="Progression" value={progressOf(child)} color={child.color} />
-                <Button
-                  as="a"
-                  href={child.competence ? `#/competence/${child.id}` : hrefFor([...trail, child])}
-                  color={child.color}
+                <Collapsible
+                  title={child.title}
+                  icon={child.icon}
+                  aside={<span className="pct-chip">{formatPct(progressOf(child))}</span>}
                 >
-                  {child.competence ? 'Voir la compétence' : 'Explorer'}
-                </Button>
-              </Collapsible>
-            </li>
-          ))}
+                  <span className="pill">{KIND_LABEL[child.kind]}</span>
+                  {DEV && child.planned && <span className="pill pill--planned">Prévu</span>}
+                  <p>{child.desc}</p>
+                  <ProgressBar label="Progression" value={progressOf(child)} color={child.color} />
+                  <Button
+                    as="a"
+                    href={child.competence ? competenceHref(childTrail) : hrefFor(childTrail)}
+                    color={child.color}
+                  >
+                    {child.competence ? 'Voir la compétence' : 'Explorer'}
+                  </Button>
+                </Collapsible>
+              </li>
+            );
+          })}
         </ul>
       ) : (
         <Placeholder title={EXPLORE_HEADING[nextKind]} icon={node.icon} color={node.color}>

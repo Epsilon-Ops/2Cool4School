@@ -572,3 +572,10 @@ main { width: 100%; max-width: 980px; margin: 0 auto; padding: clamp(1.25rem, 3v
     transition-duration: 0.001ms !important;
   }
 }
+
+/* ===== Nœuds prévus (développement uniquement) ===== */
+.pill--planned {
+  border-style: dashed;
+  color: var(--muted);
+  background: transparent;
+}
