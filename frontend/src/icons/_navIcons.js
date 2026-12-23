@@ -36,4 +36,12 @@ export const NAV_ICONS = {
     ['rect', { x: 5, y: 11, width: 14, height: 10, rx: 2 }],
     ['path', { d: 'M8 11V7a4 4 0 018 0v4' }],
   ],
+  money_bill: [
+    ['rect', { x: 2, y: 6, width: 20, height: 12, rx: 2 }],
+    ['circle', { cx: 12, cy: 12, r: 2.5 }],
+    ['path', { d: 'M6 12h.01M18 12h.01' }],
+  ],
+  heart: [
+    ['path', { d: 'M12 21L3 10.5 7.5 4.5 12 8l4.5-3.5L21 10.5z' }],
+  ],
 };

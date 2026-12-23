@@ -7,11 +7,11 @@ const found = import.meta.glob('./*/index.js', { eager: true });
 
 export const domains = buildChildren(
   found,
-  {
+  {/*
     sciences_info_math: {},
-    technologie: {},
+    societe: {},
     langues: {},
-    'vie-pratique': {},
+    vie_pratique: {},*/
   },
   { exclude: ['sciences'] }
 ).map((d) => normalizeNode(d));

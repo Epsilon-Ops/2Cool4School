@@ -143,7 +143,7 @@ export const PALETTE = {
   dragon: { base: '#d00000', alt: '#ffba08' },
   phenix: { base: '#ff4800', alt: '#ffaa00' },
   licorne: { base: '#ff85a1', alt: '#72efdd' },
-  fée: { base: '#cdb4db', alt: '#ffc8dd' },
+  fee: { base: '#cdb4db', alt: '#ffc8dd' },
   sortilege: { base: '#3c096c', alt: '#ff9e00' },
   poison: { base: '#7209b7', alt: '#39ff14' },
 
